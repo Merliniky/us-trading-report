@@ -1,8 +1,7 @@
 /* Site tabs for the GitHub Pages report.
  * The US after-close page and the A-share page are regenerated outside this
  * repo. Generators must keep <nav id="sitetabs"> and the script tag that
- * loads this file. This script fills 美股 / A股 / 投资买点 so the third tab
- * is not baked into the generated body. See README.
+ * loads this file. Keep navigation here across report updates.
  */
 (function () {
   try {
@@ -28,12 +27,14 @@
 
     var active = "us";
     if (under("buy-points/")) active = "buy";
+    else if (under("qwen/")) active = "qwen";
     else if (under("ashare/")) active = "ashare";
 
     var tabs = [
       ["us", "美股", new URL("index.html", root).href],
       ["ashare", "A股", new URL("ashare/index.html", root).href],
-      ["buy", "投资买点", new URL("buy-points/index.html", root).href]
+      ["buy", "投资买点", new URL("buy-points/index.html", root).href],
+      ["qwen", "Qwen", new URL("qwen/", root).href]
     ];
     var off = "display:inline-block;padding:3px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:var(--card);color:var(--fg);border:1px solid var(--line)";
     var on = "display:inline-block;padding:3px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:var(--acc);color:#fff;border:1px solid var(--acc)";

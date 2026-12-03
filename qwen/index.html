@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Qwen 对话</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f9;--card:white;--fg:#1d2330;--mute:#667085;--line:#dfe4eb;--acc:#2563eb}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#0f1218;--card:#171b23;--fg:#e6e9ef;--mute:#a5adba;--line:#303949;--acc:#316bda}
+}
+*{box-sizing:border-box}
+body{margin:auto;max-width:760px;height:100vh;height:100dvh;display:flex;flex-direction:column;
+  padding:16px 14px max(12px,env(safe-area-inset-bottom));font:16px/1.55 system-ui;color:var(--fg);background:var(--bg)}
+nav{display:flex;flex-wrap:wrap;gap:5px}
+header,form{display:flex;align-items:center;gap:8px}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:14px 0}
+h1{margin:0;font-size:21px}
+button,input,textarea{font:inherit;border-radius:12px;padding:10px 14px;border:1px solid var(--line);background:var(--card);color:inherit}
+button{cursor:pointer;white-space:nowrap}
+button[type=submit],.mine{background:var(--acc);color:white;border-color:transparent}
+input,textarea{min-width:0;flex:1}
+textarea{resize:none;max-height:120px}
+small,p{color:var(--mute)}
+section{margin:auto 0;max-width:480px;align-self:center;width:100%}
+main{overflow:auto;flex:1;padding:12px 0}
+article{width:fit-content;max-width:90%;border:1px solid var(--line);background:var(--card);padding:10px 14px;
+  border-radius:16px 16px 16px 4px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.mine{margin-left:auto;border-radius:16px 16px 4px 16px}
+#status{min-height:26px}
+[hidden]{display:none}
+</style>
+<nav id="sitetabs"><a href="https://merliniky.github.io/us-trading-report/">返回交易报告</a></nav>
+<script src="../assets/sitetabs.js"></script>
+<section id="setup">
+  <h1>连接电脑上的 Qwen</h1>
+  <p>填写你的私人聊天服务地址。地址保存在本机浏览器，聊天在电脑上处理。</p>
+  <form id="connect">
+    <input id="address" type="url" aria-label="私人聊天地址" required placeholder="https://…" autocapitalize="none">
+    <button type="submit">打开对话</button>
+  </form>
+</section>
+<header hidden><h1>Qwen <small>本地对话</small></h1><button id="clear">新对话</button></header>
+<main hidden role="log"></main>
+<small id="status" role="status"></small>
+<form id="compose" hidden>
+  <textarea rows="1" maxlength="480" required aria-label="消息" placeholder="给 Qwen 发消息"></textarea>
+  <button type="submit">发送</button>
+</form>
+<script>
+const privateChat = false;
+const el = selector => document.querySelector(selector);
+const statusLine = el('#status');
+if (!privateChat) {
+  const address = el('#address');
+  try { address.value = localStorage.getItem('qwen.address') || ''; } catch {}
+  el('#connect').onsubmit = event => {
+    event.preventDefault();
+    const url = new URL(address.value);
+    if (url.protocol !== 'https:' || url.username || url.password) {
+      statusLine.textContent = '请使用 HTTPS 私人聊天地址';
+      return;
+    }
+    try { localStorage.setItem('qwen.address', url.origin); } catch {}
+    location.assign(url.origin + '/');
+  };
+} else {
+  el('#setup').hidden = true;
+  const log = el('main');
+  const compose = el('#compose');
+  const input = el('textarea');
+  const submit = el('#compose button');
+  el('header').hidden = log.hidden = compose.hidden = false;
+  let history = [];
+  let pending;
+  function show(content, mine) {
+    const bubble = document.createElement('article');
+    bubble.textContent = content;
+    if (mine) bubble.className = 'mine';
+    log.append(bubble);
+    log.scrollTop = log.scrollHeight;
+    return bubble;
+  }
+  function reset() {
+    pending?.abort();
+    pending = null;
+    submit.textContent = '发送';
+    history = [];
+    log.replaceChildren();
+    input.readOnly = false;
+    input.value = '';
+    statusLine.textContent = '只保留当前页面的对话，刷新后清空';
+  }
+  el('#clear').onclick = reset;
+  reset();
+  compose.noValidate = true;
+  compose.onsubmit = async event => {
+    event.preventDefault();
+    if (pending) return pending.abort();
+    const content = input.value.trim();
+    if (!content) return;
+    const controller = pending = new AbortController();
+    const bubble = show(content, true);
+    const messages = [...history.slice(-6), {role:'user',content}];
+    input.value = '';
+    input.readOnly = true;
+    submit.textContent = '停止';
+    statusLine.textContent = 'Qwen 正在回复…';
+    try {
+      const response = await fetch('/api/chat', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({messages}), signal:controller.signal
+      });
+      if (!response.ok) throw Error();
+      const reply = await response.json();
+      if (pending !== controller) return;
+      show(reply.content, false);
+      history = [...messages, reply];
+      statusLine.textContent = '';
+    } catch {
+      if (pending !== controller) return;
+      bubble.remove();
+      input.value = content;
+      statusLine.textContent = controller.signal.aborted ? '已停止' : '连接失败，请检查电脑上的 Qwen 后重试';
+    } finally {
+      if (pending === controller) {
+        pending = null;
+        submit.textContent = '发送';
+        input.readOnly = false;
+      }
+    }
+  };
+}
+</script>
+</html>
