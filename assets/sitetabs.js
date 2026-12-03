@@ -34,7 +34,7 @@
       ["us", "美股", new URL("index.html", root).href],
       ["ashare", "A股", new URL("ashare/index.html", root).href],
       ["buy", "投资买点", new URL("buy-points/index.html", root).href],
-      ["qwen", "Qwen", new URL("qwen/", root).href]
+      ["qwen", "战斗", new URL("qwen/", root).href]
     ];
     var off = "display:inline-block;padding:3px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:var(--card);color:var(--fg);border:1px solid var(--line)";
     var on = "display:inline-block;padding:3px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:var(--acc);color:#fff;border:1px solid var(--acc)";

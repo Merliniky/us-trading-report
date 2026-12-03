@@ -3,144 +3,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<title>Qwen 对话</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' wss://broker.emqx.io:8084; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>猎人战斗面板 · Qwen</title>
 <style>
-:root{color-scheme:light dark;--bg:#f6f7f9;--card:white;--fg:#1d2330;--mute:#667085;--line:#dfe4eb;--acc:#2563eb}
-@media(prefers-color-scheme:dark){
-  :root{--bg:#0f1218;--card:#171b23;--fg:#e6e9ef;--mute:#a5adba;--line:#303949;--acc:#316bda}
-}
+:root{color-scheme:light dark;--bg:#f3f5f9;--card:white;--fg:#17233a;--muted:#606f84;--line:#dfe5ee;--acc:#265dd9;--good:#087455;--stop:#b3333e}
+@media(prefers-color-scheme:dark){:root{--bg:#10151e;--card:#192230;--fg:#eff3ff;--muted:#acb9ce;--line:#344055;--good:#66dfb3;--stop:#ff8b91}}
 *{box-sizing:border-box}
-body{margin:auto;max-width:760px;height:100vh;height:100dvh;display:flex;flex-direction:column;
-  padding:16px 14px max(12px,env(safe-area-inset-bottom));font:16px/1.55 system-ui;color:var(--fg);background:var(--bg)}
-nav{display:flex;flex-wrap:wrap;gap:5px}
-header,form{display:flex;align-items:center;gap:8px}
-header{justify-content:space-between;border-bottom:1px solid var(--line);padding:14px 0}
-h1{margin:0;font-size:21px}
-button,input,textarea{font:inherit;border-radius:12px;padding:10px 14px;border:1px solid var(--line);background:var(--card);color:inherit}
-button{cursor:pointer;white-space:nowrap}
-button[type=submit],.mine{background:var(--acc);color:white;border-color:transparent}
-input,textarea{min-width:0;flex:1}
-textarea{resize:none;max-height:120px}
-small,p{color:var(--mute)}
-main{overflow:auto;flex:1;padding:12px 0}
-article{width:fit-content;max-width:90%;border:1px solid var(--line);background:var(--card);padding:10px 14px;
-  border-radius:16px 16px 16px 4px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
-.mine{margin-left:auto;border-radius:16px 16px 4px 16px}
-#status{min-height:26px}
-[hidden]{display:none}
+body{margin:auto;max-width:740px;padding:16px 14px 42px;font:15px/1.5 system-ui;color:var(--fg);background:var(--bg);font-variant-numeric:tabular-nums}
+nav,header,.controls,.metrics,.between{display:flex;align-items:center;gap:8px}
+nav{flex-wrap:wrap;gap:4px}
+header,.between{justify-content:space-between}
+header{margin:22px 0 14px}
+h1,h2,p{margin:0}
+h1{font-size:24px;letter-spacing:-.6px}
+h2{font-size:17px}
+small,time,#message{color:var(--muted);font-size:13px}
+button{font:inherit;min-height:44px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:11px;padding:8px 15px;cursor:pointer;font-weight:600}
+button:disabled{opacity:.48;cursor:default}
+section{padding:16px;background:var(--card);border-radius:18px;border:1px solid var(--line)}
+#state{font-weight:700;font-size:17px}
+#state.online,.kill{color:var(--good);font-weight:650}
+.metrics{margin:18px 0;align-items:stretch;gap:0}
+.metrics div{flex:1;min-width:0}
+.metrics div+div{padding-left:12px;border-left:1px solid var(--line)}
+.metrics div:first-child{flex:1.1}
+.metrics strong{display:block;font-size:18px;line-height:36px}
+#kills{font-size:32px}
+.controls button{flex:1}
+#start{color:white;background:var(--acc);border-color:var(--acc)}
+#stop{color:var(--stop)}
+#message{margin:10px 2px;overflow-wrap:anywhere}
+#pair{padding:14px 0}
+#pair a{color:var(--good)}
+#history{margin-top:18px}
+ol{padding:0;margin:12px 0 0;list-style:none}
+li{display:grid;grid-template-columns:68px 1fr;gap:8px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+li.model,li.hp,li.note{font-size:14px;color:var(--muted)}
+li.kill{background:color-mix(in srgb,var(--good) 7%,transparent)}
+#more{width:100%;margin-top:10px}
+#empty{text-align:center;padding:30px 0;color:var(--muted)}
+#updated{display:block;margin-top:3px}
+@media(max-width:365px){.metrics small{font-size:11px}.metrics strong{font-size:15px}section{padding:12px}}
 </style>
 <nav id="sitetabs"><a href="https://merliniky.github.io/us-trading-report/">返回交易报告</a></nav>
 <script src="../assets/sitetabs.js"></script>
-<header hidden><h1>Qwen <small>本地对话</small></h1><button id="clear">新对话</button></header>
-<main hidden role="log"></main>
-<small id="status" role="status"></small>
-<form id="compose" hidden>
-  <textarea rows="1" maxlength="480" required aria-label="消息" placeholder="给 Qwen 发消息"></textarea>
-  <button type="submit">发送</button>
-</form>
-<script>
-const local = ['localhost','127.0.0.1'].includes(location.hostname) && location.port === '18866';
-const el = selector => document.querySelector(selector);
-const statusLine = el('#status');
-async function openChat() {
-  const storageKey = 'qwen.device.v1';
-  const pair = new URLSearchParams(location.hash.slice(1));
-  if (location.hash) window.history.replaceState(null, '', location.pathname);
-  let connection;
-  const valid = value => /^[a-z0-9-]+$/.test(value?.host || '') && /^[\w-]{43}$/.test(value?.token || '');
-  const endpoint = host => 'https://' + host + '.trycloudflare.com';
-  const log = el('main');
-  const compose = el('#compose');
-  const input = el('textarea');
-  const submit = el('#compose button');
-  el('header').hidden = log.hidden = compose.hidden = false;
-  let history = [];
-  let pending;
-  function show(content, mine) {
-    const bubble = document.createElement('article');
-    bubble.textContent = content;
-    if (mine) bubble.className = 'mine';
-    log.append(bubble);
-    log.scrollTop = log.scrollHeight;
-    return bubble;
-  }
-  function reset() {
-    pending?.abort();
-    pending = null;
-    submit.textContent = '发送';
-    history = [];
-    log.replaceChildren();
-    input.readOnly = false;
-    input.value = '';
-    submit.disabled = !local && !connection;
-    statusLine.textContent = submit.disabled ? '电脑尚未连接。首次使用请在 Safari 打开配对链接。' : '对话仅保留在当前页面';
-  }
-  el('#clear').onclick = reset;
-  reset();
-  if (!local) {
-    try {
-      const saved = JSON.parse(localStorage.getItem(storageKey));
-      if (valid(saved)) connection = saved;
-      const host = pair.get('host');
-      const token = pair.get('pair');
-      if (valid({host, token})) {
-        statusLine.textContent = '正在配对…';
-        const response = await fetch(endpoint(host) + '/api/pair', {
-          method:'POST', headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({token}), signal:AbortSignal.timeout(15000)
-        });
-        if (!response.ok) throw Error();
-        const device = {host, token:(await response.json()).token};
-        if (!valid(device)) throw Error();
-        localStorage.setItem(storageKey, JSON.stringify(device));
-        connection = device;
-      }
-      reset();
-    } catch {
-      reset();
-      statusLine.textContent = '配对失败，请检查网络或重新获取配对链接。';
-    }
-  }
-  compose.noValidate = true;
-  compose.onsubmit = async event => {
-    event.preventDefault();
-    if (pending) return pending.abort();
-    const content = input.value.trim();
-    if (!content || submit.disabled) return;
-    const controller = pending = new AbortController();
-    const bubble = show(content, true);
-    const messages = [...history.slice(-6), {role:'user',content}];
-    input.value = '';
-    input.readOnly = true;
-    submit.textContent = '停止';
-    statusLine.textContent = 'Qwen 正在回复…';
-    try {
-      const headers = {'Content-Type':'application/json'};
-      if (!local) headers.Authorization = 'Bearer ' + connection.token;
-      const response = await fetch((local ? '' : endpoint(connection.host)) + '/api/chat', {
-        method:'POST', headers, redirect:'error',
-        body:JSON.stringify({messages}), signal:controller.signal
-      });
-      if (!response.ok) throw Error();
-      const reply = await response.json();
-      if (pending !== controller) return;
-      show(reply.content, false);
-      history = [...messages, reply];
-      statusLine.textContent = '';
-    } catch {
-      if (pending !== controller) return;
-      bubble.remove();
-      input.value = content;
-      statusLine.textContent = controller.signal.aborted ? '已停止' : '连接失败，请检查电脑上的 Qwen 后重试';
-    } finally {
-      if (pending === controller) {
-        pending = null;
-        submit.textContent = '发送';
-        input.readOnly = false;
-      }
-    }
-  };
-}
-openChat();
-</script>
+<header><div><h1>猎人战斗面板</h1><small id="updated">手动刷新</small></div><button id="refresh">刷新</button></header>
+<section>
+  <div class="between"><span id="state">等待刷新</span><small>Qwen3-VL 2B</small></div>
+  <div class="metrics">
+    <div><small>近 5 分钟击杀</small><strong id="kills">—</strong></div>
+    <div><small>最近动作</small><strong id="action">—</strong></div>
+    <div><small>识别耗时</small><strong id="latency">—</strong></div>
+  </div>
+  <div class="controls"><button id="start" disabled>运行</button><button id="stop" disabled>终止</button></div>
+  <div id="pair" hidden>首次使用，请用 iPhone 相机扫描电脑上的「手机配对」二维码，在 Safari 中打开。</div>
+  <p id="message" role="status"></p>
+</section>
+<section id="history">
+  <div class="between"><h2>战斗记录</h2><small>最新在前</small></div>
+  <p id="empty">点「刷新」读取电脑上的记录</p>
+  <ol></ol>
+  <button hidden id="more">加载更早记录</button>
+</section>
+<script src="paho-mqtt-min.js"></script>
+<script src="panel.js"></script>
 </html>
