@@ -22,7 +22,6 @@ button[type=submit],.mine{background:var(--acc);color:white;border-color:transpa
 input,textarea{min-width:0;flex:1}
 textarea{resize:none;max-height:120px}
 small,p{color:var(--mute)}
-section{margin:auto 0;max-width:480px;align-self:center;width:100%}
 main{overflow:auto;flex:1;padding:12px 0}
 article{width:fit-content;max-width:90%;border:1px solid var(--line);background:var(--card);padding:10px 14px;
   border-radius:16px 16px 16px 4px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -32,14 +31,6 @@ article{width:fit-content;max-width:90%;border:1px solid var(--line);background:
 </style>
 <nav id="sitetabs"><a href="https://merliniky.github.io/us-trading-report/">返回交易报告</a></nav>
 <script src="../assets/sitetabs.js"></script>
-<section id="setup">
-  <h1>连接电脑上的 Qwen</h1>
-  <p>填写你的私人聊天服务地址。地址保存在本机浏览器，聊天在电脑上处理。</p>
-  <form id="connect">
-    <input id="address" type="url" aria-label="私人聊天地址" required placeholder="https://…" autocapitalize="none">
-    <button type="submit">打开对话</button>
-  </form>
-</section>
 <header hidden><h1>Qwen <small>本地对话</small></h1><button id="clear">新对话</button></header>
 <main hidden role="log"></main>
 <small id="status" role="status"></small>
@@ -48,24 +39,16 @@ article{width:fit-content;max-width:90%;border:1px solid var(--line);background:
   <button type="submit">发送</button>
 </form>
 <script>
-const privateChat = false;
+const local = ['localhost','127.0.0.1'].includes(location.hostname) && location.port === '18866';
 const el = selector => document.querySelector(selector);
 const statusLine = el('#status');
-if (!privateChat) {
-  const address = el('#address');
-  try { address.value = localStorage.getItem('qwen.address') || ''; } catch {}
-  el('#connect').onsubmit = event => {
-    event.preventDefault();
-    const url = new URL(address.value);
-    if (url.protocol !== 'https:' || url.username || url.password) {
-      statusLine.textContent = '请使用 HTTPS 私人聊天地址';
-      return;
-    }
-    try { localStorage.setItem('qwen.address', url.origin); } catch {}
-    location.assign(url.origin + '/');
-  };
-} else {
-  el('#setup').hidden = true;
+async function openChat() {
+  const storageKey = 'qwen.device.v1';
+  const pair = new URLSearchParams(location.hash.slice(1));
+  if (location.hash) window.history.replaceState(null, '', location.pathname);
+  let connection;
+  const valid = value => /^[a-z0-9-]+$/.test(value?.host || '') && /^[\w-]{43}$/.test(value?.token || '');
+  const endpoint = host => 'https://' + host + '.trycloudflare.com';
   const log = el('main');
   const compose = el('#compose');
   const input = el('textarea');
@@ -89,16 +72,41 @@ if (!privateChat) {
     log.replaceChildren();
     input.readOnly = false;
     input.value = '';
-    statusLine.textContent = '只保留当前页面的对话，刷新后清空';
+    submit.disabled = !local && !connection;
+    statusLine.textContent = submit.disabled ? '电脑尚未连接。首次使用请在 Safari 打开配对链接。' : '对话仅保留在当前页面';
   }
   el('#clear').onclick = reset;
   reset();
+  if (!local) {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (valid(saved)) connection = saved;
+      const host = pair.get('host');
+      const token = pair.get('pair');
+      if (valid({host, token})) {
+        statusLine.textContent = '正在配对…';
+        const response = await fetch(endpoint(host) + '/api/pair', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({token}), signal:AbortSignal.timeout(15000)
+        });
+        if (!response.ok) throw Error();
+        const device = {host, token:(await response.json()).token};
+        if (!valid(device)) throw Error();
+        localStorage.setItem(storageKey, JSON.stringify(device));
+        connection = device;
+      }
+      reset();
+    } catch {
+      reset();
+      statusLine.textContent = '配对失败，请检查网络或重新获取配对链接。';
+    }
+  }
   compose.noValidate = true;
   compose.onsubmit = async event => {
     event.preventDefault();
     if (pending) return pending.abort();
     const content = input.value.trim();
-    if (!content) return;
+    if (!content || submit.disabled) return;
     const controller = pending = new AbortController();
     const bubble = show(content, true);
     const messages = [...history.slice(-6), {role:'user',content}];
@@ -107,8 +115,10 @@ if (!privateChat) {
     submit.textContent = '停止';
     statusLine.textContent = 'Qwen 正在回复…';
     try {
-      const response = await fetch('/api/chat', {
-        method:'POST', headers:{'Content-Type':'application/json'},
+      const headers = {'Content-Type':'application/json'};
+      if (!local) headers.Authorization = 'Bearer ' + connection.token;
+      const response = await fetch((local ? '' : endpoint(connection.host)) + '/api/chat', {
+        method:'POST', headers, redirect:'error',
         body:JSON.stringify({messages}), signal:controller.signal
       });
       if (!response.ok) throw Error();
@@ -131,5 +141,6 @@ if (!privateChat) {
     }
   };
 }
+openChat();
 </script>
 </html>
