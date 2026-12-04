@@ -28,7 +28,16 @@ section{padding:16px;background:var(--card);border-radius:18px;border:1px solid 
 .metrics div+div{padding-left:12px;border-left:1px solid var(--line)}
 .metrics div:first-child{flex:1.1}
 .metrics strong{display:block;font-size:18px;line-height:36px}
-#kills{font-size:32px}
+#stats{margin-top:14px}
+table{width:100%;border-collapse:collapse;text-align:right;margin:12px 0;font-size:14px}
+th,td{padding:9px 0;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--muted);font-weight:500}
+tr>:first-child{text-align:left}
+td:nth-child(2){font-weight:700;color:var(--good);font-size:18px}
+#comparison{margin-top:18px}
+#delta{font-weight:600;margin-bottom:6px}
+details{font-size:13px;color:var(--muted);margin-top:10px}
+summary{cursor:pointer}
 .controls button{flex:1}
 #start{color:white;background:var(--acc);border-color:var(--acc)}
 #stop{color:var(--stop)}
@@ -51,13 +60,23 @@ li.kill{background:color-mix(in srgb,var(--good) 7%,transparent)}
 <section>
   <div class="between"><span id="state">等待刷新</span><small>Qwen3-VL 2B</small></div>
   <div class="metrics">
-    <div><small>近 5 分钟击杀</small><strong id="kills">—</strong></div>
+    <div><small>5 分钟击杀</small><strong id="kills">—</strong></div>
+    <div><small>1 小时击杀</small><strong id="hour">—</strong></div>
     <div><small>最近动作</small><strong id="action">—</strong></div>
-    <div><small>识别耗时</small><strong id="latency">—</strong></div>
   </div>
   <div class="controls"><button id="start" disabled>运行</button><button id="stop" disabled>终止</button></div>
   <div id="pair" hidden>首次使用，请用 iPhone 相机扫描电脑上的「手机配对」二维码，在 Safari 中打开。</div>
-  <p id="message" role="status"></p>
+  <p id="message" role="status"></p><small>最近识别耗时 <span id="latency">—</span></small>
+</section>
+<section id="stats" hidden>
+  <div class="between"><h2>运行统计</h2><small>仅计 Qwen 有效运行时间</small></div>
+  <table><thead><tr><th>时段</th><th>击杀</th><th>丢失目标</th><th>未见伤害</th><th>有效时长</th></tr></thead><tbody id="windows"></tbody></table>
+  <h2 id="comparison">改动前后对比</h2>
+  <small id="version"></small>
+  <table><thead><tr><th>版本</th><th>击杀</th><th>丢失目标</th><th>未见伤害</th><th>有效时长</th></tr></thead><tbody id="versions"></tbody></table>
+  <p id="delta"></p>
+  <small>取改动前最后一段和改动后最初一段，等长对比，最长各 1 小时。怪物密度等差异也会影响结果。</small>
+  <details><summary>统计怎么算？</summary>按本机识别、动作及战斗结果估算秒数。暂停、已知切后台和超过 10 秒的记录空档不计，短暂切换可能有误差。历史从 12 月 4 日 14:46（北京时间）起。丢失目标不计击杀。未见伤害按连续射击或近战未见掉血的复查次数计。</details>
 </section>
 <section id="history">
   <div class="between"><h2>战斗记录</h2><small>最新在前</small></div>
@@ -66,5 +85,5 @@ li.kill{background:color-mix(in srgb,var(--good) 7%,transparent)}
   <button hidden id="more">加载更早记录</button>
 </section>
 <script src="paho-mqtt-min.js"></script>
-<script src="panel.js"></script>
+<script src="panel.js?v=20261204-2"></script>
 </html>

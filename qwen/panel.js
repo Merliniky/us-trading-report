@@ -61,13 +61,37 @@ async function remote(request) {
 
 let cursor = 0;
 let snapshot;
+function showStats(s) {
+  el('#stats').hidden = !s;
+  el('#kills').textContent = s?.short.seconds ? s.short.kills : '—';
+  el('#hour').textContent = s?.hour.seconds ? s.hour.kills : '—';
+  if (!s) return;
+  function row(label,x) {
+    const tr = document.createElement('tr');
+    const duration = Math.floor(x.seconds/60)+'分'+String(x.seconds%60).padStart(2,'0')+'秒';
+    for(const value of [label,x.kills,x.lost,x.failed,duration]){
+      const td = document.createElement('td');
+      td.textContent = x.seconds || value===label ? value : '—';
+      tr.append(td);
+    }
+    return tr;
+  }
+  el('#windows').replaceChildren(row('近 5 分钟',s.short),row('近 1 小时',s.hour));
+  el('#versions').replaceChildren(row('改动前',s.before),row('改动后',s.after));
+  el('#version').textContent = new Date(s.change*1000).toLocaleString('zh-CN',{hour12:false})+' · 距离变化与丢失目标复查';
+  const diff = s.after.kills-s.before.kills;
+  el('#delta').textContent = !s.after.seconds ? '等待可比数据' :
+    (diff===0 ? '击杀持平' : '改动后'+(diff>0?'多':'少')+'击杀 '+Math.abs(diff)+' 只')+
+    (s.after.seconds<3600 ? ' · 样本未满 1 小时' : '');
+}
 function render(data,append) {
   if (!append) {
     snapshot = data;
     el('#updated').textContent = '上次刷新 · '+new Date(data.time*1000).toLocaleString('zh-CN',{hour12:false});
     el('#state').textContent = data.state;
     el('#state').classList.toggle('online',data.state==='运行中');
-    el('#kills').textContent = data.kills;
+    showStats(data.stats);
+    if (!data.stats) el('#kills').textContent = data.kills ?? '—';
     el('#action').textContent = data.action || '—';
     el('#latency').textContent = data.latency ? data.latency+' 秒' : '—';
     el('ol').replaceChildren();
@@ -89,7 +113,8 @@ function render(data,append) {
   el('#empty').hidden = !!el('ol').children.length;
   el('#more').hidden = !data.more;
   el('#message').textContent = data.state==='正在终止' ? '终止请求已送达，请稍后点刷新确认。' :
-    data.seconds<300 ? '本轮已记录 '+data.seconds+' 秒，击杀按已确认的战斗结束事件统计。' : '击杀按经验条增长、连续空血或击杀提示统计。';
+    !snapshot?.stats ? '电脑端待更新。当前仅显示自然时间近 5 分钟击杀。' :
+    snapshot.stats.hour.seconds<3600 ? '有效运行不足 1 小时，按已有时长统计。' : '击杀按经验条增长、连续空血或击杀提示统计。';
 }
 
 async function request(cmd,append=false) {
