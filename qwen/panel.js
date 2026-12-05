@@ -14,10 +14,27 @@ try {
 } catch {
   el('#message').textContent = '无法保存配对，请在普通 Safari 标签页打开。';
 }
-if (!local && !pairing) {
-  el('#pair').hidden = false;
-  el('#state').textContent = '等待配对';
+let desktop = !local && /Windows NT/i.test(navigator.userAgent);
+async function connectDesktop() {
+  el('#desktop').hidden = true;
+  el('#state').textContent = '正在查找本机面板';
   el('#refresh').disabled = true;
+  const controller = new AbortController();
+  const timeout = setTimeout(()=>controller.abort(),15000);
+  try {
+    const response = await fetch('http://127.0.0.1:18869/health',{
+      credentials:'omit',cache:'no-store',redirect:'error',signal:controller.signal
+    });
+    if (!response.ok || await response.text() !== 'wow-panel-v1') throw Error();
+    location.replace('http://127.0.0.1:18869/');
+  } catch {
+    el('#desktop').hidden = false;
+    desktop = !pairing;
+    el('#state').textContent = pairing ? '已配对，点刷新连接' : '本机面板未连接';
+    el('#refresh').disabled = false;
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 async function remote(request) {
@@ -126,6 +143,7 @@ async function request(cmd,append=false) {
       body:JSON.stringify(body)})).json() : await remote(body);
     if(data.error) throw Error();
     render(data,append);
+    if (local && cmd==='stop' && data.running) setTimeout(()=>request('refresh'),2500);
   } catch {
     el('#message').textContent = '未收到电脑确认。请检查网络和电脑端服务，再点刷新。';
   } finally {
@@ -134,7 +152,20 @@ async function request(cmd,append=false) {
     el('#stop').disabled = !snapshot?.running || snapshot.state==='正在终止';
   }
 }
-el('#refresh').onclick=()=>request('refresh');
+el('#refresh').onclick=()=>desktop ? connectDesktop() : request('refresh');
 el('#start').onclick=()=>request('start');
 el('#stop').onclick=()=>request('stop');
 el('#more').onclick=()=>request('refresh',true);
+if (local) {
+  for (const link of document.querySelectorAll('#sitetabs a[data-tab]')) {
+    link.href = link.dataset.tab==='qwen' ? '/' :
+      new URL('/us-trading-report'+new URL(link.href).pathname,'https://merliniky.github.io').href;
+  }
+  request('refresh');
+} else if (desktop) {
+  connectDesktop();
+} else if (!pairing) {
+  el('#pair').hidden = false;
+  el('#state').textContent = '等待配对';
+  el('#refresh').disabled = true;
+}
