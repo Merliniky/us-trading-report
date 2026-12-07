@@ -1,6 +1,6 @@
 'use strict';
 const el = selector => document.querySelector(selector);
-const local = location.host === '127.0.0.1:18869';
+const local = ['127.0.0.1:18871','127.0.0.1:18869'].includes(location.host);
 const storage = 'hunter.pair.v1';
 const encoder = new TextEncoder();
 const hex = bytes => Array.from(bytes, n => n.toString(16).padStart(2,'0')).join('');
@@ -22,11 +22,11 @@ async function connectDesktop() {
   const controller = new AbortController();
   const timeout = setTimeout(()=>controller.abort(),15000);
   try {
-    const response = await fetch('http://127.0.0.1:18869/health',{
+    const response = await fetch('http://127.0.0.1:18871/health',{
       credentials:'omit',cache:'no-store',redirect:'error',signal:controller.signal
     });
     if (!response.ok || await response.text() !== 'wow-panel-v1') throw Error();
-    location.replace('http://127.0.0.1:18869/');
+    location.replace('http://127.0.0.1:18871/');
   } catch {
     el('#desktop').hidden = false;
     desktop = !pairing;
@@ -78,6 +78,19 @@ async function remote(request) {
 
 let cursor = 0;
 let snapshot;
+function runtime(data) {
+  const live = data.running && data.state !== '正在终止';
+  el('#skillLabel').textContent=live ? '当前技能' : '已选技能';
+  el('#skill').textContent=data.skill || '未接入新版面板';
+  el('#model').textContent=live ? data.model || '等待模型确认' : '已暂停';
+  el('#build').textContent=data.version ? 'v'+data.version : '';
+  const p=data.stats?.pace;
+  const enough=p && p.seconds>=60;
+  el('#rate').textContent=enough ? Math.round(p.kills*3600/p.seconds) : '—';
+  el('#rateNote').textContent=enough ?
+    (live?'最近':'暂停前')+' '+Math.floor(p.seconds/60)+' 分 '+p.seconds%60+' 秒有效运行 · '+p.kills+' 只已确认'+(p.seconds<900?' · 样本不足 15 分钟':'') :
+    '累计有效运行 1 分钟后显示估算';
+}
 function showStats(s) {
   el('#stats').hidden = !s;
   el('#kills').textContent = s?.short.seconds ? s.short.kills : '—';
@@ -95,7 +108,7 @@ function showStats(s) {
   }
   el('#windows').replaceChildren(row('近 5 分钟',s.short),row('近 1 小时',s.hour));
   el('#versions').replaceChildren(row('改动前',s.before),row('改动后',s.after));
-  el('#version').textContent = new Date(s.change*1000).toLocaleString('zh-CN',{hour12:false})+' · 距离变化与丢失目标复查';
+  el('#version').textContent = s.change ? new Date(s.change*1000).toLocaleString('zh-CN',{hour12:false})+' · 首击识别优化' : '等待新版运行记录';
   const diff = s.after.kills-s.before.kills;
   el('#delta').textContent = !s.after.seconds ? '等待可比数据' :
     (diff===0 ? '击杀持平' : '改动后'+(diff>0?'多':'少')+'击杀 '+Math.abs(diff)+' 只')+
@@ -105,8 +118,9 @@ function render(data,append) {
   if (!append) {
     snapshot = data;
     el('#updated').textContent = '上次刷新 · '+new Date(data.time*1000).toLocaleString('zh-CN',{hour12:false});
-    el('#state').textContent = data.state;
+    el('#state').textContent = ({'已终止':'已暂停','正在终止':'正在暂停'})[data.state] || data.state;
     el('#state').classList.toggle('online',data.state==='运行中');
+    runtime(data);
     showStats(data.stats);
     if (!data.stats) el('#kills').textContent = data.kills ?? '—';
     el('#action').textContent = data.action || '—';
@@ -129,9 +143,9 @@ function render(data,append) {
   }
   el('#empty').hidden = !!el('ol').children.length;
   el('#more').hidden = !data.more;
-  el('#message').textContent = data.state==='正在终止' ? '终止请求已送达，请稍后点刷新确认。' :
+  el('#message').textContent = data.state==='正在终止' ? '暂停请求已送达，请稍后点刷新确认。' :
     !snapshot?.stats ? '电脑端待更新。当前仅显示自然时间近 5 分钟击杀。' :
-    snapshot.stats.hour.seconds<3600 ? '有效运行不足 1 小时，按已有时长统计。' : '击杀按经验条增长、连续空血或击杀提示统计。';
+    snapshot.stats.hour.seconds<3600 ? '仅统计经验条增长或击杀提示。未满 1 小时按已有时长显示。' : '仅统计经验条增长或击杀提示，连续空血单独标记。';
 }
 
 async function request(cmd,append=false) {
