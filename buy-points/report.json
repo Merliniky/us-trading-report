@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "投资买点周报（按各股自身均线看图）",
-    "edition": "2026-W49（2026-12-04周五正常收盘终稿；按各公司自身买点均线，不以统一的5月/5季线为买点）",
-    "generatedAt": "2026-12-05 06:45:18",
+    "edition": "2026-W50（2026-12-11周五正常收盘终稿；按各公司自身买点均线，不以统一的5月/5季线为买点）",
+    "generatedAt": "2026-12-12 06:49:20",
     "generatedAtTimeZone": "Asia/Shanghai",
-    "generatedAtNote": "报告生成时间为北京时间（Asia/Shanghai，UTC+8）。价格与均线截止于2026-12-04（周五）常规交易时段收盘，对应北京时间2026-12-05 05:00（美东冬令时收盘后）。本报告是本周周五收盘后的终稿。12月月线与2026年四季度季线、2026年年线仍为未结束周期的暂定值（用截止日收盘）。",
-    "dataAsOfTradingDate": "2026-12-04",
-    "dataAsOfNote": "2026-12-04是本周最后一个美股常规交易日，当日正常于美东16:00收盘。本报告采用该常规交易时段收盘价，是周五收盘后的终稿。",
+    "generatedAtNote": "报告生成时间为北京时间（Asia/Shanghai，UTC+8）。价格与均线截止于2026-12-11（周五）常规交易时段收盘，对应北京时间2026-12-12 05:00（美东冬令时收盘后）。本报告是本周周五收盘后的终稿。12月月线与2026年四季度季线、2026年年线仍为未结束周期的暂定值（用截止日收盘）。",
+    "dataAsOfTradingDate": "2026-12-11",
+    "dataAsOfNote": "2026-12-11是本周最后一个美股常规交易日，当日正常于美东16:00收盘。本报告采用该常规交易时段收盘价，是周五收盘后的终稿。",
     "currency": "USD",
-    "supersedes": "此前截止2026-11-27收盘的2026-W48感恩节当周终稿（buy-points/reports/report-2026-11-27.json）。",
+    "supersedes": "此前截止2026-12-04收盘的2026-W49终稿（buy-points/reports/report-2026-12-04.json）。",
     "sources": [
-      "Yahoo Finance 日线行情（period1=0 至 2026-12-04，前复权收盘价计算均线）",
+      "历史日线：Yahoo Finance 前复权日线（截至 2026-12-04）接入 StockAnalysis 2026-12-07 至 2026-12-11 日线；2026-12-11 收盘以 StockAnalysis 历史行情表的常规时段收盘价为准，并与该站历史接口不一致处逐一核对。GOOGL、WM 在缓存之后的除息已按复权系数补调历史价格",
       "SpaceX 仅使用 2026-06-12 及之后的公开交易数据",
       "纽约证交所常规交易日历（本周无假期、无提前收盘）"
     ],
@@ -24,7 +24,7 @@
       },
       "operationalDefinition": "第几买点表示更深、更长周期的买点：第一买点是较常见的回踩支撑，第二、第三买点需要更深的调整才出现。操作上，当收盘价到达或跌破该均线±2%一带，或当周最低价进入该带/吞破后收盘站稳（收盘不低于均线下方2%），且该均线向上，即视为触发该买点。月线第一买点=价格到或跌破30月线一带，以此类推。",
       "chartConfirmation": "1996年以来的复权周/月/季/年线图与上述分层一致。月线SMA30在2010、2011、2016、2018–19、2020、2022、2026年4月多次成为支撑；SMA60在2009、2011、2020年被触及；SMA125主要出现在2008–09年，2011年9月也曾接近。周线SMA125成功回踩次数多、识别度高。季线SMA20历史上也有支撑，但按用户只给出第一（MA10）与第三（MA30），不增设第二买点。",
-      "current": "2026-12-04收盘581.95美元。本周没有触发。距离各层第一买点：周线买点（周线SMA125）+18.53%、月线第一买点（月线SMA30）+17.20%、季线第一买点（季线SMA10）+16.47%、年线第一买点（年线SMA5）+32.05%。"
+      "current": "2026-12-11收盘560.72美元。本周没有触发。距离各层第一买点：周线买点（周线SMA125）+13.97%、月线第一买点（月线SMA30）+13.08%、季线第一买点（季线SMA10）+12.70%、年线第一买点（年线SMA5）+28.48%。"
     },
     "methodology": {
       "priceSeries": "用前复权收盘价做简单移动平均。周线按周五结束的自然周；以周五常规交易时段收盘作为周收盘，本周最低价取周一至周五交易日极值。月、季、年线同样用截止日作为未结束周期的暂定收盘。",
@@ -46,10 +46,10 @@
       "ticker": "MCD",
       "yahooSymbol": "MCD",
       "isPrivate": false,
-      "lastClose": 284.64,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 283.78,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 270.82,
+      "weekLow": 279.35,
       "monthLow": 270.82,
       "quarterLow": 227.61,
       "yearLow": 227.61,
@@ -63,11 +63,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线第一买点",
-          "value": 284.05,
+          "value": 284.39,
           "rising": true,
-          "distancePct": 0.2073,
+          "distancePct": -0.2129,
           "enoughHistory": true,
-          "sample": 2971,
+          "sample": 2972,
           "required": 125,
           "historicalTouches": 50,
           "historicalSuccesses": 50,
@@ -112,9 +112,9 @@
           ],
           "triggeredThisWeek": true,
           "triggerType": "close_within_2pct",
-          "weekLowDistPct": -4.6581,
-          "periodLowDistPct": -4.6581,
-          "note": "收盘距该线 +0.21%，落在±2%以内，且均线向上",
+          "weekLowDistPct": -1.7707,
+          "periodLowDistPct": -1.7707,
+          "note": "收盘距该线 -0.21%，落在±2%以内，且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -124,11 +124,11 @@
           "maName": "周线SMA200",
           "depth": 2,
           "depthLabel": "周线第二买点",
-          "value": 274.19,
+          "value": 274.41,
           "rising": true,
-          "distancePct": 3.8129,
+          "distancePct": 3.4137,
           "enoughHistory": true,
-          "sample": 2971,
+          "sample": 2972,
           "required": 200,
           "historicalTouches": 29,
           "historicalSuccesses": 29,
@@ -173,9 +173,9 @@
           ],
           "triggeredThisWeek": true,
           "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": -1.2275,
-          "periodLowDistPct": -1.2275,
-          "note": "本周最低价距该线 -1.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.81%），且均线向上",
+          "weekLowDistPct": 1.7994,
+          "periodLowDistPct": 1.7994,
+          "note": "本周最低价距该线 +1.80%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.41%），且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -185,9 +185,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 283.81,
+          "value": 283.79,
           "rising": true,
-          "distancePct": 0.291,
+          "distancePct": -0.002,
           "enoughHistory": true,
           "sample": 684,
           "required": 30,
@@ -234,9 +234,9 @@
           ],
           "triggeredThisWeek": true,
           "triggerType": "close_within_2pct",
-          "weekLowDistPct": -4.5784,
-          "periodLowDistPct": -4.5784,
-          "note": "收盘距该线 +0.29%，落在±2%以内，且均线向上",
+          "weekLowDistPct": -1.563,
+          "periodLowDistPct": -4.5688,
+          "note": "收盘距该线 -0.00%，落在±2%以内，且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -246,9 +246,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 265.06,
+          "value": 265.05,
           "rising": true,
-          "distancePct": 7.3852,
+          "distancePct": 7.0665,
           "enoughHistory": true,
           "sample": 684,
           "required": 60,
@@ -295,9 +295,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 2.1714,
-          "periodLowDistPct": 2.1714,
-          "note": "收盘距该线 +7.39%，本周最低价距该线 +2.17%，未进入触发带",
+          "weekLowDistPct": 5.3952,
+          "periodLowDistPct": 2.1769,
+          "note": "收盘距该线 +7.07%，本周最低价距该线 +5.40%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -307,9 +307,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 207.93,
+          "value": 207.92,
           "rising": true,
-          "distancePct": 36.8921,
+          "distancePct": 36.483,
           "enoughHistory": true,
           "sample": 684,
           "required": 125,
@@ -356,9 +356,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 30.2456,
-          "periodLowDistPct": 30.2456,
-          "note": "收盘距该线 +36.89%，本周最低价距该线 +30.25%，未进入触发带",
+          "weekLowDistPct": 34.3524,
+          "periodLowDistPct": 30.2499,
+          "note": "收盘距该线 +36.48%，本周最低价距该线 +34.35%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -368,9 +368,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 282.11,
+          "value": 282.02,
           "rising": true,
-          "distancePct": 0.8967,
+          "distancePct": 0.6225,
           "enoughHistory": true,
           "sample": 228,
           "required": 10,
@@ -417,9 +417,9 @@
           ],
           "triggeredThisWeek": true,
           "triggerType": "close_within_2pct",
-          "weekLowDistPct": -4.0021,
-          "periodLowDistPct": -19.3184,
-          "note": "收盘距该线 +0.90%，落在±2%以内，且均线向上",
+          "weekLowDistPct": -0.9483,
+          "periodLowDistPct": -19.2938,
+          "note": "收盘距该线 +0.62%，落在±2%以内，且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -429,9 +429,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 237.93,
+          "value": 237.9,
           "rising": true,
-          "distancePct": 19.6307,
+          "distancePct": 19.2836,
           "enoughHistory": true,
           "sample": 228,
           "required": 30,
@@ -472,9 +472,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 13.8223,
-          "periodLowDistPct": -4.3378,
-          "note": "本期（季线）最低价距该线 -4.34%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 17.4215,
+          "periodLowDistPct": -4.3263,
+          "note": "本期（季线）最低价距该线 -4.33%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -484,9 +484,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 274.65,
+          "value": 274.47,
           "rising": true,
-          "distancePct": 3.6392,
+          "distancePct": 3.3908,
           "enoughHistory": true,
           "sample": 57,
           "required": 5,
@@ -533,9 +533,9 @@
           ],
           "triggeredThisWeek": true,
           "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": -1.3928,
-          "periodLowDistPct": -17.1254,
-          "note": "本周最低价距该线 -1.39%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.64%），且均线向上",
+          "weekLowDistPct": 1.7768,
+          "periodLowDistPct": -17.0734,
+          "note": "本周最低价距该线 +1.78%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.39%），且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -545,9 +545,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 225.14,
+          "value": 225.05,
           "rising": true,
-          "distancePct": 26.4287,
+          "distancePct": 26.0949,
           "enoughHistory": true,
           "sample": 57,
           "required": 10,
@@ -582,9 +582,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 20.2903,
-          "periodLowDistPct": 1.0982,
-          "note": "本期（年线）最低价距该线 +1.10%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 24.1265,
+          "periodLowDistPct": 1.1369,
+          "note": "本期（年线）最低价距该线 +1.14%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         }
       ],
@@ -593,41 +593,41 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线第一买点",
-          "distancePct": 0.2073,
+          "distancePct": -0.2129,
           "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +0.21%，落在±2%以内，且均线向上"
+          "note": "收盘距该线 -0.21%，落在±2%以内，且均线向上"
         },
         {
           "maName": "周线SMA200",
           "depth": 2,
           "depthLabel": "周线第二买点",
-          "distancePct": 3.8129,
+          "distancePct": 3.4137,
           "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 -1.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.81%），且均线向上"
+          "note": "本周最低价距该线 +1.80%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.41%），且均线向上"
         },
         {
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "distancePct": 0.291,
+          "distancePct": -0.002,
           "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +0.29%，落在±2%以内，且均线向上"
+          "note": "收盘距该线 -0.00%，落在±2%以内，且均线向上"
         },
         {
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "distancePct": 0.8967,
+          "distancePct": 0.6225,
           "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +0.90%，落在±2%以内，且均线向上"
+          "note": "收盘距该线 +0.62%，落在±2%以内，且均线向上"
         },
         {
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "distancePct": 3.6392,
+          "distancePct": 3.3908,
           "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 -1.39%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.64%），且均线向上"
+          "note": "本周最低价距该线 +1.78%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.39%），且均线向上"
         }
       ],
       "triggeredThisWeek": true,
@@ -635,16 +635,16 @@
         "maName": "周线SMA200",
         "depth": 2,
         "depthLabel": "周线第二买点",
-        "distancePct": 3.8129,
+        "distancePct": 3.4137,
         "triggerType": "week_tag_and_hold",
-        "note": "本周最低价距该线 -1.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.81%），且均线向上"
+        "note": "本周最低价距该线 +1.80%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.41%），且均线向上"
       },
       "rankTier": "triggered",
-      "proximityScore": 3.8129,
+      "proximityScore": 3.4137,
       "maxTriggeredDepth": 2,
-      "rankScore": -196.1871,
+      "rankScore": -196.5863,
       "rank": 1,
-      "summary": "本周触发：周线第一买点（周线SMA125，收盘距该线 +0.21%）；周线第二买点（周线SMA200，收盘距该线 +3.81%）；月线第一买点（月线SMA30，收盘距该线 +0.29%）；季线第一买点（季线SMA10，收盘距该线 +0.90%）；年线第一买点（年线SMA5，收盘距该线 +3.64%）。其中收盘踩在周线第一买点（周线SMA125，+0.21%）、月线第一买点（月线SMA30，+0.29%）、季线第一买点（季线SMA10，+0.90%）；本周最低价触及周线第二买点（周线SMA200）、年线第一买点（年线SMA5）后收盘站稳。",
+      "summary": "本周触发：周线第一买点（周线SMA125，收盘距该线 -0.21%）；周线第二买点（周线SMA200，收盘距该线 +3.41%）；月线第一买点（月线SMA30，收盘距该线 -0.00%）；季线第一买点（季线SMA10，收盘距该线 +0.62%）；年线第一买点（年线SMA5，收盘距该线 +3.39%）。其中收盘踩在周线第一买点（周线SMA125，-0.21%）、月线第一买点（月线SMA30，-0.00%）、季线第一买点（季线SMA10，+0.62%）；本周最低价触及周线第二买点（周线SMA200）、年线第一买点（年线SMA5）后收盘站稳。",
       "charts": [
         "charts/MCD_selected.png",
         "charts/MCD_composite.png",
@@ -653,11 +653,497 @@
       ],
       "history": {
         "firstDateUsed": "1970-01-02",
-        "nDaily": 14354,
-        "nWeekly": 2971,
+        "nDaily": 14359,
+        "nWeekly": 2972,
         "nMonthly": 684,
         "nQuarterly": 228,
         "nYearly": 57
+      }
+    },
+    {
+      "name": "特斯拉",
+      "ticker": "TSLA",
+      "yahooSymbol": "TSLA",
+      "isPrivate": false,
+      "lastClose": 349.19,
+      "lastCloseDate": "2026-12-11",
+      "currency": "USD",
+      "weekLow": 343.6,
+      "monthLow": 343.6,
+      "quarterLow": 338.15,
+      "yearLow": 297.38,
+      "buyPointSelectionRationale": "特斯拉波动远大于伯克希尔，125月线从未被触及，不能照搬第三买点。图上2019年、尤其是2022–2024年的调整，主要在30月线与60月线、125周线与200周线一带完成；2022–23年季线SMA20也提供过可辨认的支撑，故列为从图上读出的季线第二买点。年线SMA5在2022–23年被明显回踩。这类买点被击穿的情况多于消费品公司，使用时需要更宽的容错。",
+      "sameLengthsAsBerkshireButIndependentlySupported": false,
+      "buyPoints": [
+        {
+          "timeframe": "weekly",
+          "timeframeZh": "周线",
+          "smaPeriod": 125,
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线第一买点",
+          "value": 354.35,
+          "rising": true,
+          "distancePct": -1.4558,
+          "enoughHistory": true,
+          "sample": 859,
+          "required": 125,
+          "historicalTouches": 25,
+          "historicalSuccesses": 25,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2025-03-14",
+              "trough": 217.02,
+              "min_dist_pct": -6.2646,
+              "bounce_pct": 102.9306
+            },
+            {
+              "trough_date": "2025-04-11",
+              "trough": 214.25,
+              "min_dist_pct": -8.0704,
+              "bounce_pct": 113.0968
+            },
+            {
+              "trough_date": "2026-07-31",
+              "trough": 297.38,
+              "min_dist_pct": -8.9853,
+              "bounce_pct": 34.4441
+            },
+            {
+              "trough_date": "2026-10-02",
+              "trough": 345.88,
+              "min_dist_pct": 1.6335,
+              "bounce_pct": 15.5921
+            },
+            {
+              "trough_date": "2026-10-16",
+              "trough": 349.33,
+              "min_dist_pct": 1.7367,
+              "bounce_pct": 14.4505
+            },
+            {
+              "trough_date": "2026-11-06",
+              "trough": 338.15,
+              "min_dist_pct": -2.8696,
+              "bounce_pct": 15.3985
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -3.0333,
+          "periodLowDistPct": -3.0333,
+          "note": "收盘距该线 -1.46%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "weekly",
+          "timeframeZh": "周线",
+          "smaPeriod": 200,
+          "maName": "周线SMA200",
+          "depth": 2,
+          "depthLabel": "周线第二买点",
+          "value": 300.94,
+          "rising": true,
+          "distancePct": 16.0314,
+          "enoughHistory": true,
+          "sample": 859,
+          "required": 200,
+          "historicalTouches": 15,
+          "historicalSuccesses": 15,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2023-04-28",
+              "trough": 152.37,
+              "min_dist_pct": -14.6063,
+              "bounce_pct": 84.6689
+            },
+            {
+              "trough_date": "2023-11-03",
+              "trough": 194.07,
+              "min_dist_pct": -6.6191,
+              "bounce_pct": 30.623
+            },
+            {
+              "trough_date": "2024-04-26",
+              "trough": 138.8,
+              "min_dist_pct": -38.9419,
+              "bounce_pct": 214.2867
+            },
+            {
+              "trough_date": "2024-11-08",
+              "trough": 238.88,
+              "min_dist_pct": 0.9251,
+              "bounce_pct": 82.6147
+            },
+            {
+              "trough_date": "2025-03-14",
+              "trough": 217.02,
+              "min_dist_pct": -12.5384,
+              "bounce_pct": 102.9306
+            },
+            {
+              "trough_date": "2025-04-11",
+              "trough": 214.25,
+              "min_dist_pct": -13.9996,
+              "bounce_pct": 113.0968
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 14.174,
+          "periodLowDistPct": 14.174,
+          "note": "收盘距该线 +16.03%，本周最低价距该线 +14.17%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 30,
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "value": 355.75,
+          "rising": true,
+          "distancePct": -1.8429,
+          "enoughHistory": true,
+          "sample": 199,
+          "required": 30,
+          "historicalTouches": 12,
+          "historicalSuccesses": 12,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2019-06-28",
+              "trough": 11.8,
+              "min_dist_pct": -41.6095,
+              "bounce_pct": 1307.7633
+            },
+            {
+              "trough_date": "2022-06-30",
+              "trough": 208.69,
+              "min_dist_pct": 0.302,
+              "bounce_pct": 42.386
+            },
+            {
+              "trough_date": "2023-01-31",
+              "trough": 101.81,
+              "min_dist_pct": -58.5596,
+              "bounce_pct": 297.407
+            },
+            {
+              "trough_date": "2025-04-30",
+              "trough": 214.25,
+              "min_dist_pct": -9.077,
+              "bounce_pct": 113.0968
+            },
+            {
+              "trough_date": "2026-07-31",
+              "trough": 297.38,
+              "min_dist_pct": -8.2519,
+              "bounce_pct": 34.4441
+            },
+            {
+              "trough_date": "2026-11-27",
+              "trough": 338.15,
+              "min_dist_pct": -3.2704,
+              "bounce_pct": 12.4176
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -3.4142,
+          "periodLowDistPct": -3.4142,
+          "note": "收盘距该线 -1.84%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 60,
+          "maName": "月线SMA60",
+          "depth": 2,
+          "depthLabel": "月线第二买点",
+          "value": 293.18,
+          "rising": false,
+          "distancePct": 19.1056,
+          "enoughHistory": true,
+          "sample": 199,
+          "required": 60,
+          "historicalTouches": 5,
+          "historicalSuccesses": 5,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2018-10-31",
+              "trough": 16.52,
+              "min_dist_pct": -2.1377,
+              "bounce_pct": 41.4538
+            },
+            {
+              "trough_date": "2019-06-28",
+              "trough": 11.8,
+              "min_dist_pct": -33.0437,
+              "bounce_pct": 708.3847
+            },
+            {
+              "trough_date": "2023-01-31",
+              "trough": 101.81,
+              "min_dist_pct": -25.6659,
+              "bounce_pct": 162.6756
+            },
+            {
+              "trough_date": "2024-04-30",
+              "trough": 138.8,
+              "min_dist_pct": -25.4446,
+              "bounce_pct": 191.4986
+            },
+            {
+              "trough_date": "2025-04-30",
+              "trough": 214.25,
+              "min_dist_pct": -9.2895,
+              "bounce_pct": 113.0968
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 17.1989,
+          "periodLowDistPct": 17.1989,
+          "note": "均线向下，即使价格接近也不记为买点。收盘距该线 +19.11%，本周最低价距该线 +17.20%",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 10,
+          "maName": "季线SMA10",
+          "depth": 1,
+          "depthLabel": "季线第一买点",
+          "value": 363.31,
+          "rising": true,
+          "distancePct": -3.886,
+          "enoughHistory": true,
+          "sample": 67,
+          "required": 10,
+          "historicalTouches": 5,
+          "historicalSuccesses": 5,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2012-09-28",
+              "trough": 1.7,
+              "min_dist_pct": -8.3696,
+              "bounce_pct": 850.9406
+            },
+            {
+              "trough_date": "2016-03-31",
+              "trough": 9.4,
+              "min_dist_pct": -37.0099,
+              "bounce_pct": 156.3701
+            },
+            {
+              "trough_date": "2019-06-28",
+              "trough": 11.8,
+              "min_dist_pct": -41.0491,
+              "bounce_pct": 2090.7455
+            },
+            {
+              "trough_date": "2023-03-31",
+              "trough": 101.81,
+              "min_dist_pct": -58.8605,
+              "bounce_pct": 341.7248
+            },
+            {
+              "trough_date": "2026-09-30",
+              "trough": 297.38,
+              "min_dist_pct": -14.5894,
+              "bounce_pct": 27.8297
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": -5.4246,
+          "periodLowDistPct": -6.9247,
+          "note": "本期（季线）最低价距该线 -6.92%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "priorTagInPeriod": true
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 20,
+          "maName": "季线SMA20",
+          "depth": 2,
+          "depthLabel": "季线第二买点",
+          "value": 297.34,
+          "rising": false,
+          "distancePct": 17.4383,
+          "enoughHistory": true,
+          "sample": 67,
+          "required": 20,
+          "historicalTouches": 5,
+          "historicalSuccesses": 5,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2016-03-31",
+              "trough": 9.4,
+              "min_dist_pct": 1.0524,
+              "bounce_pct": 156.3701
+            },
+            {
+              "trough_date": "2019-06-28",
+              "trough": 11.8,
+              "min_dist_pct": -32.8646,
+              "bounce_pct": 2090.7455
+            },
+            {
+              "trough_date": "2023-03-31",
+              "trough": 101.81,
+              "min_dist_pct": -28.9254,
+              "bounce_pct": 296.6605
+            },
+            {
+              "trough_date": "2024-06-28",
+              "trough": 138.8,
+              "min_dist_pct": -28.8709,
+              "bounce_pct": 224.0058
+            },
+            {
+              "trough_date": "2026-09-30",
+              "trough": 297.38,
+              "min_dist_pct": -0.0379,
+              "bounce_pct": 27.8297
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 15.5583,
+          "periodLowDistPct": 13.7253,
+          "note": "均线向下，即使价格接近也不记为买点。收盘距该线 +17.44%，本周最低价距该线 +15.56%",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 5,
+          "maName": "年线SMA5",
+          "depth": 1,
+          "depthLabel": "年线第一买点",
+          "value": 314.88,
+          "rising": false,
+          "distancePct": 10.8955,
+          "enoughHistory": true,
+          "sample": 17,
+          "required": 5,
+          "historicalTouches": 2,
+          "historicalSuccesses": 2,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2016-12-30",
+              "trough": 9.4,
+              "min_dist_pct": -63.5229,
+              "bounce_pct": 4194.6475
+            },
+            {
+              "trough_date": "2023-12-29",
+              "trough": 101.81,
+              "min_dist_pct": -49.0823,
+              "bounce_pct": 341.7248
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 9.1202,
+          "periodLowDistPct": -5.5583,
+          "note": "均线向下，即使价格接近也不记为买点。收盘距该线 +10.90%，本周最低价距该线 +9.12%",
+          "priorTagInPeriod": true
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 10,
+          "maName": "年线SMA10",
+          "depth": 2,
+          "depthLabel": "年线第二买点",
+          "value": 223.27,
+          "rising": true,
+          "distancePct": 56.3963,
+          "enoughHistory": true,
+          "sample": 17,
+          "required": 10,
+          "historicalTouches": 2,
+          "historicalSuccesses": 2,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2019-12-31",
+              "trough": 11.8,
+              "min_dist_pct": -36.036,
+              "bounce_pct": 3322.5664
+            },
+            {
+              "trough_date": "2023-12-29",
+              "trough": 101.81,
+              "min_dist_pct": -5.2974,
+              "bounce_pct": 341.7248
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 53.8926,
+          "periodLowDistPct": 33.1915,
+          "note": "收盘距该线 +56.40%，本周最低价距该线 +53.89%，未进入触发带",
+          "priorTagInPeriod": false
+        }
+      ],
+      "thisWeekTriggers": [
+        {
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线第一买点",
+          "distancePct": -1.4558,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 -1.46%，落在±2%以内，且均线向上"
+        },
+        {
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "distancePct": -1.8429,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 -1.84%，落在±2%以内，且均线向上"
+        }
+      ],
+      "triggeredThisWeek": true,
+      "nearestBuyPoint": {
+        "maName": "周线SMA125",
+        "depth": 1,
+        "depthLabel": "周线第一买点",
+        "distancePct": -1.4558,
+        "triggerType": "close_within_2pct",
+        "note": "收盘距该线 -1.46%，落在±2%以内，且均线向上"
+      },
+      "rankTier": "triggered",
+      "proximityScore": -1.4558,
+      "maxTriggeredDepth": 1,
+      "rankScore": -101.4558,
+      "rank": 2,
+      "summary": "本周触发：周线第一买点（周线SMA125，收盘距该线 -1.46%）；月线第一买点（月线SMA30，收盘距该线 -1.84%）。其中收盘踩在周线第一买点（周线SMA125，-1.46%）、月线第一买点（月线SMA30，-1.84%）。",
+      "charts": [
+        "charts/TSLA_selected.png",
+        "charts/TSLA_composite.png",
+        "charts/TSLA_monthly.png",
+        "charts/TSLA_weekly.png"
+      ],
+      "history": {
+        "firstDateUsed": "2010-06-29",
+        "nDaily": 4140,
+        "nWeekly": 859,
+        "nMonthly": 199,
+        "nQuarterly": 67,
+        "nYearly": 17
       }
     },
     {
@@ -665,11 +1151,11 @@
       "ticker": "VOO",
       "yahooSymbol": "VOO",
       "isPrivate": false,
-      "lastClose": 669.37,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 648.43,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 667.09,
-      "monthLow": 667.09,
+      "weekLow": 645.12,
+      "monthLow": 645.12,
       "quarterLow": 631.24,
       "yearLow": 575.3,
       "buyPointSelectionRationale": "VOO只有2010年以来的行情，125月线尚未被价格触及，不能套用伯克希尔的125月线。图上2020、2022年的主要支撑在30月线和125周线；更浅的回撤常在20月线和52周线结束，故月线第一买点用SMA20、第二买点用SMA30、第三买点用SMA60（2020年接近）。季线SMA20作为第二买点，主要依据2020年那次深回撤，样本较少，已在图上标明。年线SMA5在2022年被明确回踩。",
@@ -682,11 +1168,11 @@
           "maName": "周线SMA52",
           "depth": 1,
           "depthLabel": "周线第一买点",
-          "value": 662.42,
+          "value": 662.97,
           "rising": true,
-          "distancePct": 1.0492,
+          "distancePct": -2.1935,
           "enoughHistory": true,
-          "sample": 848,
+          "sample": 849,
           "required": 52,
           "historicalTouches": 26,
           "historicalSuccesses": 23,
@@ -729,12 +1215,12 @@
               "bounce_pct": 24.3853
             }
           ],
-          "triggeredThisWeek": true,
-          "triggerType": "close_within_2pct",
-          "weekLowDistPct": 0.7042,
-          "periodLowDistPct": 0.7042,
-          "note": "收盘距该线 +1.05%，落在±2%以内，且均线向上",
-          "priorTagInPeriod": false
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": -2.6927,
+          "periodLowDistPct": -2.6927,
+          "note": "本期（周线）最低价距该线 -2.69%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "priorTagInPeriod": true
         },
         {
           "timeframe": "weekly",
@@ -743,11 +1229,11 @@
           "maName": "周线SMA125",
           "depth": 2,
           "depthLabel": "周线第二买点",
-          "value": 592.2,
+          "value": 593.46,
           "rising": true,
-          "distancePct": 13.0314,
+          "distancePct": 9.2631,
           "enoughHistory": true,
-          "sample": 848,
+          "sample": 849,
           "required": 125,
           "historicalTouches": 12,
           "historicalSuccesses": 12,
@@ -792,9 +1278,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 12.6455,
-          "periodLowDistPct": 12.6455,
-          "note": "收盘距该线 +13.03%，本周最低价距该线 +12.65%，未进入触发带",
+          "weekLowDistPct": 8.7053,
+          "periodLowDistPct": 8.7053,
+          "note": "收盘距该线 +9.26%，本周最低价距该线 +8.71%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -804,9 +1290,9 @@
           "maName": "月线SMA20",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 636.42,
+          "value": 635.37,
           "rising": true,
-          "distancePct": 5.178,
+          "distancePct": 2.0556,
           "enoughHistory": true,
           "sample": 196,
           "required": 20,
@@ -851,11 +1337,11 @@
               "bounce_pct": 22.2112
             }
           ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 4.819,
-          "periodLowDistPct": 4.819,
-          "note": "收盘距该线 +5.18%，本周最低价距该线 +4.82%，未进入触发带",
+          "triggeredThisWeek": true,
+          "triggerType": "week_tag_and_hold",
+          "weekLowDistPct": 1.5347,
+          "periodLowDistPct": 1.5347,
+          "note": "本周最低价距该线 +1.53%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.06%），且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -865,9 +1351,9 @@
           "maName": "月线SMA30",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 596.71,
+          "value": 596.01,
           "rising": true,
-          "distancePct": 12.1774,
+          "distancePct": 8.7954,
           "enoughHistory": true,
           "sample": 196,
           "required": 30,
@@ -914,9 +1400,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.7945,
-          "periodLowDistPct": 11.7945,
-          "note": "收盘距该线 +12.18%，本周最低价距该线 +11.79%，未进入触发带",
+          "weekLowDistPct": 8.2401,
+          "periodLowDistPct": 8.2401,
+          "note": "收盘距该线 +8.80%，本周最低价距该线 +8.24%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -926,9 +1412,9 @@
           "maName": "月线SMA60",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 490.6,
+          "value": 490.25,
           "rising": true,
-          "distancePct": 36.4402,
+          "distancePct": 32.266,
           "enoughHistory": true,
           "sample": 196,
           "required": 60,
@@ -945,9 +1431,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 35.9744,
-          "periodLowDistPct": 35.9744,
-          "note": "收盘距该线 +36.44%，本周最低价距该线 +35.97%，未进入触发带",
+          "weekLowDistPct": 31.5908,
+          "periodLowDistPct": 31.5908,
+          "note": "收盘距该线 +32.27%，本周最低价距该线 +31.59%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -957,9 +1443,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 598.45,
+          "value": 596.36,
           "rising": true,
-          "distancePct": 11.8498,
+          "distancePct": 8.7312,
           "enoughHistory": true,
           "sample": 66,
           "required": 10,
@@ -1006,9 +1492,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.4679,
-          "periodLowDistPct": 5.4783,
-          "note": "收盘距该线 +11.85%，本周最低价距该线 +11.47%，未进入触发带",
+          "weekLowDistPct": 8.1762,
+          "periodLowDistPct": 5.8487,
+          "note": "收盘距该线 +8.73%，本周最低价距该线 +8.18%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1018,9 +1504,9 @@
           "maName": "季线SMA20",
           "depth": 2,
           "depthLabel": "季线第二买点",
-          "value": 492.47,
+          "value": 491.42,
           "rising": true,
-          "distancePct": 35.921,
+          "distancePct": 31.9495,
           "enoughHistory": true,
           "sample": 66,
           "required": 20,
@@ -1037,9 +1523,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 35.457,
-          "periodLowDistPct": 28.1784,
-          "note": "收盘距该线 +35.92%，本周最低价距该线 +35.46%，未进入触发带",
+          "weekLowDistPct": 31.2759,
+          "periodLowDistPct": 28.4514,
+          "note": "收盘距该线 +31.95%，本周最低价距该线 +31.28%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1049,9 +1535,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 515.06,
+          "value": 510.87,
           "rising": true,
-          "distancePct": 29.9604,
+          "distancePct": 26.9269,
           "enoughHistory": true,
           "sample": 17,
           "required": 5,
@@ -1086,9 +1572,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 29.5168,
-          "periodLowDistPct": 11.6966,
-          "note": "收盘距该线 +29.96%，本周最低价距该线 +29.52%，未进入触发带",
+          "weekLowDistPct": 26.279,
+          "periodLowDistPct": 12.6123,
+          "note": "收盘距该线 +26.93%，本周最低价距该线 +26.28%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1098,9 +1584,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 398.67,
+          "value": 396.57,
           "rising": true,
-          "distancePct": 67.9017,
+          "distancePct": 63.5081,
           "enoughHistory": true,
           "sample": 17,
           "required": 10,
@@ -1117,37 +1603,37 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 67.3286,
-          "periodLowDistPct": 44.3059,
-          "note": "收盘距该线 +67.90%，本周最低价距该线 +67.33%，未进入触发带",
+          "weekLowDistPct": 62.6734,
+          "periodLowDistPct": 45.0679,
+          "note": "收盘距该线 +63.51%，本周最低价距该线 +62.67%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
       "thisWeekTriggers": [
         {
-          "maName": "周线SMA52",
+          "maName": "月线SMA20",
           "depth": 1,
-          "depthLabel": "周线第一买点",
-          "distancePct": 1.0492,
-          "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +1.05%，落在±2%以内，且均线向上"
+          "depthLabel": "月线第一买点",
+          "distancePct": 2.0556,
+          "triggerType": "week_tag_and_hold",
+          "note": "本周最低价距该线 +1.53%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.06%），且均线向上"
         }
       ],
       "triggeredThisWeek": true,
       "nearestBuyPoint": {
-        "maName": "周线SMA52",
+        "maName": "月线SMA20",
         "depth": 1,
-        "depthLabel": "周线第一买点",
-        "distancePct": 1.0492,
-        "triggerType": "close_within_2pct",
-        "note": "收盘距该线 +1.05%，落在±2%以内，且均线向上"
+        "depthLabel": "月线第一买点",
+        "distancePct": 2.0556,
+        "triggerType": "week_tag_and_hold",
+        "note": "本周最低价距该线 +1.53%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.06%），且均线向上"
       },
       "rankTier": "triggered",
-      "proximityScore": 1.0492,
+      "proximityScore": 2.0556,
       "maxTriggeredDepth": 1,
-      "rankScore": -98.9508,
-      "rank": 2,
-      "summary": "本周触发：周线第一买点（周线SMA52，收盘距该线 +1.05%）。其中收盘踩在周线第一买点（周线SMA52，+1.05%）。",
+      "rankScore": -97.9444,
+      "rank": 3,
+      "summary": "本周触发：月线第一买点（月线SMA20，收盘距该线 +2.06%）。其中本周最低价触及月线第一买点（月线SMA20）后收盘站稳。",
       "charts": [
         "charts/VOO_selected.png",
         "charts/VOO_composite.png",
@@ -1156,479 +1642,10 @@
       ],
       "history": {
         "firstDateUsed": "2010-09-09",
-        "nDaily": 4085,
-        "nWeekly": 848,
+        "nDaily": 4090,
+        "nWeekly": 849,
         "nMonthly": 196,
         "nQuarterly": 66,
-        "nYearly": 17
-      }
-    },
-    {
-      "name": "特斯拉",
-      "ticker": "TSLA",
-      "yahooSymbol": "TSLA",
-      "isPrivate": false,
-      "lastClose": 410.65,
-      "lastCloseDate": "2026-12-04",
-      "currency": "USD",
-      "weekLow": 404.11,
-      "monthLow": 408.36,
-      "quarterLow": 338.15,
-      "yearLow": 297.38,
-      "buyPointSelectionRationale": "特斯拉波动远大于伯克希尔，125月线从未被触及，不能照搬第三买点。图上2019年、尤其是2022–2024年的调整，主要在30月线与60月线、125周线与200周线一带完成；2022–23年季线SMA20也提供过可辨认的支撑，故列为从图上读出的季线第二买点。年线SMA5在2022–23年被明显回踩。这类买点被击穿的情况多于消费品公司，使用时需要更宽的容错。",
-      "sameLengthsAsBerkshireButIndependentlySupported": false,
-      "buyPoints": [
-        {
-          "timeframe": "weekly",
-          "timeframeZh": "周线",
-          "smaPeriod": 125,
-          "maName": "周线SMA125",
-          "depth": 1,
-          "depthLabel": "周线第一买点",
-          "value": 353.47,
-          "rising": true,
-          "distancePct": 16.1772,
-          "enoughHistory": true,
-          "sample": 858,
-          "required": 125,
-          "historicalTouches": 25,
-          "historicalSuccesses": 25,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2025-03-14",
-              "trough": 217.02,
-              "min_dist_pct": -6.2646,
-              "bounce_pct": 102.9306
-            },
-            {
-              "trough_date": "2025-04-11",
-              "trough": 214.25,
-              "min_dist_pct": -8.0704,
-              "bounce_pct": 113.0968
-            },
-            {
-              "trough_date": "2026-07-31",
-              "trough": 297.38,
-              "min_dist_pct": -8.9853,
-              "bounce_pct": 34.4441
-            },
-            {
-              "trough_date": "2026-10-02",
-              "trough": 345.88,
-              "min_dist_pct": 1.6335,
-              "bounce_pct": 15.5921
-            },
-            {
-              "trough_date": "2026-10-16",
-              "trough": 349.33,
-              "min_dist_pct": 1.7367,
-              "bounce_pct": 14.4505
-            },
-            {
-              "trough_date": "2026-11-06",
-              "trough": 338.15,
-              "min_dist_pct": -2.8696,
-              "bounce_pct": 15.3985
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 14.327,
-          "periodLowDistPct": 14.327,
-          "note": "收盘距该线 +16.18%，本周最低价距该线 +14.33%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "weekly",
-          "timeframeZh": "周线",
-          "smaPeriod": 200,
-          "maName": "周线SMA200",
-          "depth": 2,
-          "depthLabel": "周线第二买点",
-          "value": 300.18,
-          "rising": true,
-          "distancePct": 36.8,
-          "enoughHistory": true,
-          "sample": 858,
-          "required": 200,
-          "historicalTouches": 15,
-          "historicalSuccesses": 15,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2023-04-28",
-              "trough": 152.37,
-              "min_dist_pct": -14.6063,
-              "bounce_pct": 84.6689
-            },
-            {
-              "trough_date": "2023-11-03",
-              "trough": 194.07,
-              "min_dist_pct": -6.6191,
-              "bounce_pct": 30.623
-            },
-            {
-              "trough_date": "2024-04-26",
-              "trough": 138.8,
-              "min_dist_pct": -38.9419,
-              "bounce_pct": 214.2867
-            },
-            {
-              "trough_date": "2024-11-08",
-              "trough": 238.88,
-              "min_dist_pct": 0.9251,
-              "bounce_pct": 82.6147
-            },
-            {
-              "trough_date": "2025-03-14",
-              "trough": 217.02,
-              "min_dist_pct": -12.5384,
-              "bounce_pct": 102.9306
-            },
-            {
-              "trough_date": "2025-04-11",
-              "trough": 214.25,
-              "min_dist_pct": -13.9996,
-              "bounce_pct": 113.0968
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 34.6213,
-          "periodLowDistPct": 34.6213,
-          "note": "收盘距该线 +36.80%，本周最低价距该线 +34.62%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 30,
-          "maName": "月线SMA30",
-          "depth": 1,
-          "depthLabel": "月线第一买点",
-          "value": 357.79,
-          "rising": true,
-          "distancePct": 14.7725,
-          "enoughHistory": true,
-          "sample": 199,
-          "required": 30,
-          "historicalTouches": 12,
-          "historicalSuccesses": 12,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2019-06-28",
-              "trough": 11.8,
-              "min_dist_pct": -41.6095,
-              "bounce_pct": 1307.7633
-            },
-            {
-              "trough_date": "2022-06-30",
-              "trough": 208.69,
-              "min_dist_pct": 0.302,
-              "bounce_pct": 42.386
-            },
-            {
-              "trough_date": "2023-01-31",
-              "trough": 101.81,
-              "min_dist_pct": -58.5596,
-              "bounce_pct": 297.407
-            },
-            {
-              "trough_date": "2025-04-30",
-              "trough": 214.25,
-              "min_dist_pct": -9.077,
-              "bounce_pct": 113.0968
-            },
-            {
-              "trough_date": "2026-07-31",
-              "trough": 297.38,
-              "min_dist_pct": -8.2519,
-              "bounce_pct": 34.4441
-            },
-            {
-              "trough_date": "2026-11-27",
-              "trough": 338.15,
-              "min_dist_pct": -3.2704,
-              "bounce_pct": 12.4176
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 12.9447,
-          "periodLowDistPct": 14.1325,
-          "note": "收盘距该线 +14.77%，本周最低价距该线 +12.94%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 60,
-          "maName": "月线SMA60",
-          "depth": 2,
-          "depthLabel": "月线第二买点",
-          "value": 294.2,
-          "rising": true,
-          "distancePct": 39.5814,
-          "enoughHistory": true,
-          "sample": 199,
-          "required": 60,
-          "historicalTouches": 5,
-          "historicalSuccesses": 5,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2018-10-31",
-              "trough": 16.52,
-              "min_dist_pct": -2.1377,
-              "bounce_pct": 41.4538
-            },
-            {
-              "trough_date": "2019-06-28",
-              "trough": 11.8,
-              "min_dist_pct": -33.0437,
-              "bounce_pct": 708.3847
-            },
-            {
-              "trough_date": "2023-01-31",
-              "trough": 101.81,
-              "min_dist_pct": -25.6659,
-              "bounce_pct": 162.6756
-            },
-            {
-              "trough_date": "2024-04-30",
-              "trough": 138.8,
-              "min_dist_pct": -25.4446,
-              "bounce_pct": 191.4986
-            },
-            {
-              "trough_date": "2025-04-30",
-              "trough": 214.25,
-              "min_dist_pct": -9.2895,
-              "bounce_pct": 113.0968
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 37.3584,
-          "periodLowDistPct": 38.803,
-          "note": "收盘距该线 +39.58%，本周最低价距该线 +37.36%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 10,
-          "maName": "季线SMA10",
-          "depth": 1,
-          "depthLabel": "季线第一买点",
-          "value": 369.45,
-          "rising": true,
-          "distancePct": 11.1505,
-          "enoughHistory": true,
-          "sample": 67,
-          "required": 10,
-          "historicalTouches": 5,
-          "historicalSuccesses": 5,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2012-09-28",
-              "trough": 1.7,
-              "min_dist_pct": -8.3696,
-              "bounce_pct": 850.9406
-            },
-            {
-              "trough_date": "2016-03-31",
-              "trough": 9.4,
-              "min_dist_pct": -37.0099,
-              "bounce_pct": 156.3701
-            },
-            {
-              "trough_date": "2019-06-28",
-              "trough": 11.8,
-              "min_dist_pct": -41.0491,
-              "bounce_pct": 2090.7455
-            },
-            {
-              "trough_date": "2023-03-31",
-              "trough": 101.81,
-              "min_dist_pct": -58.8605,
-              "bounce_pct": 341.7248
-            },
-            {
-              "trough_date": "2026-09-30",
-              "trough": 297.38,
-              "min_dist_pct": -14.5894,
-              "bounce_pct": 27.8297
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 9.3803,
-          "periodLowDistPct": -8.473,
-          "note": "本期（季线）最低价距该线 -8.47%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
-          "priorTagInPeriod": true
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 20,
-          "maName": "季线SMA20",
-          "depth": 2,
-          "depthLabel": "季线第二买点",
-          "value": 300.41,
-          "rising": true,
-          "distancePct": 36.6955,
-          "enoughHistory": true,
-          "sample": 67,
-          "required": 20,
-          "historicalTouches": 5,
-          "historicalSuccesses": 5,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2016-03-31",
-              "trough": 9.4,
-              "min_dist_pct": 1.0524,
-              "bounce_pct": 156.3701
-            },
-            {
-              "trough_date": "2019-06-28",
-              "trough": 11.8,
-              "min_dist_pct": -32.8646,
-              "bounce_pct": 2090.7455
-            },
-            {
-              "trough_date": "2023-03-31",
-              "trough": 101.81,
-              "min_dist_pct": -28.9254,
-              "bounce_pct": 296.6605
-            },
-            {
-              "trough_date": "2024-06-28",
-              "trough": 138.8,
-              "min_dist_pct": -28.8709,
-              "bounce_pct": 224.0058
-            },
-            {
-              "trough_date": "2026-09-30",
-              "trough": 297.38,
-              "min_dist_pct": -0.0379,
-              "bounce_pct": 27.8297
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 34.5185,
-          "periodLowDistPct": 12.562,
-          "note": "收盘距该线 +36.70%，本周最低价距该线 +34.52%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 5,
-          "maName": "年线SMA5",
-          "depth": 1,
-          "depthLabel": "年线第一买点",
-          "value": 327.17,
-          "rising": true,
-          "distancePct": 25.5143,
-          "enoughHistory": true,
-          "sample": 17,
-          "required": 5,
-          "historicalTouches": 2,
-          "historicalSuccesses": 2,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2016-12-30",
-              "trough": 9.4,
-              "min_dist_pct": -63.5229,
-              "bounce_pct": 4194.6475
-            },
-            {
-              "trough_date": "2023-12-29",
-              "trough": 101.81,
-              "min_dist_pct": -49.0823,
-              "bounce_pct": 341.7248
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 23.5153,
-          "periodLowDistPct": -9.1065,
-          "note": "本期（年线）最低价距该线 -9.11%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
-          "priorTagInPeriod": true
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 10,
-          "maName": "年线SMA10",
-          "depth": 2,
-          "depthLabel": "年线第二买点",
-          "value": 229.42,
-          "rising": true,
-          "distancePct": 78.996,
-          "enoughHistory": true,
-          "sample": 17,
-          "required": 10,
-          "historicalTouches": 2,
-          "historicalSuccesses": 2,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2019-12-31",
-              "trough": 11.8,
-              "min_dist_pct": -36.036,
-              "bounce_pct": 3322.5664
-            },
-            {
-              "trough_date": "2023-12-29",
-              "trough": 101.81,
-              "min_dist_pct": -5.2974,
-              "bounce_pct": 341.7248
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 76.1453,
-          "periodLowDistPct": 29.6234,
-          "note": "收盘距该线 +79.00%，本周最低价距该线 +76.15%，未进入触发带",
-          "priorTagInPeriod": false
-        }
-      ],
-      "thisWeekTriggers": [],
-      "triggeredThisWeek": false,
-      "nearestBuyPoint": {
-        "maName": "季线SMA10",
-        "depth": 1,
-        "depthLabel": "季线第一买点",
-        "distancePct": 11.1505,
-        "triggerType": null,
-        "note": "本期（季线）最低价距该线 -8.47%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发"
-      },
-      "rankTier": "none",
-      "proximityScore": 11.1505,
-      "maxTriggeredDepth": 0,
-      "rankScore": 1011.1505,
-      "rank": 3,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+11.15%。",
-      "charts": [
-        "charts/TSLA_selected.png",
-        "charts/TSLA_composite.png",
-        "charts/TSLA_monthly.png",
-        "charts/TSLA_weekly.png"
-      ],
-      "history": {
-        "firstDateUsed": "2010-06-29",
-        "nDaily": 4135,
-        "nWeekly": 858,
-        "nMonthly": 199,
-        "nQuarterly": 67,
         "nYearly": 17
       }
     },
@@ -1637,11 +1654,11 @@
       "ticker": "BRK.B",
       "yahooSymbol": "BRK-B",
       "isPrivate": false,
-      "lastClose": 581.95,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 560.72,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 567.13,
-      "monthLow": 567.13,
+      "weekLow": 559.62,
+      "monthLow": 559.62,
       "quarterLow": 495.96,
       "yearLow": 464.01,
       "buyPointSelectionRationale": "以用户给出的伯克希尔分层做校准，并与1996年以来复权图核对：月线SMA30是常态回踩的第一买点（2010、2011、2016、2018–19、2020、2022、2026年4月等）；跌到SMA60为第二买点（2009、2011、2020）；只有大熊市才到SMA125第三买点（2008年11月、2009年2月，2011年9月也曾接近）。周线只采用SMA125，2000–2003、2008–09、2011、2016、2020、2022、2026年4月多次在该线附近获得支撑。季线采用SMA10为第一买点、SMA30为第三买点；季线SMA20历史上也有支撑，但用户未给出第二买点，本报告不自行发明。年线SMA5为第一买点（2000、2016、2020），SMA10为第二买点（2009、2020）。",
@@ -1654,11 +1671,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 490.98,
+          "value": 491.99,
           "rising": true,
-          "distancePct": 18.5288,
+          "distancePct": 13.9703,
           "enoughHistory": true,
-          "sample": 1596,
+          "sample": 1597,
           "required": 125,
           "historicalTouches": 36,
           "historicalSuccesses": 36,
@@ -1703,9 +1720,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 15.5103,
-          "periodLowDistPct": 15.5103,
-          "note": "收盘距该线 +18.53%，本周最低价距该线 +15.51%，未进入触发带",
+          "weekLowDistPct": 13.7467,
+          "periodLowDistPct": 13.7467,
+          "note": "收盘距该线 +13.97%，本周最低价距该线 +13.75%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1715,9 +1732,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 496.56,
+          "value": 495.85,
           "rising": true,
-          "distancePct": 17.1964,
+          "distancePct": 13.0821,
           "enoughHistory": true,
           "sample": 368,
           "required": 30,
@@ -1764,9 +1781,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 14.2119,
-          "periodLowDistPct": 14.2119,
-          "note": "收盘距该线 +17.20%，本周最低价距该线 +14.21%，未进入触发带",
+          "weekLowDistPct": 12.8603,
+          "periodLowDistPct": 12.8603,
+          "note": "收盘距该线 +13.08%，本周最低价距该线 +12.86%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1776,9 +1793,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 417.25,
+          "value": 416.9,
           "rising": true,
-          "distancePct": 39.4719,
+          "distancePct": 34.4979,
           "enoughHistory": true,
           "sample": 368,
           "required": 60,
@@ -1825,9 +1842,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 35.9201,
-          "periodLowDistPct": 35.9201,
-          "note": "收盘距该线 +39.47%，本周最低价距该线 +35.92%，未进入触发带",
+          "weekLowDistPct": 34.2341,
+          "periodLowDistPct": 34.2341,
+          "note": "收盘距该线 +34.50%，本周最低价距该线 +34.23%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1837,9 +1854,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 308.7,
+          "value": 308.53,
           "rising": true,
-          "distancePct": 88.5162,
+          "distancePct": 81.7389,
           "enoughHistory": true,
           "sample": 368,
           "required": 125,
@@ -1868,9 +1885,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 83.7154,
-          "periodLowDistPct": 83.7154,
-          "note": "收盘距该线 +88.52%，本周最低价距该线 +83.72%，未进入触发带",
+          "weekLowDistPct": 81.3824,
+          "periodLowDistPct": 81.3824,
+          "note": "收盘距该线 +81.74%，本周最低价距该线 +81.38%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1880,9 +1897,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 499.68,
+          "value": 497.55,
           "rising": true,
-          "distancePct": 16.4652,
+          "distancePct": 12.6953,
           "enoughHistory": true,
           "sample": 123,
           "required": 10,
@@ -1929,9 +1946,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 13.4993,
-          "periodLowDistPct": -0.7439,
-          "note": "本期（季线）最低价距该线 -0.74%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 12.4742,
+          "periodLowDistPct": -0.3204,
+          "note": "本期（季线）最低价距该线 -0.32%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -1941,9 +1958,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 357.62,
+          "value": 356.91,
           "rising": true,
-          "distancePct": 62.7275,
+          "distancePct": 57.102,
           "enoughHistory": true,
           "sample": 123,
           "required": 30,
@@ -1972,9 +1989,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 58.5835,
-          "periodLowDistPct": 38.6826,
-          "note": "收盘距该线 +62.73%，本周最低价距该线 +58.58%，未进入触发带",
+          "weekLowDistPct": 56.7938,
+          "periodLowDistPct": 38.9576,
+          "note": "收盘距该线 +57.10%，本周最低价距该线 +56.79%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -1984,9 +2001,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 440.69,
+          "value": 436.44,
           "rising": true,
-          "distancePct": 32.0549,
+          "distancePct": 28.4753,
           "enoughHistory": true,
           "sample": 31,
           "required": 5,
@@ -2015,9 +2032,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 28.692,
-          "periodLowDistPct": 5.2922,
-          "note": "收盘距该线 +32.05%，本周最低价距该线 +28.69%，未进入触发带",
+          "weekLowDistPct": 28.2232,
+          "periodLowDistPct": 6.3165,
+          "note": "收盘距该线 +28.48%，本周最低价距该线 +28.22%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2027,9 +2044,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 336.32,
+          "value": 334.2,
           "rising": true,
-          "distancePct": 73.0341,
+          "distancePct": 67.7808,
           "enoughHistory": true,
           "sample": 31,
           "required": 10,
@@ -2052,9 +2069,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 68.6276,
-          "periodLowDistPct": 37.9664,
-          "note": "收盘距该线 +73.03%，本周最低价距该线 +68.63%，未进入触发带",
+          "weekLowDistPct": 67.4516,
+          "periodLowDistPct": 38.8428,
+          "note": "收盘距该线 +67.78%，本周最低价距该线 +67.45%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -2064,16 +2081,16 @@
         "maName": "季线SMA10",
         "depth": 1,
         "depthLabel": "季线第一买点",
-        "distancePct": 16.4652,
+        "distancePct": 12.6953,
         "triggerType": null,
-        "note": "本期（季线）最低价距该线 -0.74%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发"
+        "note": "本期（季线）最低价距该线 -0.32%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发"
       },
       "rankTier": "none",
-      "proximityScore": 16.4652,
+      "proximityScore": 12.6953,
       "maxTriggeredDepth": 0,
-      "rankScore": 1016.4652,
+      "rankScore": 1012.6953,
       "rank": 4,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+16.47%。",
+      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+12.70%。",
       "charts": [
         "charts/BRK-B_composite.png",
         "charts/BRK-B_selected.png",
@@ -2086,8 +2103,8 @@
       ],
       "history": {
         "firstDateUsed": "1996-05-09",
-        "nDaily": 7693,
-        "nWeekly": 1596,
+        "nDaily": 7698,
+        "nWeekly": 1597,
         "nMonthly": 368,
         "nQuarterly": 123,
         "nYearly": 31
@@ -2098,11 +2115,11 @@
       "ticker": "AAPL",
       "yahooSymbol": "AAPL",
       "isPrivate": false,
-      "lastClose": 345.87,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 338.65,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 343.72,
-      "monthLow": 343.72,
+      "weekLow": 338.15,
+      "monthLow": 338.15,
       "quarterLow": 325.08,
       "yearLow": 242.57,
       "buyPointSelectionRationale": "苹果自己的月线图支持与伯克希尔类似的分层，并非简单套用：2013、2016、2018–19、2022年多次在30月线一带止跌；2008–09年更深地回踩60月线附近。周线SMA125在上述同一批调整中也反复提供支撑。季线SMA10、年线SMA5分别是较常见的长周期第一买点，2008–09与2020年更接近年线SMA10。",
@@ -2115,11 +2132,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 257.3,
+          "value": 258.23,
           "rising": true,
-          "distancePct": 34.4251,
+          "distancePct": 31.1434,
           "enoughHistory": true,
-          "sample": 2400,
+          "sample": 2401,
           "required": 125,
           "historicalTouches": 45,
           "historicalSuccesses": 45,
@@ -2164,9 +2181,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 33.5895,
-          "periodLowDistPct": 33.5895,
-          "note": "收盘距该线 +34.43%，本周最低价距该线 +33.59%，未进入触发带",
+          "weekLowDistPct": 30.9498,
+          "periodLowDistPct": 30.9498,
+          "note": "收盘距该线 +31.14%，本周最低价距该线 +30.95%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2176,9 +2193,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 261.75,
+          "value": 261.51,
           "rising": true,
-          "distancePct": 32.1386,
+          "distancePct": 29.4993,
           "enoughHistory": true,
           "sample": 553,
           "required": 30,
@@ -2225,9 +2242,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 31.3172,
-          "periodLowDistPct": 31.3172,
-          "note": "收盘距该线 +32.14%，本周最低价距该线 +31.32%，未进入触发带",
+          "weekLowDistPct": 29.3081,
+          "periodLowDistPct": 29.3081,
+          "note": "收盘距该线 +29.50%，本周最低价距该线 +29.31%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2237,9 +2254,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 213.87,
+          "value": 213.75,
           "rising": true,
-          "distancePct": 61.7206,
+          "distancePct": 58.4338,
           "enoughHistory": true,
           "sample": 553,
           "required": 60,
@@ -2286,9 +2303,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 60.7153,
-          "periodLowDistPct": 60.7153,
-          "note": "收盘距该线 +61.72%，本周最低价距该线 +60.72%，未进入触发带",
+          "weekLowDistPct": 58.1999,
+          "periodLowDistPct": 58.1999,
+          "note": "收盘距该线 +58.43%，本周最低价距该线 +58.20%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2298,9 +2315,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 138.44,
+          "value": 138.38,
           "rising": true,
-          "distancePct": 149.8298,
+          "distancePct": 144.7168,
           "enoughHistory": true,
           "sample": 553,
           "required": 125,
@@ -2347,9 +2364,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 148.2769,
-          "periodLowDistPct": 148.2769,
-          "note": "收盘距该线 +149.83%，本周最低价距该线 +148.28%，未进入触发带",
+          "weekLowDistPct": 144.3555,
+          "periodLowDistPct": 144.3555,
+          "note": "收盘距该线 +144.72%，本周最低价距该线 +144.36%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2359,9 +2376,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 264.9,
+          "value": 264.18,
           "rising": true,
-          "distancePct": 30.5642,
+          "distancePct": 28.1881,
           "enoughHistory": true,
           "sample": 185,
           "required": 10,
@@ -2408,9 +2425,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 29.7526,
-          "periodLowDistPct": 22.7172,
-          "note": "收盘距该线 +30.56%，本周最低价距该线 +29.75%，未进入触发带",
+          "weekLowDistPct": 27.9988,
+          "periodLowDistPct": 23.0526,
+          "note": "收盘距该线 +28.19%，本周最低价距该线 +28.00%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2420,9 +2437,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 179.47,
+          "value": 179.23,
           "rising": true,
-          "distancePct": 92.7121,
+          "distancePct": 88.9426,
           "enoughHistory": true,
           "sample": 185,
           "required": 30,
@@ -2451,9 +2468,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 91.5142,
-          "periodLowDistPct": 81.13,
-          "note": "收盘距该线 +92.71%，本周最低价距该线 +91.51%，未进入触发带",
+          "weekLowDistPct": 88.6637,
+          "periodLowDistPct": 81.3732,
+          "note": "收盘距该线 +88.94%，本周最低价距该线 +88.66%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2463,9 +2480,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 236.57,
+          "value": 235.12,
           "rising": true,
-          "distancePct": 46.2039,
+          "distancePct": 44.0311,
           "enoughHistory": true,
           "sample": 47,
           "required": 5,
@@ -2512,9 +2529,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 45.2951,
-          "periodLowDistPct": 2.5397,
-          "note": "收盘距该线 +46.20%，本周最低价距该线 +45.30%，未进入触发带",
+          "weekLowDistPct": 43.8184,
+          "periodLowDistPct": 3.1694,
+          "note": "收盘距该线 +44.03%，本周最低价距该线 +43.82%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2524,9 +2541,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 163.23,
+          "value": 162.51,
           "rising": true,
-          "distancePct": 111.8863,
+          "distancePct": 108.385,
           "enoughHistory": true,
           "sample": 47,
           "required": 10,
@@ -2549,9 +2566,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 110.5692,
-          "periodLowDistPct": 48.6059,
-          "note": "收盘距该线 +111.89%，本周最低价距该线 +110.57%，未进入触发带",
+          "weekLowDistPct": 108.0773,
+          "periodLowDistPct": 49.2661,
+          "note": "收盘距该线 +108.39%，本周最低价距该线 +108.08%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -2561,16 +2578,16 @@
         "maName": "季线SMA10",
         "depth": 1,
         "depthLabel": "季线第一买点",
-        "distancePct": 30.5642,
+        "distancePct": 28.1881,
         "triggerType": null,
-        "note": "收盘距该线 +30.56%，本周最低价距该线 +29.75%，未进入触发带"
+        "note": "收盘距该线 +28.19%，本周最低价距该线 +28.00%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 30.5642,
+      "proximityScore": 28.1881,
       "maxTriggeredDepth": 0,
-      "rankScore": 1030.5642,
+      "rankScore": 1028.1881,
       "rank": 5,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+30.56%。",
+      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+28.19%。",
       "charts": [
         "charts/AAPL_selected.png",
         "charts/AAPL_composite.png",
@@ -2579,8 +2596,8 @@
       ],
       "history": {
         "firstDateUsed": "1980-12-12",
-        "nDaily": 11588,
-        "nWeekly": 2400,
+        "nDaily": 11593,
+        "nWeekly": 2401,
         "nMonthly": 553,
         "nQuarterly": 185,
         "nYearly": 47
@@ -2591,10 +2608,10 @@
       "ticker": "KO",
       "yahooSymbol": "KO",
       "isPrivate": false,
-      "lastClose": 95.72,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 94.18,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 93.61,
+      "weekLow": 93.96,
       "monthLow": 93.61,
       "quarterLow": 84.66,
       "yearLow": 65.62,
@@ -2608,11 +2625,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 71.91,
+          "value": 72.18,
           "rising": true,
-          "distancePct": 33.1063,
+          "distancePct": 30.4829,
           "enoughHistory": true,
-          "sample": 2971,
+          "sample": 2972,
           "required": 125,
           "historicalTouches": 47,
           "historicalSuccesses": 42,
@@ -2657,9 +2674,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 30.1722,
-          "periodLowDistPct": 30.1722,
-          "note": "收盘距该线 +33.11%，本周最低价距该线 +30.17%，未进入触发带",
+          "weekLowDistPct": 30.1781,
+          "periodLowDistPct": 30.1781,
+          "note": "收盘距该线 +30.48%，本周最低价距该线 +30.18%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2669,9 +2686,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 72.98,
+          "value": 72.93,
           "rising": true,
-          "distancePct": 31.1511,
+          "distancePct": 29.1319,
           "enoughHistory": true,
           "sample": 684,
           "required": 30,
@@ -2718,9 +2735,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 28.2601,
-          "periodLowDistPct": 28.2601,
-          "note": "收盘距该线 +31.15%，本周最低价距该线 +28.26%，未进入触发带",
+          "weekLowDistPct": 28.8303,
+          "periodLowDistPct": 28.3504,
+          "note": "收盘距该线 +29.13%，本周最低价距该线 +28.83%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2730,9 +2747,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 63.92,
+          "value": 63.9,
           "rising": true,
-          "distancePct": 49.7462,
+          "distancePct": 47.3962,
           "enoughHistory": true,
           "sample": 684,
           "required": 60,
@@ -2779,9 +2796,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 46.4453,
-          "periodLowDistPct": 46.4453,
-          "note": "收盘距该线 +49.75%，本周最低价距该线 +46.45%，未进入触发带",
+          "weekLowDistPct": 47.0519,
+          "periodLowDistPct": 46.5041,
+          "note": "收盘距该线 +47.40%，本周最低价距该线 +47.05%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2791,9 +2808,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 50.75,
+          "value": 50.74,
           "rising": true,
-          "distancePct": 88.6042,
+          "distancePct": 85.6149,
           "enoughHistory": true,
           "sample": 684,
           "required": 125,
@@ -2834,9 +2851,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 84.4467,
-          "periodLowDistPct": 84.4467,
-          "note": "收盘距该线 +88.60%，本周最低价距该线 +84.45%，未进入触发带",
+          "weekLowDistPct": 85.1813,
+          "periodLowDistPct": 84.4915,
+          "note": "收盘距该线 +85.61%，本周最低价距该线 +85.18%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2846,9 +2863,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 73.18,
+          "value": 73.02,
           "rising": true,
-          "distancePct": 30.8067,
+          "distancePct": 28.9736,
           "enoughHistory": true,
           "sample": 228,
           "required": 10,
@@ -2895,9 +2912,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 27.9232,
-          "periodLowDistPct": 15.6922,
-          "note": "收盘距该线 +30.81%，本周最低价距该线 +27.92%，未进入触发带",
+          "weekLowDistPct": 28.6723,
+          "periodLowDistPct": 15.9362,
+          "note": "收盘距该线 +28.97%，本周最低价距该线 +28.67%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2907,9 +2924,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 57.17,
+          "value": 57.12,
           "rising": true,
-          "distancePct": 67.4241,
+          "distancePct": 64.8785,
           "enoughHistory": true,
           "sample": 228,
           "required": 30,
@@ -2956,9 +2973,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 63.7335,
-          "periodLowDistPct": 48.0785,
-          "note": "收盘距该线 +67.42%，本周最低价距该线 +63.73%，未进入触发带",
+          "weekLowDistPct": 64.4933,
+          "periodLowDistPct": 48.2116,
+          "note": "收盘距该线 +64.88%，本周最低价距该线 +64.49%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -2968,9 +2985,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 66.76,
+          "value": 66.45,
           "rising": true,
-          "distancePct": 43.3792,
+          "distancePct": 41.7263,
           "enoughHistory": true,
           "sample": 57,
           "required": 5,
@@ -3017,9 +3034,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 40.2186,
-          "periodLowDistPct": -1.7021,
-          "note": "本期（年线）最低价距该线 -1.70%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 41.3952,
+          "periodLowDistPct": -1.2465,
+          "note": "本期（年线）最低价距该线 -1.25%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -3029,9 +3046,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 54.81,
+          "value": 54.66,
           "rising": true,
-          "distancePct": 74.6288,
+          "distancePct": 72.3034,
           "enoughHistory": true,
           "sample": 57,
           "required": 10,
@@ -3060,9 +3077,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 70.7794,
-          "periodLowDistPct": 19.722,
-          "note": "收盘距该线 +74.63%，本周最低价距该线 +70.78%，未进入触发带",
+          "weekLowDistPct": 71.9009,
+          "periodLowDistPct": 20.0594,
+          "note": "收盘距该线 +72.30%，本周最低价距该线 +71.90%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -3072,16 +3089,16 @@
         "maName": "季线SMA10",
         "depth": 1,
         "depthLabel": "季线第一买点",
-        "distancePct": 30.8067,
+        "distancePct": 28.9736,
         "triggerType": null,
-        "note": "收盘距该线 +30.81%，本周最低价距该线 +27.92%，未进入触发带"
+        "note": "收盘距该线 +28.97%，本周最低价距该线 +28.67%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 30.8067,
+      "proximityScore": 28.9736,
       "maxTriggeredDepth": 0,
-      "rankScore": 1030.8067,
+      "rankScore": 1028.9736,
       "rank": 6,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+30.81%。",
+      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+28.97%。",
       "charts": [
         "charts/KO_selected.png",
         "charts/KO_composite.png",
@@ -3090,8 +3107,8 @@
       ],
       "history": {
         "firstDateUsed": "1970-01-02",
-        "nDaily": 14354,
-        "nWeekly": 2971,
+        "nDaily": 14359,
+        "nWeekly": 2972,
         "nMonthly": 684,
         "nQuarterly": 228,
         "nYearly": 57
@@ -3102,14 +3119,14 @@
       "ticker": "SPCX",
       "yahooSymbol": "SPCX",
       "isPrivate": false,
-      "lastClose": 132.01,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 144.76,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 130.06,
-      "monthLow": 130.69,
+      "weekLow": 126.88,
+      "monthLow": 126.88,
       "quarterLow": 112.93,
       "yearLow": 104.83,
-      "buyPointSelectionRationale": "SpaceX于2026-06-12上市，本报告只使用该日之后的公开交易数据（122个交易日、26根周线、7根月线、3根季线）。周线SMA26及更长均线、月线SMA10及更长、季线与年线均历史不足，暂不给出买点，不以5周线替代，也不拼接旧SPCX代码或上市前数据。",
+      "buyPointSelectionRationale": "SpaceX于2026-06-12上市，本报告只使用该日之后的公开交易数据（127个交易日、27根周线、7根月线、3根季线）。周线SMA26及更长均线、月线SMA10及更长、季线与年线均历史不足，暂不给出买点，不以5周线替代，也不拼接旧SPCX代码或上市前数据。",
       "sameLengthsAsBerkshireButIndependentlySupported": false,
       "buyPoints": [],
       "thisWeekTriggers": [],
@@ -3120,7 +3137,7 @@
       "maxTriggeredDepth": 0,
       "rankScore": 3999.0,
       "rank": 7,
-      "summary": "本周没有买点。上市不足半年，周、月、季、年各层买点均历史不足，暂不给出，也不用5周线替代。收盘132.01美元，低于发行价135美元。",
+      "summary": "本周没有买点。上市不足半年，周、月、季、年各层买点均历史不足，暂不给出，也不用5周线替代。收盘144.76美元，高于发行价135美元。",
       "charts": [
         "charts/SPCX_selected.png",
         "charts/SPCX_composite.png",
@@ -3129,8 +3146,8 @@
       ],
       "history": {
         "firstDateUsed": "2026-06-12",
-        "nDaily": 122,
-        "nWeekly": 26,
+        "nDaily": 127,
+        "nWeekly": 27,
         "nMonthly": 7,
         "nQuarterly": 3,
         "nYearly": 1
@@ -3139,1059 +3156,17 @@
   ],
   "recommendedList": [
     {
-      "name": "微软",
-      "ticker": "MSFT",
-      "yahooSymbol": "MSFT",
-      "isPrivate": false,
-      "lastClose": 450.0,
-      "lastCloseDate": "2026-12-04",
-      "currency": "USD",
-      "weekLow": 446.2,
-      "monthLow": 446.2,
-      "quarterLow": 446.2,
-      "yearLow": 347.87,
-      "buyPointSelectionRationale": "微软自身月线图支持30/60/125分层：2022年和2026年较早时候的回撤明显在30月线一带止跌；2008–09年则下探到125月线附近。周线SMA125、季线SMA10、年线SMA5在2022年同样被回踩。2000–2013年的长平台期里这些长均线纠缠在一起，更适合作为历史对照，而不是单独的短线买点。",
-      "sameLengthsAsBerkshireButIndependentlySupported": true,
-      "buyPoints": [
-        {
-          "timeframe": "weekly",
-          "timeframeZh": "周线",
-          "smaPeriod": 125,
-          "maName": "周线SMA125",
-          "depth": 1,
-          "depthLabel": "周线买点",
-          "value": 444.36,
-          "rising": true,
-          "distancePct": 1.2702,
-          "enoughHistory": true,
-          "sample": 2126,
-          "required": 125,
-          "historicalTouches": 38,
-          "historicalSuccesses": 37,
-          "successRate": 97.3684,
-          "historicalExamples": [
-            {
-              "trough_date": "2022-05-20",
-              "trough": 237.53,
-              "min_dist_pct": 2.1935,
-              "bounce_pct": 18.4507
-            },
-            {
-              "trough_date": "2022-06-17",
-              "trough": 232.78,
-              "min_dist_pct": -1.1845,
-              "bounce_pct": 20.8687
-            },
-            {
-              "trough_date": "2022-07-15",
-              "trough": 237.05,
-              "min_dist_pct": -0.5105,
-              "bounce_pct": 18.6916
-            },
-            {
-              "trough_date": "2022-11-04",
-              "trough": 206.15,
-              "min_dist_pct": -17.2348,
-              "bounce_pct": 62.9756
-            },
-            {
-              "trough_date": "2025-04-11",
-              "trough": 340.13,
-              "min_dist_pct": -5.0766,
-              "bounce_pct": 52.3924
-            },
-            {
-              "trough_date": "2026-06-26",
-              "trough": 347.87,
-              "min_dist_pct": -19.465,
-              "bounce_pct": 53.5158
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "close_within_2pct",
-          "weekLowDistPct": 0.4151,
-          "periodLowDistPct": 0.4151,
-          "note": "收盘距该线 +1.27%，落在±2%以内，且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 30,
-          "maName": "月线SMA30",
-          "depth": 1,
-          "depthLabel": "月线第一买点",
-          "value": 445.09,
-          "rising": true,
-          "distancePct": 1.1022,
-          "enoughHistory": true,
-          "sample": 490,
-          "required": 30,
-          "historicalTouches": 20,
-          "historicalSuccesses": 20,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2012-12-31",
-              "trough": 20.97,
-              "min_dist_pct": -1.6578,
-              "bounce_pct": 49.5955
-            },
-            {
-              "trough_date": "2015-08-31",
-              "trough": 34.26,
-              "min_dist_pct": 1.5607,
-              "bounce_pct": 40.9906
-            },
-            {
-              "trough_date": "2022-06-30",
-              "trough": 232.78,
-              "min_dist_pct": -1.1753,
-              "bounce_pct": 28.1741
-            },
-            {
-              "trough_date": "2022-11-30",
-              "trough": 206.73,
-              "min_dist_pct": -17.0966,
-              "bounce_pct": 79.1078
-            },
-            {
-              "trough_date": "2025-04-30",
-              "trough": 340.13,
-              "min_dist_pct": -4.4533,
-              "bounce_pct": 55.0159
-            },
-            {
-              "trough_date": "2026-06-30",
-              "trough": 347.87,
-              "min_dist_pct": -18.7569,
-              "bounce_pct": 49.7401
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "close_within_2pct",
-          "weekLowDistPct": 0.2484,
-          "periodLowDistPct": 0.2484,
-          "note": "收盘距该线 +1.10%，落在±2%以内，且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 60,
-          "maName": "月线SMA60",
-          "depth": 2,
-          "depthLabel": "月线第二买点",
-          "value": 377.15,
-          "rising": true,
-          "distancePct": 19.317,
-          "enoughHistory": true,
-          "sample": 490,
-          "required": 60,
-          "historicalTouches": 11,
-          "historicalSuccesses": 11,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2006-06-30",
-              "trough": 14.95,
-              "min_dist_pct": -11.5042,
-              "bounce_pct": 44.9952
-            },
-            {
-              "trough_date": "2009-03-31",
-              "trough": 10.84,
-              "min_dist_pct": -41.5526,
-              "bounce_pct": 109.7414
-            },
-            {
-              "trough_date": "2010-07-30",
-              "trough": 17.0,
-              "min_dist_pct": -11.0381,
-              "bounce_pct": 24.2028
-            },
-            {
-              "trough_date": "2011-06-30",
-              "trough": 18.12,
-              "min_dist_pct": -6.6956,
-              "bounce_pct": 39.211
-            },
-            {
-              "trough_date": "2026-03-31",
-              "trough": 354.16,
-              "min_dist_pct": 1.2289,
-              "bounce_pct": 47.0823
-            },
-            {
-              "trough_date": "2026-06-30",
-              "trough": 347.87,
-              "min_dist_pct": -2.8234,
-              "bounce_pct": 49.7401
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 18.3095,
-          "periodLowDistPct": 18.3095,
-          "note": "收盘距该线 +19.32%，本周最低价距该线 +18.31%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 125,
-          "maName": "月线SMA125",
-          "depth": 3,
-          "depthLabel": "月线第三买点",
-          "value": 253.65,
-          "rising": true,
-          "distancePct": 77.4073,
-          "enoughHistory": true,
-          "sample": 490,
-          "required": 125,
-          "historicalTouches": 7,
-          "historicalSuccesses": 6,
-          "successRate": 85.7143,
-          "historicalExamples": [
-            {
-              "trough_date": "2006-06-30",
-              "trough": 14.95,
-              "min_dist_pct": -9.6495,
-              "bounce_pct": 44.9952
-            },
-            {
-              "trough_date": "2009-03-31",
-              "trough": 10.84,
-              "min_dist_pct": -43.525,
-              "bounce_pct": 109.7414
-            },
-            {
-              "trough_date": "2010-07-30",
-              "trough": 17.0,
-              "min_dist_pct": -7.107,
-              "bounce_pct": 24.2028
-            },
-            {
-              "trough_date": "2011-06-30",
-              "trough": 18.12,
-              "min_dist_pct": -0.523,
-              "bounce_pct": 39.211
-            },
-            {
-              "trough_date": "2011-08-31",
-              "trough": 18.34,
-              "min_dist_pct": 0.3862,
-              "bounce_pct": 37.5238
-            },
-            {
-              "trough_date": "2011-10-31",
-              "trough": 18.7,
-              "min_dist_pct": 2.4483,
-              "bounce_pct": 34.8595
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 75.9092,
-          "periodLowDistPct": 75.9092,
-          "note": "收盘距该线 +77.41%，本周最低价距该线 +75.91%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 10,
-          "maName": "季线SMA10",
-          "depth": 1,
-          "depthLabel": "季线第一买点",
-          "value": 439.35,
-          "rising": true,
-          "distancePct": 2.4233,
-          "enoughHistory": true,
-          "sample": 164,
-          "required": 10,
-          "historicalTouches": 12,
-          "historicalSuccesses": 12,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2010-09-30",
-              "trough": 17.09,
-              "min_dist_pct": -7.0437,
-              "bounce_pct": 80.0918
-            },
-            {
-              "trough_date": "2012-12-31",
-              "trough": 20.97,
-              "min_dist_pct": -2.4528,
-              "bounce_pct": 87.2275
-            },
-            {
-              "trough_date": "2015-09-30",
-              "trough": 34.26,
-              "min_dist_pct": -0.2889,
-              "bounce_pct": 81.6269
-            },
-            {
-              "trough_date": "2022-12-30",
-              "trough": 206.73,
-              "min_dist_pct": -17.1068,
-              "bounce_pct": 112.0422
-            },
-            {
-              "trough_date": "2025-06-30",
-              "trough": 340.76,
-              "min_dist_pct": -11.1846,
-              "bounce_pct": 50.4688
-            },
-            {
-              "trough_date": "2026-06-30",
-              "trough": 347.87,
-              "min_dist_pct": -18.7571,
-              "bounce_pct": 47.1551
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": 1.5584,
-          "periodLowDistPct": 1.5584,
-          "note": "本周最低价距该线 +1.56%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.42%），且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 30,
-          "maName": "季线SMA30",
-          "depth": 3,
-          "depthLabel": "季线第三买点",
-          "value": 321.35,
-          "rising": true,
-          "distancePct": 40.0359,
-          "enoughHistory": true,
-          "sample": 164,
-          "required": 30,
-          "historicalTouches": 3,
-          "historicalSuccesses": 3,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2002-09-30",
-              "trough": 12.54,
-              "min_dist_pct": -22.6092,
-              "bounce_pct": 101.8103
-            },
-            {
-              "trough_date": "2009-03-31",
-              "trough": 10.84,
-              "min_dist_pct": -39.0347,
-              "bounce_pct": 108.3551
-            },
-            {
-              "trough_date": "2010-09-30",
-              "trough": 17.09,
-              "min_dist_pct": -7.0144,
-              "bounce_pct": 63.8694
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 38.8534,
-          "periodLowDistPct": 38.8534,
-          "note": "收盘距该线 +40.04%，本周最低价距该线 +38.85%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 5,
-          "maName": "年线SMA5",
-          "depth": 1,
-          "depthLabel": "年线第一买点",
-          "value": 388.88,
-          "rising": true,
-          "distancePct": 15.7179,
-          "enoughHistory": true,
-          "sample": 41,
-          "required": 5,
-          "historicalTouches": 6,
-          "historicalSuccesses": 6,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "1994-12-30",
-              "trough": 1.48,
-              "min_dist_pct": -1.4806,
-              "bounce_pct": 1322.4364
-            },
-            {
-              "trough_date": "1996-12-31",
-              "trough": 3.02,
-              "min_dist_pct": 0.5666,
-              "bounce_pct": 1069.3263
-            },
-            {
-              "trough_date": "2009-12-31",
-              "trough": 11.02,
-              "min_dist_pct": -45.4473,
-              "bounce_pct": 337.1398
-            },
-            {
-              "trough_date": "2013-12-31",
-              "trough": 21.62,
-              "min_dist_pct": -6.7809,
-              "bounce_pct": 260.818
-            },
-            {
-              "trough_date": "2022-12-30",
-              "trough": 206.73,
-              "min_dist_pct": -16.4438,
-              "bounce_pct": 136.987
-            },
-            {
-              "trough_date": "2025-12-31",
-              "trough": 341.96,
-              "min_dist_pct": -12.0099,
-              "bounce_pct": 43.2729
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 14.7407,
-          "periodLowDistPct": -10.5444,
-          "note": "本期（年线）最低价距该线 -10.54%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
-          "priorTagInPeriod": true
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 10,
-          "maName": "年线SMA10",
-          "depth": 2,
-          "depthLabel": "年线第二买点",
-          "value": 279.96,
-          "rising": true,
-          "distancePct": 60.7387,
-          "enoughHistory": true,
-          "sample": 41,
-          "required": 10,
-          "historicalTouches": 2,
-          "historicalSuccesses": 2,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2009-12-31",
-              "trough": 11.02,
-              "min_dist_pct": -40.3819,
-              "bounce_pct": 337.1398
-            },
-            {
-              "trough_date": "2013-12-31",
-              "trough": 21.62,
-              "min_dist_pct": 1.6826,
-              "bounce_pct": 260.818
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 59.3814,
-          "periodLowDistPct": 24.2589,
-          "note": "收盘距该线 +60.74%，本周最低价距该线 +59.38%，未进入触发带",
-          "priorTagInPeriod": false
-        }
-      ],
-      "thisWeekTriggers": [
-        {
-          "maName": "周线SMA125",
-          "depth": 1,
-          "depthLabel": "周线买点",
-          "distancePct": 1.2702,
-          "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +1.27%，落在±2%以内，且均线向上"
-        },
-        {
-          "maName": "月线SMA30",
-          "depth": 1,
-          "depthLabel": "月线第一买点",
-          "distancePct": 1.1022,
-          "triggerType": "close_within_2pct",
-          "note": "收盘距该线 +1.10%，落在±2%以内，且均线向上"
-        },
-        {
-          "maName": "季线SMA10",
-          "depth": 1,
-          "depthLabel": "季线第一买点",
-          "distancePct": 2.4233,
-          "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 +1.56%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.42%），且均线向上"
-        }
-      ],
-      "triggeredThisWeek": true,
-      "nearestBuyPoint": {
-        "maName": "月线SMA30",
-        "depth": 1,
-        "depthLabel": "月线第一买点",
-        "distancePct": 1.1022,
-        "triggerType": "close_within_2pct",
-        "note": "收盘距该线 +1.10%，落在±2%以内，且均线向上"
-      },
-      "rankTier": "triggered",
-      "proximityScore": 1.1022,
-      "maxTriggeredDepth": 1,
-      "rankScore": -98.8978,
-      "rank": 1,
-      "summary": "本周触发：周线买点（周线SMA125，收盘距该线 +1.27%）；月线第一买点（月线SMA30，收盘距该线 +1.10%）；季线第一买点（季线SMA10，收盘距该线 +2.42%）。其中收盘踩在周线买点（周线SMA125，+1.27%）、月线第一买点（月线SMA30，+1.10%）；本周最低价触及季线第一买点（季线SMA10）后收盘站稳。",
-      "charts": [
-        "charts/MSFT_selected.png",
-        "charts/MSFT_composite.png",
-        "charts/MSFT_monthly.png",
-        "charts/MSFT_weekly.png"
-      ],
-      "history": {
-        "firstDateUsed": "1986-03-13",
-        "nDaily": 10262,
-        "nWeekly": 2126,
-        "nMonthly": 490,
-        "nQuarterly": 164,
-        "nYearly": 41
-      }
-    },
-    {
-      "name": "标普全球",
-      "ticker": "SPGI",
-      "yahooSymbol": "SPGI",
-      "isPrivate": false,
-      "lastClose": 469.16,
-      "lastCloseDate": "2026-12-04",
-      "currency": "USD",
-      "weekLow": 455.37,
-      "monthLow": 455.37,
-      "quarterLow": 381.4,
-      "yearLow": 357.79,
-      "buyPointSelectionRationale": "标普全球2022–23年长期围绕30月线整理；2026年更早的低点已下探60月线（第二买点）后回升，当前价格重新回到30月线与125周线一带。2008–09年曾击穿多层均线，属于更极端的第三买点环境。季线SMA10与年线SMA5也有多次历史回踩（含2008–09、2022）。",
-      "sameLengthsAsBerkshireButIndependentlySupported": true,
-      "buyPoints": [
-        {
-          "timeframe": "weekly",
-          "timeframeZh": "周线",
-          "smaPeriod": 125,
-          "maName": "周线SMA125",
-          "depth": 1,
-          "depthLabel": "周线买点",
-          "value": 454.31,
-          "rising": true,
-          "distancePct": 3.269,
-          "enoughHistory": true,
-          "sample": 2807,
-          "required": 125,
-          "historicalTouches": 44,
-          "historicalSuccesses": 43,
-          "successRate": 97.7273,
-          "historicalExamples": [
-            {
-              "trough_date": "2020-03-20",
-              "trough": 166.34,
-              "min_dist_pct": -12.3494,
-              "bounce_pct": 97.9497
-            },
-            {
-              "trough_date": "2022-10-14",
-              "trough": 254.87,
-              "min_dist_pct": -25.1377,
-              "bounce_pct": 59.6167
-            },
-            {
-              "trough_date": "2023-11-03",
-              "trough": 313.76,
-              "min_dist_pct": -10.2746,
-              "bounce_pct": 33.6417
-            },
-            {
-              "trough_date": "2025-04-11",
-              "trough": 398.25,
-              "min_dist_pct": 0.6605,
-              "bounce_pct": 30.6144
-            },
-            {
-              "trough_date": "2025-10-17",
-              "trough": 439.8,
-              "min_dist_pct": 2.0249,
-              "bounce_pct": 16.4732
-            },
-            {
-              "trough_date": "2026-02-13",
-              "trough": 357.79,
-              "min_dist_pct": -19.6022,
-              "bounce_pct": 32.0839
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": 0.2337,
-          "periodLowDistPct": 0.2337,
-          "note": "本周最低价距该线 +0.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.27%），且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 30,
-          "maName": "月线SMA30",
-          "depth": 1,
-          "depthLabel": "月线第一买点",
-          "value": 457.58,
-          "rising": true,
-          "distancePct": 2.5306,
-          "enoughHistory": true,
-          "sample": 647,
-          "required": 30,
-          "historicalTouches": 30,
-          "historicalSuccesses": 30,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2018-12-31",
-              "trough": 138.38,
-              "min_dist_pct": -0.349,
-              "bounce_pct": 67.3499
-            },
-            {
-              "trough_date": "2020-03-31",
-              "trough": 166.34,
-              "min_dist_pct": -11.8272,
-              "bounce_pct": 97.7285
-            },
-            {
-              "trough_date": "2022-10-31",
-              "trough": 254.87,
-              "min_dist_pct": -24.7185,
-              "bounce_pct": 87.0861
-            },
-            {
-              "trough_date": "2025-04-30",
-              "trough": 398.25,
-              "min_dist_pct": 0.0917,
-              "bounce_pct": 29.2611
-            },
-            {
-              "trough_date": "2025-10-31",
-              "trough": 439.8,
-              "min_dist_pct": 2.1668,
-              "bounce_pct": 12.5165
-            },
-            {
-              "trough_date": "2026-02-27",
-              "trough": 358.62,
-              "min_dist_pct": -19.4268,
-              "bounce_pct": 29.8187
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": -0.4831,
-          "periodLowDistPct": -0.4831,
-          "note": "本周最低价距该线 -0.48%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.53%），且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 60,
-          "maName": "月线SMA60",
-          "depth": 2,
-          "depthLabel": "月线第二买点",
-          "value": 403.87,
-          "rising": true,
-          "distancePct": 16.1665,
-          "enoughHistory": true,
-          "sample": 647,
-          "required": 60,
-          "historicalTouches": 13,
-          "historicalSuccesses": 13,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2003-03-31",
-              "trough": 16.36,
-              "min_dist_pct": -3.8809,
-              "bounce_pct": 46.8896
-            },
-            {
-              "trough_date": "2008-10-31",
-              "trough": 11.8,
-              "min_dist_pct": -63.0361,
-              "bounce_pct": 196.3103
-            },
-            {
-              "trough_date": "2011-06-30",
-              "trough": 29.31,
-              "min_dist_pct": 2.0305,
-              "bounce_pct": 26.3537
-            },
-            {
-              "trough_date": "2011-08-31",
-              "trough": 26.4,
-              "min_dist_pct": -7.4709,
-              "bounce_pct": 42.2898
-            },
-            {
-              "trough_date": "2022-10-31",
-              "trough": 254.87,
-              "min_dist_pct": -4.074,
-              "bounce_pct": 44.6052
-            },
-            {
-              "trough_date": "2026-02-27",
-              "trough": 358.62,
-              "min_dist_pct": -9.7268,
-              "bounce_pct": 29.8187
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 12.7521,
-          "periodLowDistPct": 12.7521,
-          "note": "收盘距该线 +16.17%，本周最低价距该线 +12.75%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "monthly",
-          "timeframeZh": "月线",
-          "smaPeriod": 125,
-          "maName": "月线SMA125",
-          "depth": 3,
-          "depthLabel": "月线第三买点",
-          "value": 309.08,
-          "rising": true,
-          "distancePct": 51.7941,
-          "enoughHistory": true,
-          "sample": 647,
-          "required": 125,
-          "historicalTouches": 5,
-          "historicalSuccesses": 5,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "1990-10-31",
-              "trough": 2.25,
-              "min_dist_pct": -5.2532,
-              "bounce_pct": 62.7902
-            },
-            {
-              "trough_date": "2008-03-31",
-              "trough": 23.07,
-              "min_dist_pct": -2.0796,
-              "bounce_pct": 27.6881
-            },
-            {
-              "trough_date": "2008-07-31",
-              "trough": 24.11,
-              "min_dist_pct": -0.0658,
-              "bounce_pct": 22.2088
-            },
-            {
-              "trough_date": "2008-10-31",
-              "trough": 11.8,
-              "min_dist_pct": -51.687,
-              "bounce_pct": 170.2487
-            },
-            {
-              "trough_date": "2011-08-31",
-              "trough": 26.4,
-              "min_dist_pct": -0.4765,
-              "bounce_pct": 42.2898
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 47.3324,
-          "periodLowDistPct": 47.3324,
-          "note": "收盘距该线 +51.79%，本周最低价距该线 +47.33%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 10,
-          "maName": "季线SMA10",
-          "depth": 1,
-          "depthLabel": "季线第一买点",
-          "value": 450.13,
-          "rising": true,
-          "distancePct": 4.2278,
-          "enoughHistory": true,
-          "sample": 216,
-          "required": 10,
-          "historicalTouches": 23,
-          "historicalSuccesses": 23,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2016-03-31",
-              "trough": 67.25,
-              "min_dist_pct": -11.299,
-              "bounce_pct": 120.1468
-            },
-            {
-              "trough_date": "2018-12-31",
-              "trough": 138.38,
-              "min_dist_pct": -1.3777,
-              "bounce_pct": 133.9051
-            },
-            {
-              "trough_date": "2020-03-31",
-              "trough": 166.34,
-              "min_dist_pct": -11.8137,
-              "bounce_pct": 157.1664
-            },
-            {
-              "trough_date": "2022-12-30",
-              "trough": 255.48,
-              "min_dist_pct": -24.5226,
-              "bounce_pct": 92.792
-            },
-            {
-              "trough_date": "2025-06-30",
-              "trough": 398.99,
-              "min_dist_pct": -3.7496,
-              "bounce_pct": 23.4466
-            },
-            {
-              "trough_date": "2026-03-31",
-              "trough": 358.62,
-              "min_dist_pct": -19.7547,
-              "bounce_pct": 28.4758
-            }
-          ],
-          "triggeredThisWeek": true,
-          "triggerType": "week_tag_and_hold",
-          "weekLowDistPct": 1.1643,
-          "periodLowDistPct": -15.2698,
-          "note": "本周最低价距该线 +1.16%，进入或吞破±2%带后收盘站稳（收盘距该线 +4.23%），且均线向上",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "quarterly",
-          "timeframeZh": "季线",
-          "smaPeriod": 30,
-          "maName": "季线SMA30",
-          "depth": 3,
-          "depthLabel": "季线第三买点",
-          "value": 369.92,
-          "rising": true,
-          "distancePct": 26.827,
-          "enoughHistory": true,
-          "sample": 216,
-          "required": 30,
-          "historicalTouches": 4,
-          "historicalSuccesses": 4,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "1990-03-30",
-              "trough": 2.69,
-              "min_dist_pct": -2.1529,
-              "bounce_pct": 28.5236
-            },
-            {
-              "trough_date": "1990-12-31",
-              "trough": 2.28,
-              "min_dist_pct": -19.3263,
-              "bounce_pct": 66.1514
-            },
-            {
-              "trough_date": "1991-12-31",
-              "trough": 2.98,
-              "min_dist_pct": -0.4153,
-              "bounce_pct": 44.2336
-            },
-            {
-              "trough_date": "2008-12-31",
-              "trough": 11.94,
-              "min_dist_pct": -56.3195,
-              "bounce_pct": 354.0602
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 23.0992,
-          "periodLowDistPct": 3.1018,
-          "note": "收盘距该线 +26.83%，本周最低价距该线 +23.10%，未进入触发带",
-          "priorTagInPeriod": false
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 5,
-          "maName": "年线SMA5",
-          "depth": 1,
-          "depthLabel": "年线第一买点",
-          "value": 427.16,
-          "rising": true,
-          "distancePct": 9.8315,
-          "enoughHistory": true,
-          "sample": 54,
-          "required": 5,
-          "historicalTouches": 13,
-          "historicalSuccesses": 13,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "2000-12-29",
-              "trough": 12.76,
-              "min_dist_pct": -14.2256,
-              "bounce_pct": 255.5201
-            },
-            {
-              "trough_date": "2008-12-31",
-              "trough": 11.94,
-              "min_dist_pct": -61.4842,
-              "bounce_pct": 604.2814
-            },
-            {
-              "trough_date": "2013-12-31",
-              "trough": 34.9,
-              "min_dist_pct": -10.3331,
-              "bounce_pct": 324.2944
-            },
-            {
-              "trough_date": "2016-12-30",
-              "trough": 67.88,
-              "min_dist_pct": -6.0368,
-              "bounce_pct": 530.1844
-            },
-            {
-              "trough_date": "2019-12-31",
-              "trough": 146.27,
-              "min_dist_pct": -10.0592,
-              "bounce_pct": 216.8811
-            },
-            {
-              "trough_date": "2022-12-30",
-              "trough": 255.48,
-              "min_dist_pct": -15.1472,
-              "bounce_pct": 91.7829
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 6.6033,
-          "periodLowDistPct": -16.2409,
-          "note": "本期（年线）最低价距该线 -16.24%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
-          "priorTagInPeriod": true
-        },
-        {
-          "timeframe": "annual",
-          "timeframeZh": "年线",
-          "smaPeriod": 10,
-          "maName": "年线SMA10",
-          "depth": 2,
-          "depthLabel": "年线第二买点",
-          "value": 340.1,
-          "rising": true,
-          "distancePct": 37.9493,
-          "enoughHistory": true,
-          "sample": 54,
-          "required": 10,
-          "historicalTouches": 3,
-          "historicalSuccesses": 3,
-          "successRate": 100.0,
-          "historicalExamples": [
-            {
-              "trough_date": "1990-12-31",
-              "trough": 2.28,
-              "min_dist_pct": -5.5306,
-              "bounce_pct": 94.0794
-            },
-            {
-              "trough_date": "2008-12-31",
-              "trough": 11.94,
-              "min_dist_pct": -52.557,
-              "bounce_pct": 604.2814
-            },
-            {
-              "trough_date": "2013-12-31",
-              "trough": 34.9,
-              "min_dist_pct": -0.1666,
-              "bounce_pct": 324.2944
-            }
-          ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 33.8945,
-          "periodLowDistPct": 5.2021,
-          "note": "收盘距该线 +37.95%，本周最低价距该线 +33.89%，未进入触发带",
-          "priorTagInPeriod": false
-        }
-      ],
-      "thisWeekTriggers": [
-        {
-          "maName": "周线SMA125",
-          "depth": 1,
-          "depthLabel": "周线买点",
-          "distancePct": 3.269,
-          "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 +0.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.27%），且均线向上"
-        },
-        {
-          "maName": "月线SMA30",
-          "depth": 1,
-          "depthLabel": "月线第一买点",
-          "distancePct": 2.5306,
-          "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 -0.48%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.53%），且均线向上"
-        },
-        {
-          "maName": "季线SMA10",
-          "depth": 1,
-          "depthLabel": "季线第一买点",
-          "distancePct": 4.2278,
-          "triggerType": "week_tag_and_hold",
-          "note": "本周最低价距该线 +1.16%，进入或吞破±2%带后收盘站稳（收盘距该线 +4.23%），且均线向上"
-        }
-      ],
-      "triggeredThisWeek": true,
-      "nearestBuyPoint": {
-        "maName": "月线SMA30",
-        "depth": 1,
-        "depthLabel": "月线第一买点",
-        "distancePct": 2.5306,
-        "triggerType": "week_tag_and_hold",
-        "note": "本周最低价距该线 -0.48%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.53%），且均线向上"
-      },
-      "rankTier": "triggered",
-      "proximityScore": 2.5306,
-      "maxTriggeredDepth": 1,
-      "rankScore": -97.4694,
-      "rank": 2,
-      "summary": "本周触发：周线买点（周线SMA125，收盘距该线 +3.27%）；月线第一买点（月线SMA30，收盘距该线 +2.53%）；季线第一买点（季线SMA10，收盘距该线 +4.23%）。其中本周最低价触及周线买点（周线SMA125）、月线第一买点（月线SMA30）、季线第一买点（季线SMA10）后收盘站稳。",
-      "charts": [
-        "charts/SPGI_selected.png",
-        "charts/SPGI_composite.png",
-        "charts/SPGI_monthly.png",
-        "charts/SPGI_weekly.png"
-      ],
-      "history": {
-        "firstDateUsed": "1973-02-21",
-        "nDaily": 13562,
-        "nWeekly": 2807,
-        "nMonthly": 647,
-        "nQuarterly": 216,
-        "nYearly": 54
-      }
-    },
-    {
       "name": "Alphabet",
       "ticker": "GOOGL",
       "yahooSymbol": "GOOGL",
       "isPrivate": false,
-      "lastClose": 285.39,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 268.85,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 278.3,
-      "monthLow": 283.34,
-      "quarterLow": 262.73,
-      "yearLow": 262.73,
+      "weekLow": 262.07,
+      "monthLow": 262.07,
+      "quarterLow": 262.07,
+      "yearLow": 262.07,
       "buyPointSelectionRationale": "Alphabet当前这轮回撤已经跌破52周线，停在100周线一带，而2022年的熊市主要在125周线与200周线、30月线与60月线、季线SMA10–20和年线SMA5完成探底。因此周线采用100/125/200三层，而不是伯克希尔的单一125周线；125月线和年线SMA10尚未有合格触及，暂不给出。",
       "sameLengthsAsBerkshireButIndependentlySupported": false,
       "buyPoints": [
@@ -4202,11 +3177,11 @@
           "maName": "周线SMA100",
           "depth": 1,
           "depthLabel": "周线第一买点",
-          "value": 269.74,
+          "value": 270.32,
           "rising": true,
-          "distancePct": 5.8,
+          "distancePct": -0.5429,
           "enoughHistory": true,
-          "sample": 1164,
+          "sample": 1165,
           "required": 100,
           "historicalTouches": 22,
           "historicalSuccesses": 21,
@@ -4249,11 +3224,11 @@
               "bounce_pct": 98.4922
             }
           ],
-          "triggeredThisWeek": false,
-          "triggerType": null,
-          "weekLowDistPct": 3.1716,
-          "periodLowDistPct": 3.1716,
-          "note": "收盘距该线 +5.80%，本周最低价距该线 +3.17%，未进入触发带",
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -3.0511,
+          "periodLowDistPct": -3.0511,
+          "note": "收盘距该线 -0.54%，落在±2%以内，且均线向上",
           "priorTagInPeriod": false
         },
         {
@@ -4263,11 +3238,11 @@
           "maName": "周线SMA125",
           "depth": 2,
           "depthLabel": "周线第二买点",
-          "value": 249.62,
+          "value": 250.17,
           "rising": true,
-          "distancePct": 14.3312,
+          "distancePct": 7.4683,
           "enoughHistory": true,
-          "sample": 1164,
+          "sample": 1165,
           "required": 125,
           "historicalTouches": 25,
           "historicalSuccesses": 25,
@@ -4312,9 +3287,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.4908,
-          "periodLowDistPct": 11.4908,
-          "note": "收盘距该线 +14.33%，本周最低价距该线 +11.49%，未进入触发带",
+          "weekLowDistPct": 4.7581,
+          "periodLowDistPct": 4.7581,
+          "note": "收盘距该线 +7.47%，本周最低价距该线 +4.76%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4324,11 +3299,11 @@
           "maName": "周线SMA200",
           "depth": 3,
           "depthLabel": "周线第三买点",
-          "value": 206.38,
+          "value": 207.1,
           "rising": true,
-          "distancePct": 38.2833,
+          "distancePct": 29.8179,
           "enoughHistory": true,
-          "sample": 1164,
+          "sample": 1165,
           "required": 200,
           "historicalTouches": 10,
           "historicalSuccesses": 10,
@@ -4373,9 +3348,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 34.8479,
-          "periodLowDistPct": 34.8479,
-          "note": "收盘距该线 +38.28%，本周最低价距该线 +34.85%，未进入触发带",
+          "weekLowDistPct": 26.5441,
+          "periodLowDistPct": 26.5441,
+          "note": "收盘距该线 +29.82%，本周最低价距该线 +26.54%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4385,9 +3360,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 252.27,
+          "value": 251.53,
           "rising": true,
-          "distancePct": 13.1308,
+          "distancePct": 6.8871,
           "enoughHistory": true,
           "sample": 269,
           "required": 30,
@@ -4434,9 +3409,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 10.3202,
-          "periodLowDistPct": 12.3184,
-          "note": "收盘距该线 +13.13%，本周最低价距该线 +10.32%，未进入触发带",
+          "weekLowDistPct": 4.1916,
+          "periodLowDistPct": 4.1916,
+          "note": "收盘距该线 +6.89%，本周最低价距该线 +4.19%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4446,9 +3421,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 187.81,
+          "value": 187.39,
           "rising": true,
-          "distancePct": 51.956,
+          "distancePct": 43.4677,
           "enoughHistory": true,
           "sample": 269,
           "required": 60,
@@ -4483,9 +3458,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 48.181,
-          "periodLowDistPct": 50.8648,
-          "note": "收盘距该线 +51.96%，本周最低价距该线 +48.18%，未进入触发带",
+          "weekLowDistPct": 39.8497,
+          "periodLowDistPct": 39.8497,
+          "note": "收盘距该线 +43.47%，本周最低价距该线 +39.85%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4495,9 +3470,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 251.11,
+          "value": 249.28,
           "rising": true,
-          "distancePct": 13.6516,
+          "distancePct": 7.8489,
           "enoughHistory": true,
           "sample": 90,
           "required": 10,
@@ -4544,9 +3519,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 10.8281,
-          "periodLowDistPct": 4.6277,
-          "note": "收盘距该线 +13.65%，本周最低价距该线 +10.83%，未进入触发带",
+          "weekLowDistPct": 5.1291,
+          "periodLowDistPct": 5.1291,
+          "note": "收盘距该线 +7.85%，本周最低价距该线 +5.13%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4556,9 +3531,9 @@
           "maName": "季线SMA20",
           "depth": 2,
           "depthLabel": "季线第二买点",
-          "value": 187.92,
+          "value": 186.96,
           "rising": true,
-          "distancePct": 51.8676,
+          "distancePct": 43.8013,
           "enoughHistory": true,
           "sample": 90,
           "required": 20,
@@ -4593,9 +3568,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 48.0947,
-          "periodLowDistPct": 39.8093,
-          "note": "收盘距该线 +51.87%，本周最低价距该线 +48.09%，未进入触发带",
+          "weekLowDistPct": 40.1748,
+          "periodLowDistPct": 40.1748,
+          "note": "收盘距该线 +43.80%，本周最低价距该线 +40.17%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4605,9 +3580,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 202.35,
+          "value": 198.93,
           "rising": true,
-          "distancePct": 41.0379,
+          "distancePct": 35.1481,
           "enoughHistory": true,
           "sample": 23,
           "required": 5,
@@ -4642,28 +3617,37 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 37.534,
-          "periodLowDistPct": 29.8395,
-          "note": "收盘距该线 +41.04%，本周最低价距该线 +37.53%，未进入触发带",
+          "weekLowDistPct": 31.7399,
+          "periodLowDistPct": 31.7399,
+          "note": "收盘距该线 +35.15%，本周最低价距该线 +31.74%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
-      "thisWeekTriggers": [],
-      "triggeredThisWeek": false,
+      "thisWeekTriggers": [
+        {
+          "maName": "周线SMA100",
+          "depth": 1,
+          "depthLabel": "周线第一买点",
+          "distancePct": -0.5429,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 -0.54%，落在±2%以内，且均线向上"
+        }
+      ],
+      "triggeredThisWeek": true,
       "nearestBuyPoint": {
         "maName": "周线SMA100",
         "depth": 1,
         "depthLabel": "周线第一买点",
-        "distancePct": 5.8,
-        "triggerType": null,
-        "note": "收盘距该线 +5.80%，本周最低价距该线 +3.17%，未进入触发带"
+        "distancePct": -0.5429,
+        "triggerType": "close_within_2pct",
+        "note": "收盘距该线 -0.54%，落在±2%以内，且均线向上"
       },
-      "rankTier": "none",
-      "proximityScore": 5.8,
-      "maxTriggeredDepth": 0,
-      "rankScore": 1005.8,
-      "rank": 3,
-      "summary": "本周没有买点。收盘距最近的周线第一买点（周线SMA100）+5.80%。",
+      "rankTier": "triggered",
+      "proximityScore": -0.5429,
+      "maxTriggeredDepth": 1,
+      "rankScore": -100.5429,
+      "rank": 1,
+      "summary": "本周触发：周线第一买点（周线SMA100，收盘距该线 -0.54%）。其中收盘踩在周线第一买点（周线SMA100，-0.54%）。",
       "charts": [
         "charts/GOOGL_selected.png",
         "charts/GOOGL_composite.png",
@@ -4672,11 +3656,1045 @@
       ],
       "history": {
         "firstDateUsed": "2004-08-19",
-        "nDaily": 5610,
-        "nWeekly": 1164,
+        "nDaily": 5615,
+        "nWeekly": 1165,
         "nMonthly": 269,
         "nQuarterly": 90,
         "nYearly": 23
+      }
+    },
+    {
+      "name": "微软",
+      "ticker": "MSFT",
+      "yahooSymbol": "MSFT",
+      "isPrivate": false,
+      "lastClose": 439.91,
+      "lastCloseDate": "2026-12-11",
+      "currency": "USD",
+      "weekLow": 435.7,
+      "monthLow": 435.7,
+      "quarterLow": 435.7,
+      "yearLow": 347.87,
+      "buyPointSelectionRationale": "微软自身月线图支持30/60/125分层：2022年和2026年较早时候的回撤明显在30月线一带止跌；2008–09年则下探到125月线附近。周线SMA125、季线SMA10、年线SMA5在2022年同样被回踩。2000–2013年的长平台期里这些长均线纠缠在一起，更适合作为历史对照，而不是单独的短线买点。",
+      "sameLengthsAsBerkshireButIndependentlySupported": true,
+      "buyPoints": [
+        {
+          "timeframe": "weekly",
+          "timeframeZh": "周线",
+          "smaPeriod": 125,
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线买点",
+          "value": 444.45,
+          "rising": true,
+          "distancePct": -1.0204,
+          "enoughHistory": true,
+          "sample": 2127,
+          "required": 125,
+          "historicalTouches": 38,
+          "historicalSuccesses": 37,
+          "successRate": 97.3684,
+          "historicalExamples": [
+            {
+              "trough_date": "2022-05-20",
+              "trough": 237.53,
+              "min_dist_pct": 2.1935,
+              "bounce_pct": 18.4507
+            },
+            {
+              "trough_date": "2022-06-17",
+              "trough": 232.78,
+              "min_dist_pct": -1.1845,
+              "bounce_pct": 20.8687
+            },
+            {
+              "trough_date": "2022-07-15",
+              "trough": 237.05,
+              "min_dist_pct": -0.5105,
+              "bounce_pct": 18.6916
+            },
+            {
+              "trough_date": "2022-11-04",
+              "trough": 206.15,
+              "min_dist_pct": -17.2348,
+              "bounce_pct": 62.9756
+            },
+            {
+              "trough_date": "2025-04-11",
+              "trough": 340.13,
+              "min_dist_pct": -5.0766,
+              "bounce_pct": 52.3924
+            },
+            {
+              "trough_date": "2026-06-26",
+              "trough": 347.87,
+              "min_dist_pct": -19.465,
+              "bounce_pct": 53.5158
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -1.9677,
+          "periodLowDistPct": -1.9677,
+          "note": "收盘距该线 -1.02%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 30,
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "value": 444.76,
+          "rising": true,
+          "distancePct": -1.09,
+          "enoughHistory": true,
+          "sample": 490,
+          "required": 30,
+          "historicalTouches": 20,
+          "historicalSuccesses": 20,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2012-12-31",
+              "trough": 20.97,
+              "min_dist_pct": -1.6578,
+              "bounce_pct": 49.5955
+            },
+            {
+              "trough_date": "2015-08-31",
+              "trough": 34.26,
+              "min_dist_pct": 1.5607,
+              "bounce_pct": 40.9906
+            },
+            {
+              "trough_date": "2022-06-30",
+              "trough": 232.78,
+              "min_dist_pct": -1.1753,
+              "bounce_pct": 28.1741
+            },
+            {
+              "trough_date": "2022-11-30",
+              "trough": 206.73,
+              "min_dist_pct": -17.0966,
+              "bounce_pct": 79.1078
+            },
+            {
+              "trough_date": "2025-04-30",
+              "trough": 340.13,
+              "min_dist_pct": -4.4533,
+              "bounce_pct": 55.0159
+            },
+            {
+              "trough_date": "2026-06-30",
+              "trough": 347.87,
+              "min_dist_pct": -18.7569,
+              "bounce_pct": 49.7401
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -2.0366,
+          "periodLowDistPct": -2.0366,
+          "note": "收盘距该线 -1.09%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 60,
+          "maName": "月线SMA60",
+          "depth": 2,
+          "depthLabel": "月线第二买点",
+          "value": 376.98,
+          "rising": true,
+          "distancePct": 16.6937,
+          "enoughHistory": true,
+          "sample": 490,
+          "required": 60,
+          "historicalTouches": 11,
+          "historicalSuccesses": 11,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2006-06-30",
+              "trough": 14.95,
+              "min_dist_pct": -11.5042,
+              "bounce_pct": 44.9952
+            },
+            {
+              "trough_date": "2009-03-31",
+              "trough": 10.84,
+              "min_dist_pct": -41.5526,
+              "bounce_pct": 109.7414
+            },
+            {
+              "trough_date": "2010-07-30",
+              "trough": 17.0,
+              "min_dist_pct": -11.0381,
+              "bounce_pct": 24.2028
+            },
+            {
+              "trough_date": "2011-06-30",
+              "trough": 18.12,
+              "min_dist_pct": -6.6956,
+              "bounce_pct": 39.211
+            },
+            {
+              "trough_date": "2026-03-31",
+              "trough": 354.16,
+              "min_dist_pct": 1.2289,
+              "bounce_pct": 47.0823
+            },
+            {
+              "trough_date": "2026-06-30",
+              "trough": 347.87,
+              "min_dist_pct": -2.8234,
+              "bounce_pct": 49.7401
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 15.5769,
+          "periodLowDistPct": 15.5769,
+          "note": "收盘距该线 +16.69%，本周最低价距该线 +15.58%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 125,
+          "maName": "月线SMA125",
+          "depth": 3,
+          "depthLabel": "月线第三买点",
+          "value": 253.57,
+          "rising": true,
+          "distancePct": 73.4847,
+          "enoughHistory": true,
+          "sample": 490,
+          "required": 125,
+          "historicalTouches": 7,
+          "historicalSuccesses": 6,
+          "successRate": 85.7143,
+          "historicalExamples": [
+            {
+              "trough_date": "2006-06-30",
+              "trough": 14.95,
+              "min_dist_pct": -9.6495,
+              "bounce_pct": 44.9952
+            },
+            {
+              "trough_date": "2009-03-31",
+              "trough": 10.84,
+              "min_dist_pct": -43.525,
+              "bounce_pct": 109.7414
+            },
+            {
+              "trough_date": "2010-07-30",
+              "trough": 17.0,
+              "min_dist_pct": -7.107,
+              "bounce_pct": 24.2028
+            },
+            {
+              "trough_date": "2011-06-30",
+              "trough": 18.12,
+              "min_dist_pct": -0.523,
+              "bounce_pct": 39.211
+            },
+            {
+              "trough_date": "2011-08-31",
+              "trough": 18.34,
+              "min_dist_pct": 0.3862,
+              "bounce_pct": 37.5238
+            },
+            {
+              "trough_date": "2011-10-31",
+              "trough": 18.7,
+              "min_dist_pct": 2.4483,
+              "bounce_pct": 34.8595
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 71.8244,
+          "periodLowDistPct": 71.8244,
+          "note": "收盘距该线 +73.48%，本周最低价距该线 +71.82%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 10,
+          "maName": "季线SMA10",
+          "depth": 1,
+          "depthLabel": "季线第一买点",
+          "value": 438.34,
+          "rising": true,
+          "distancePct": 0.3572,
+          "enoughHistory": true,
+          "sample": 164,
+          "required": 10,
+          "historicalTouches": 12,
+          "historicalSuccesses": 12,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2010-09-30",
+              "trough": 17.09,
+              "min_dist_pct": -7.0437,
+              "bounce_pct": 80.0918
+            },
+            {
+              "trough_date": "2012-12-31",
+              "trough": 20.97,
+              "min_dist_pct": -2.4528,
+              "bounce_pct": 87.2275
+            },
+            {
+              "trough_date": "2015-09-30",
+              "trough": 34.26,
+              "min_dist_pct": -0.2889,
+              "bounce_pct": 81.6269
+            },
+            {
+              "trough_date": "2022-12-30",
+              "trough": 206.73,
+              "min_dist_pct": -17.1068,
+              "bounce_pct": 112.0422
+            },
+            {
+              "trough_date": "2025-06-30",
+              "trough": 340.76,
+              "min_dist_pct": -11.1846,
+              "bounce_pct": 50.4688
+            },
+            {
+              "trough_date": "2026-06-30",
+              "trough": 347.87,
+              "min_dist_pct": -18.7571,
+              "bounce_pct": 47.1551
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": -0.6032,
+          "periodLowDistPct": -0.6032,
+          "note": "收盘距该线 +0.36%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 30,
+          "maName": "季线SMA30",
+          "depth": 3,
+          "depthLabel": "季线第三买点",
+          "value": 321.01,
+          "rising": true,
+          "distancePct": 37.0394,
+          "enoughHistory": true,
+          "sample": 164,
+          "required": 30,
+          "historicalTouches": 3,
+          "historicalSuccesses": 3,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2002-09-30",
+              "trough": 12.54,
+              "min_dist_pct": -22.6092,
+              "bounce_pct": 101.8103
+            },
+            {
+              "trough_date": "2009-03-31",
+              "trough": 10.84,
+              "min_dist_pct": -39.0347,
+              "bounce_pct": 108.3551
+            },
+            {
+              "trough_date": "2010-09-30",
+              "trough": 17.09,
+              "min_dist_pct": -7.0144,
+              "bounce_pct": 63.8694
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 35.728,
+          "periodLowDistPct": 35.728,
+          "note": "收盘距该线 +37.04%，本周最低价距该线 +35.73%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 5,
+          "maName": "年线SMA5",
+          "depth": 1,
+          "depthLabel": "年线第一买点",
+          "value": 386.86,
+          "rising": true,
+          "distancePct": 13.7134,
+          "enoughHistory": true,
+          "sample": 41,
+          "required": 5,
+          "historicalTouches": 6,
+          "historicalSuccesses": 6,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "1994-12-30",
+              "trough": 1.48,
+              "min_dist_pct": -1.4806,
+              "bounce_pct": 1322.4364
+            },
+            {
+              "trough_date": "1996-12-31",
+              "trough": 3.02,
+              "min_dist_pct": 0.5666,
+              "bounce_pct": 1069.3263
+            },
+            {
+              "trough_date": "2009-12-31",
+              "trough": 11.02,
+              "min_dist_pct": -45.4473,
+              "bounce_pct": 337.1398
+            },
+            {
+              "trough_date": "2013-12-31",
+              "trough": 21.62,
+              "min_dist_pct": -6.7809,
+              "bounce_pct": 260.818
+            },
+            {
+              "trough_date": "2022-12-30",
+              "trough": 206.73,
+              "min_dist_pct": -16.4438,
+              "bounce_pct": 136.987
+            },
+            {
+              "trough_date": "2025-12-31",
+              "trough": 341.96,
+              "min_dist_pct": -12.0099,
+              "bounce_pct": 43.2729
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 12.6251,
+          "periodLowDistPct": -10.0778,
+          "note": "本期（年线）最低价距该线 -10.08%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "priorTagInPeriod": true
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 10,
+          "maName": "年线SMA10",
+          "depth": 2,
+          "depthLabel": "年线第二买点",
+          "value": 278.95,
+          "rising": true,
+          "distancePct": 57.703,
+          "enoughHistory": true,
+          "sample": 41,
+          "required": 10,
+          "historicalTouches": 2,
+          "historicalSuccesses": 2,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2009-12-31",
+              "trough": 11.02,
+              "min_dist_pct": -40.3819,
+              "bounce_pct": 337.1398
+            },
+            {
+              "trough_date": "2013-12-31",
+              "trough": 21.62,
+              "min_dist_pct": 1.6826,
+              "bounce_pct": 260.818
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 56.1938,
+          "periodLowDistPct": 24.7083,
+          "note": "收盘距该线 +57.70%，本周最低价距该线 +56.19%，未进入触发带",
+          "priorTagInPeriod": false
+        }
+      ],
+      "thisWeekTriggers": [
+        {
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线买点",
+          "distancePct": -1.0204,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 -1.02%，落在±2%以内，且均线向上"
+        },
+        {
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "distancePct": -1.09,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 -1.09%，落在±2%以内，且均线向上"
+        },
+        {
+          "maName": "季线SMA10",
+          "depth": 1,
+          "depthLabel": "季线第一买点",
+          "distancePct": 0.3572,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 +0.36%，落在±2%以内，且均线向上"
+        }
+      ],
+      "triggeredThisWeek": true,
+      "nearestBuyPoint": {
+        "maName": "季线SMA10",
+        "depth": 1,
+        "depthLabel": "季线第一买点",
+        "distancePct": 0.3572,
+        "triggerType": "close_within_2pct",
+        "note": "收盘距该线 +0.36%，落在±2%以内，且均线向上"
+      },
+      "rankTier": "triggered",
+      "proximityScore": 0.3572,
+      "maxTriggeredDepth": 1,
+      "rankScore": -99.6428,
+      "rank": 2,
+      "summary": "本周触发：周线买点（周线SMA125，收盘距该线 -1.02%）；月线第一买点（月线SMA30，收盘距该线 -1.09%）；季线第一买点（季线SMA10，收盘距该线 +0.36%）。其中收盘踩在周线买点（周线SMA125，-1.02%）、月线第一买点（月线SMA30，-1.09%）、季线第一买点（季线SMA10，+0.36%）。",
+      "charts": [
+        "charts/MSFT_selected.png",
+        "charts/MSFT_composite.png",
+        "charts/MSFT_monthly.png",
+        "charts/MSFT_weekly.png"
+      ],
+      "history": {
+        "firstDateUsed": "1986-03-13",
+        "nDaily": 10267,
+        "nWeekly": 2127,
+        "nMonthly": 490,
+        "nQuarterly": 164,
+        "nYearly": 41
+      }
+    },
+    {
+      "name": "标普全球",
+      "ticker": "SPGI",
+      "yahooSymbol": "SPGI",
+      "isPrivate": false,
+      "lastClose": 459.89,
+      "lastCloseDate": "2026-12-11",
+      "currency": "USD",
+      "weekLow": 458.45,
+      "monthLow": 455.37,
+      "quarterLow": 381.4,
+      "yearLow": 357.79,
+      "buyPointSelectionRationale": "标普全球2022–23年长期围绕30月线整理；2026年更早的低点已下探60月线（第二买点）后回升，当前价格重新回到30月线与125周线一带。2008–09年曾击穿多层均线，属于更极端的第三买点环境。季线SMA10与年线SMA5也有多次历史回踩（含2008–09、2022）。",
+      "sameLengthsAsBerkshireButIndependentlySupported": true,
+      "buyPoints": [
+        {
+          "timeframe": "weekly",
+          "timeframeZh": "周线",
+          "smaPeriod": 125,
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线买点",
+          "value": 454.43,
+          "rising": true,
+          "distancePct": 1.202,
+          "enoughHistory": true,
+          "sample": 2808,
+          "required": 125,
+          "historicalTouches": 44,
+          "historicalSuccesses": 43,
+          "successRate": 97.7273,
+          "historicalExamples": [
+            {
+              "trough_date": "2020-03-20",
+              "trough": 166.34,
+              "min_dist_pct": -12.3494,
+              "bounce_pct": 97.9497
+            },
+            {
+              "trough_date": "2022-10-14",
+              "trough": 254.87,
+              "min_dist_pct": -25.1377,
+              "bounce_pct": 59.6167
+            },
+            {
+              "trough_date": "2023-11-03",
+              "trough": 313.76,
+              "min_dist_pct": -10.2746,
+              "bounce_pct": 33.6417
+            },
+            {
+              "trough_date": "2025-04-11",
+              "trough": 398.25,
+              "min_dist_pct": 0.6605,
+              "bounce_pct": 30.6144
+            },
+            {
+              "trough_date": "2025-10-17",
+              "trough": 439.8,
+              "min_dist_pct": 2.0249,
+              "bounce_pct": 16.4732
+            },
+            {
+              "trough_date": "2026-02-13",
+              "trough": 357.79,
+              "min_dist_pct": -19.6022,
+              "bounce_pct": 32.0839
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": 0.8851,
+          "periodLowDistPct": 0.8851,
+          "note": "收盘距该线 +1.20%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 30,
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "value": 457.27,
+          "rising": true,
+          "distancePct": 0.5726,
+          "enoughHistory": true,
+          "sample": 647,
+          "required": 30,
+          "historicalTouches": 30,
+          "historicalSuccesses": 30,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2018-12-31",
+              "trough": 138.38,
+              "min_dist_pct": -0.349,
+              "bounce_pct": 67.3499
+            },
+            {
+              "trough_date": "2020-03-31",
+              "trough": 166.34,
+              "min_dist_pct": -11.8272,
+              "bounce_pct": 97.7285
+            },
+            {
+              "trough_date": "2022-10-31",
+              "trough": 254.87,
+              "min_dist_pct": -24.7185,
+              "bounce_pct": 87.0861
+            },
+            {
+              "trough_date": "2025-04-30",
+              "trough": 398.25,
+              "min_dist_pct": 0.0917,
+              "bounce_pct": 29.2611
+            },
+            {
+              "trough_date": "2025-10-31",
+              "trough": 439.8,
+              "min_dist_pct": 2.1668,
+              "bounce_pct": 12.5165
+            },
+            {
+              "trough_date": "2026-02-27",
+              "trough": 358.62,
+              "min_dist_pct": -19.4268,
+              "bounce_pct": 29.8187
+            }
+          ],
+          "triggeredThisWeek": true,
+          "triggerType": "close_within_2pct",
+          "weekLowDistPct": 0.2577,
+          "periodLowDistPct": -0.4158,
+          "note": "收盘距该线 +0.57%，落在±2%以内，且均线向上",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 60,
+          "maName": "月线SMA60",
+          "depth": 2,
+          "depthLabel": "月线第二买点",
+          "value": 403.71,
+          "rising": true,
+          "distancePct": 13.9148,
+          "enoughHistory": true,
+          "sample": 647,
+          "required": 60,
+          "historicalTouches": 13,
+          "historicalSuccesses": 13,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2003-03-31",
+              "trough": 16.36,
+              "min_dist_pct": -3.8809,
+              "bounce_pct": 46.8896
+            },
+            {
+              "trough_date": "2008-10-31",
+              "trough": 11.8,
+              "min_dist_pct": -63.0361,
+              "bounce_pct": 196.3103
+            },
+            {
+              "trough_date": "2011-06-30",
+              "trough": 29.31,
+              "min_dist_pct": 2.0305,
+              "bounce_pct": 26.3537
+            },
+            {
+              "trough_date": "2011-08-31",
+              "trough": 26.4,
+              "min_dist_pct": -7.4709,
+              "bounce_pct": 42.2898
+            },
+            {
+              "trough_date": "2022-10-31",
+              "trough": 254.87,
+              "min_dist_pct": -4.074,
+              "bounce_pct": 44.6052
+            },
+            {
+              "trough_date": "2026-02-27",
+              "trough": 358.62,
+              "min_dist_pct": -9.7268,
+              "bounce_pct": 29.8187
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 13.5581,
+          "periodLowDistPct": 12.7952,
+          "note": "收盘距该线 +13.91%，本周最低价距该线 +13.56%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "monthly",
+          "timeframeZh": "月线",
+          "smaPeriod": 125,
+          "maName": "月线SMA125",
+          "depth": 3,
+          "depthLabel": "月线第三买点",
+          "value": 309.0,
+          "rising": true,
+          "distancePct": 48.8305,
+          "enoughHistory": true,
+          "sample": 647,
+          "required": 125,
+          "historicalTouches": 5,
+          "historicalSuccesses": 5,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "1990-10-31",
+              "trough": 2.25,
+              "min_dist_pct": -5.2532,
+              "bounce_pct": 62.7902
+            },
+            {
+              "trough_date": "2008-03-31",
+              "trough": 23.07,
+              "min_dist_pct": -2.0796,
+              "bounce_pct": 27.6881
+            },
+            {
+              "trough_date": "2008-07-31",
+              "trough": 24.11,
+              "min_dist_pct": -0.0658,
+              "bounce_pct": 22.2088
+            },
+            {
+              "trough_date": "2008-10-31",
+              "trough": 11.8,
+              "min_dist_pct": -51.687,
+              "bounce_pct": 170.2487
+            },
+            {
+              "trough_date": "2011-08-31",
+              "trough": 26.4,
+              "min_dist_pct": -0.4765,
+              "bounce_pct": 42.2898
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 48.3645,
+          "periodLowDistPct": 47.3677,
+          "note": "收盘距该线 +48.83%，本周最低价距该线 +48.36%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 10,
+          "maName": "季线SMA10",
+          "depth": 1,
+          "depthLabel": "季线第一买点",
+          "value": 449.2,
+          "rising": true,
+          "distancePct": 2.3793,
+          "enoughHistory": true,
+          "sample": 216,
+          "required": 10,
+          "historicalTouches": 23,
+          "historicalSuccesses": 23,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2016-03-31",
+              "trough": 67.25,
+              "min_dist_pct": -11.299,
+              "bounce_pct": 120.1468
+            },
+            {
+              "trough_date": "2018-12-31",
+              "trough": 138.38,
+              "min_dist_pct": -1.3777,
+              "bounce_pct": 133.9051
+            },
+            {
+              "trough_date": "2020-03-31",
+              "trough": 166.34,
+              "min_dist_pct": -11.8137,
+              "bounce_pct": 157.1664
+            },
+            {
+              "trough_date": "2022-12-30",
+              "trough": 255.48,
+              "min_dist_pct": -24.5226,
+              "bounce_pct": 92.792
+            },
+            {
+              "trough_date": "2025-06-30",
+              "trough": 398.99,
+              "min_dist_pct": -3.7496,
+              "bounce_pct": 23.4466
+            },
+            {
+              "trough_date": "2026-03-31",
+              "trough": 358.62,
+              "min_dist_pct": -19.7547,
+              "bounce_pct": 28.4758
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 2.0587,
+          "periodLowDistPct": -15.0949,
+          "note": "本期（季线）最低价距该线 -15.09%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "priorTagInPeriod": true
+        },
+        {
+          "timeframe": "quarterly",
+          "timeframeZh": "季线",
+          "smaPeriod": 30,
+          "maName": "季线SMA30",
+          "depth": 3,
+          "depthLabel": "季线第三买点",
+          "value": 369.61,
+          "rising": true,
+          "distancePct": 24.425,
+          "enoughHistory": true,
+          "sample": 216,
+          "required": 30,
+          "historicalTouches": 4,
+          "historicalSuccesses": 4,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "1990-03-30",
+              "trough": 2.69,
+              "min_dist_pct": -2.1529,
+              "bounce_pct": 28.5236
+            },
+            {
+              "trough_date": "1990-12-31",
+              "trough": 2.28,
+              "min_dist_pct": -19.3263,
+              "bounce_pct": 66.1514
+            },
+            {
+              "trough_date": "1991-12-31",
+              "trough": 2.98,
+              "min_dist_pct": -0.4153,
+              "bounce_pct": 44.2336
+            },
+            {
+              "trough_date": "2008-12-31",
+              "trough": 11.94,
+              "min_dist_pct": -56.3195,
+              "bounce_pct": 354.0602
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 24.0354,
+          "periodLowDistPct": 3.188,
+          "note": "收盘距该线 +24.43%，本周最低价距该线 +24.04%，未进入触发带",
+          "priorTagInPeriod": false
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 5,
+          "maName": "年线SMA5",
+          "depth": 1,
+          "depthLabel": "年线第一买点",
+          "value": 425.31,
+          "rising": true,
+          "distancePct": 8.1307,
+          "enoughHistory": true,
+          "sample": 54,
+          "required": 5,
+          "historicalTouches": 13,
+          "historicalSuccesses": 13,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "2000-12-29",
+              "trough": 12.76,
+              "min_dist_pct": -14.2256,
+              "bounce_pct": 255.5201
+            },
+            {
+              "trough_date": "2008-12-31",
+              "trough": 11.94,
+              "min_dist_pct": -61.4842,
+              "bounce_pct": 604.2814
+            },
+            {
+              "trough_date": "2013-12-31",
+              "trough": 34.9,
+              "min_dist_pct": -10.3331,
+              "bounce_pct": 324.2944
+            },
+            {
+              "trough_date": "2016-12-30",
+              "trough": 67.88,
+              "min_dist_pct": -6.0368,
+              "bounce_pct": 530.1844
+            },
+            {
+              "trough_date": "2019-12-31",
+              "trough": 146.27,
+              "min_dist_pct": -10.0592,
+              "bounce_pct": 216.8811
+            },
+            {
+              "trough_date": "2022-12-30",
+              "trough": 255.48,
+              "min_dist_pct": -15.1472,
+              "bounce_pct": 91.7829
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 7.7921,
+          "periodLowDistPct": -15.8757,
+          "note": "本期（年线）最低价距该线 -15.88%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "priorTagInPeriod": true
+        },
+        {
+          "timeframe": "annual",
+          "timeframeZh": "年线",
+          "smaPeriod": 10,
+          "maName": "年线SMA10",
+          "depth": 2,
+          "depthLabel": "年线第二买点",
+          "value": 339.17,
+          "rising": true,
+          "distancePct": 35.5932,
+          "enoughHistory": true,
+          "sample": 54,
+          "required": 10,
+          "historicalTouches": 3,
+          "historicalSuccesses": 3,
+          "successRate": 100.0,
+          "historicalExamples": [
+            {
+              "trough_date": "1990-12-31",
+              "trough": 2.28,
+              "min_dist_pct": -5.5306,
+              "bounce_pct": 94.0794
+            },
+            {
+              "trough_date": "2008-12-31",
+              "trough": 11.94,
+              "min_dist_pct": -52.557,
+              "bounce_pct": 604.2814
+            },
+            {
+              "trough_date": "2013-12-31",
+              "trough": 34.9,
+              "min_dist_pct": -0.1666,
+              "bounce_pct": 324.2944
+            }
+          ],
+          "triggeredThisWeek": false,
+          "triggerType": null,
+          "weekLowDistPct": 35.1686,
+          "periodLowDistPct": 5.4897,
+          "note": "收盘距该线 +35.59%，本周最低价距该线 +35.17%，未进入触发带",
+          "priorTagInPeriod": false
+        }
+      ],
+      "thisWeekTriggers": [
+        {
+          "maName": "周线SMA125",
+          "depth": 1,
+          "depthLabel": "周线买点",
+          "distancePct": 1.202,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 +1.20%，落在±2%以内，且均线向上"
+        },
+        {
+          "maName": "月线SMA30",
+          "depth": 1,
+          "depthLabel": "月线第一买点",
+          "distancePct": 0.5726,
+          "triggerType": "close_within_2pct",
+          "note": "收盘距该线 +0.57%，落在±2%以内，且均线向上"
+        }
+      ],
+      "triggeredThisWeek": true,
+      "nearestBuyPoint": {
+        "maName": "月线SMA30",
+        "depth": 1,
+        "depthLabel": "月线第一买点",
+        "distancePct": 0.5726,
+        "triggerType": "close_within_2pct",
+        "note": "收盘距该线 +0.57%，落在±2%以内，且均线向上"
+      },
+      "rankTier": "triggered",
+      "proximityScore": 0.5726,
+      "maxTriggeredDepth": 1,
+      "rankScore": -99.4274,
+      "rank": 3,
+      "summary": "本周触发：周线买点（周线SMA125，收盘距该线 +1.20%）；月线第一买点（月线SMA30，收盘距该线 +0.57%）。其中收盘踩在周线买点（周线SMA125，+1.20%）、月线第一买点（月线SMA30，+0.57%）。",
+      "charts": [
+        "charts/SPGI_selected.png",
+        "charts/SPGI_composite.png",
+        "charts/SPGI_monthly.png",
+        "charts/SPGI_weekly.png"
+      ],
+      "history": {
+        "firstDateUsed": "1973-02-21",
+        "nDaily": 13567,
+        "nWeekly": 2808,
+        "nMonthly": 647,
+        "nQuarterly": 216,
+        "nYearly": 54
       }
     },
     {
@@ -4684,13 +4702,13 @@
       "ticker": "WM",
       "yahooSymbol": "WM",
       "isPrivate": false,
-      "lastClose": 244.42,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 240.53,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 241.26,
-      "monthLow": 241.26,
-      "quarterLow": 200.58,
-      "yearLow": 200.58,
+      "weekLow": 240.3,
+      "monthLow": 240.3,
+      "quarterLow": 199.8,
+      "yearLow": 199.8,
       "buyPointSelectionRationale": "废物管理在2020年明显回踩30月线；2008–09年和2011–12年分别触及125月线与30月线一带。周线SMA125、季线SMA10和年线SMA5也有反复的支撑记录，结构与伯克希尔相近，但是由该股自己的图支持。",
       "sameLengthsAsBerkshireButIndependentlySupported": true,
       "buyPoints": [
@@ -4701,11 +4719,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 218.61,
+          "value": 217.98,
           "rising": true,
-          "distancePct": 11.8053,
+          "distancePct": 10.3473,
           "enoughHistory": true,
-          "sample": 2007,
+          "sample": 2008,
           "required": 125,
           "historicalTouches": 34,
           "historicalSuccesses": 34,
@@ -4750,9 +4768,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 10.3598,
-          "periodLowDistPct": 10.3598,
-          "note": "收盘距该线 +11.81%，本周最低价距该线 +10.36%，未进入触发带",
+          "weekLowDistPct": 10.2417,
+          "periodLowDistPct": 10.2417,
+          "note": "收盘距该线 +10.35%，本周最低价距该线 +10.24%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4762,9 +4780,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 219.73,
+          "value": 218.77,
           "rising": true,
-          "distancePct": 11.2367,
+          "distancePct": 9.9444,
           "enoughHistory": true,
           "sample": 463,
           "required": 30,
@@ -4811,9 +4829,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 9.7985,
-          "periodLowDistPct": 9.7985,
-          "note": "收盘距该线 +11.24%，本周最低价距该线 +9.80%，未进入触发带",
+          "weekLowDistPct": 9.8393,
+          "periodLowDistPct": 9.8393,
+          "note": "收盘距该线 +9.94%，本周最低价距该线 +9.84%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4823,9 +4841,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 190.38,
+          "value": 189.59,
           "rising": true,
-          "distancePct": 28.385,
+          "distancePct": 26.8695,
           "enoughHistory": true,
           "sample": 463,
           "required": 60,
@@ -4872,9 +4890,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 26.7252,
-          "periodLowDistPct": 26.7252,
-          "note": "收盘距该线 +28.39%，本周最低价距该线 +26.73%，未进入触发带",
+          "weekLowDistPct": 26.7482,
+          "periodLowDistPct": 26.7482,
+          "note": "收盘距该线 +26.87%，本周最低价距该线 +26.75%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4884,9 +4902,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 138.67,
+          "value": 138.11,
           "rising": true,
-          "distancePct": 76.2589,
+          "distancePct": 74.1629,
           "enoughHistory": true,
           "sample": 463,
           "required": 125,
@@ -4933,9 +4951,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 73.9801,
-          "periodLowDistPct": 73.9801,
-          "note": "收盘距该线 +76.26%，本周最低价距该线 +73.98%，未进入触发带",
+          "weekLowDistPct": 73.9964,
+          "periodLowDistPct": 73.9964,
+          "note": "收盘距该线 +74.16%，本周最低价距该线 +74.00%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -4945,9 +4963,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 218.01,
+          "value": 216.86,
           "rising": true,
-          "distancePct": 12.1151,
+          "distancePct": 10.9131,
           "enoughHistory": true,
           "sample": 155,
           "required": 10,
@@ -4994,9 +5012,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 10.6657,
-          "periodLowDistPct": -7.9942,
-          "note": "本期（季线）最低价距该线 -7.99%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 10.807,
+          "periodLowDistPct": -7.8696,
+          "note": "本期（季线）最低价距该线 -7.87%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -5006,9 +5024,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 165.04,
+          "value": 164.3,
           "rising": true,
-          "distancePct": 48.0965,
+          "distancePct": 46.3978,
           "enoughHistory": true,
           "sample": 155,
           "required": 30,
@@ -5043,9 +5061,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 46.1819,
-          "periodLowDistPct": 21.5334,
-          "note": "收盘距该线 +48.10%，本周最低价距该线 +46.18%，未进入触发带",
+          "weekLowDistPct": 46.2578,
+          "periodLowDistPct": 21.6058,
+          "note": "收盘距该线 +46.40%，本周最低价距该线 +46.26%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5055,9 +5073,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 195.46,
+          "value": 194.11,
           "rising": true,
-          "distancePct": 25.0487,
+          "distancePct": 23.9145,
           "enoughHistory": true,
           "sample": 39,
           "required": 5,
@@ -5098,9 +5116,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 23.432,
-          "periodLowDistPct": 2.6196,
-          "note": "收盘距该线 +25.05%，本周最低价距该线 +23.43%，未进入触发带",
+          "weekLowDistPct": 23.796,
+          "periodLowDistPct": 2.93,
+          "note": "收盘距该线 +23.91%，本周最低价距该线 +23.80%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5110,9 +5128,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 149.43,
+          "value": 148.55,
           "rising": true,
-          "distancePct": 63.5697,
+          "distancePct": 61.9165,
           "enoughHistory": true,
           "sample": 39,
           "required": 10,
@@ -5141,9 +5159,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 61.455,
-          "periodLowDistPct": 34.2313,
-          "note": "收盘距该线 +63.57%，本周最低价距该线 +61.45%，未进入触发带",
+          "weekLowDistPct": 61.7617,
+          "periodLowDistPct": 34.4966,
+          "note": "收盘距该线 +61.92%，本周最低价距该线 +61.76%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -5153,16 +5171,16 @@
         "maName": "月线SMA30",
         "depth": 1,
         "depthLabel": "月线第一买点",
-        "distancePct": 11.2367,
+        "distancePct": 9.9444,
         "triggerType": null,
-        "note": "收盘距该线 +11.24%，本周最低价距该线 +9.80%，未进入触发带"
+        "note": "收盘距该线 +9.94%，本周最低价距该线 +9.84%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 11.2367,
+      "proximityScore": 9.9444,
       "maxTriggeredDepth": 0,
-      "rankScore": 1011.2367,
+      "rankScore": 1009.9444,
       "rank": 4,
-      "summary": "本周没有买点。收盘距最近的月线第一买点（月线SMA30）+11.24%。",
+      "summary": "本周没有买点。收盘距最近的月线第一买点（月线SMA30）+9.94%。",
       "charts": [
         "charts/WM_selected.png",
         "charts/WM_composite.png",
@@ -5171,8 +5189,8 @@
       ],
       "history": {
         "firstDateUsed": "1988-06-22",
-        "nDaily": 9686,
-        "nWeekly": 2007,
+        "nDaily": 9691,
+        "nWeekly": 2008,
         "nMonthly": 463,
         "nQuarterly": 155,
         "nYearly": 39
@@ -5183,10 +5201,10 @@
       "ticker": "PG",
       "yahooSymbol": "PG",
       "isPrivate": false,
-      "lastClose": 175.88,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 173.06,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 170.94,
+      "weekLow": 172.98,
       "monthLow": 170.94,
       "quarterLow": 142.46,
       "yearLow": 133.74,
@@ -5200,11 +5218,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 152.85,
+          "value": 152.97,
           "rising": true,
-          "distancePct": 15.0657,
+          "distancePct": 13.1322,
           "enoughHistory": true,
-          "sample": 2971,
+          "sample": 2972,
           "required": 125,
           "historicalTouches": 52,
           "historicalSuccesses": 50,
@@ -5249,9 +5267,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.8338,
-          "periodLowDistPct": 11.8338,
-          "note": "收盘距该线 +15.07%，本周最低价距该线 +11.83%，未进入触发带",
+          "weekLowDistPct": 13.0799,
+          "periodLowDistPct": 13.0799,
+          "note": "收盘距该线 +13.13%，本周最低价距该线 +13.08%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5261,9 +5279,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 153.99,
+          "value": 153.89,
           "rising": true,
-          "distancePct": 14.2169,
+          "distancePct": 12.4543,
           "enoughHistory": true,
           "sample": 684,
           "required": 30,
@@ -5310,9 +5328,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.0089,
-          "periodLowDistPct": 11.0089,
-          "note": "收盘距该线 +14.22%，本周最低价距该线 +11.01%，未进入触发带",
+          "weekLowDistPct": 12.4023,
+          "periodLowDistPct": 11.0767,
+          "note": "收盘距该线 +12.45%，本周最低价距该线 +12.40%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5322,9 +5340,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 145.49,
+          "value": 145.44,
           "rising": true,
-          "distancePct": 20.8915,
+          "distancePct": 18.9916,
           "enoughHistory": true,
           "sample": 684,
           "required": 60,
@@ -5371,9 +5389,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 17.496,
-          "periodLowDistPct": 17.496,
-          "note": "收盘距该线 +20.89%，本周最低价距该线 +17.50%，未进入触发带",
+          "weekLowDistPct": 18.9366,
+          "periodLowDistPct": 17.5339,
+          "note": "收盘距该线 +18.99%，本周最低价距该线 +18.94%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5383,9 +5401,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 116.44,
+          "value": 116.42,
           "rising": true,
-          "distancePct": 51.0425,
+          "distancePct": 48.6496,
           "enoughHistory": true,
           "sample": 684,
           "required": 125,
@@ -5420,9 +5438,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 46.8001,
-          "periodLowDistPct": 46.8001,
-          "note": "收盘距该线 +51.04%，本周最低价距该线 +46.80%，未进入触发带",
+          "weekLowDistPct": 48.5808,
+          "periodLowDistPct": 46.8286,
+          "note": "收盘距该线 +48.65%，本周最低价距该线 +48.58%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5432,9 +5450,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 153.05,
+          "value": 152.77,
           "rising": true,
-          "distancePct": 14.9166,
+          "distancePct": 13.2828,
           "enoughHistory": true,
           "sample": 228,
           "required": 10,
@@ -5481,9 +5499,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 11.6889,
-          "periodLowDistPct": -6.9214,
-          "note": "本期（季线）最低价距该线 -6.92%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 13.2304,
+          "periodLowDistPct": -6.7496,
+          "note": "本期（季线）最低价距该线 -6.75%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -5493,9 +5511,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 134.34,
+          "value": 134.24,
           "rising": true,
-          "distancePct": 30.925,
+          "distancePct": 28.916,
           "enoughHistory": true,
           "sample": 228,
           "required": 30,
@@ -5542,9 +5560,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 27.2476,
-          "periodLowDistPct": 6.0448,
-          "note": "收盘距该线 +30.93%，本周最低价距该线 +27.25%，未进入触发带",
+          "weekLowDistPct": 28.8564,
+          "periodLowDistPct": 6.1191,
+          "note": "收盘距该线 +28.92%，本周最低价距该线 +28.86%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5554,9 +5572,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 149.16,
+          "value": 148.59,
           "rising": true,
-          "distancePct": 17.9155,
+          "distancePct": 16.4653,
           "enoughHistory": true,
           "sample": 57,
           "required": 5,
@@ -5603,9 +5621,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 14.6036,
-          "periodLowDistPct": -10.3377,
-          "note": "本期（年线）最低价距该线 -10.34%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 16.4115,
+          "periodLowDistPct": -9.9973,
+          "note": "本期（年线）最低价距该线 -10.00%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -5615,9 +5633,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 126.05,
+          "value": 125.77,
           "rising": true,
-          "distancePct": 39.5335,
+          "distancePct": 37.6041,
           "enoughHistory": true,
           "sample": 57,
           "required": 10,
@@ -5646,9 +5664,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 35.6144,
-          "periodLowDistPct": 6.1005,
-          "note": "收盘距该线 +39.53%，本周最低价距该线 +35.61%，未进入触发带",
+          "weekLowDistPct": 37.5405,
+          "periodLowDistPct": 6.3384,
+          "note": "收盘距该线 +37.60%，本周最低价距该线 +37.54%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -5658,16 +5676,16 @@
         "maName": "月线SMA30",
         "depth": 1,
         "depthLabel": "月线第一买点",
-        "distancePct": 14.2169,
+        "distancePct": 12.4543,
         "triggerType": null,
-        "note": "收盘距该线 +14.22%，本周最低价距该线 +11.01%，未进入触发带"
+        "note": "收盘距该线 +12.45%，本周最低价距该线 +12.40%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 14.2169,
+      "proximityScore": 12.4543,
       "maxTriggeredDepth": 0,
-      "rankScore": 1014.2169,
+      "rankScore": 1012.4543,
       "rank": 5,
-      "summary": "本周没有买点。收盘距最近的月线第一买点（月线SMA30）+14.22%。",
+      "summary": "本周没有买点。收盘距最近的月线第一买点（月线SMA30）+12.45%。",
       "charts": [
         "charts/PG_selected.png",
         "charts/PG_composite.png",
@@ -5676,8 +5694,8 @@
       ],
       "history": {
         "firstDateUsed": "1970-01-02",
-        "nDaily": 14354,
-        "nWeekly": 2971,
+        "nDaily": 14359,
+        "nWeekly": 2972,
         "nMonthly": 684,
         "nQuarterly": 228,
         "nYearly": 57
@@ -5688,11 +5706,11 @@
       "ticker": "COST",
       "yahooSymbol": "COST",
       "isPrivate": false,
-      "lastClose": 1105.04,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 1048.88,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 1071.22,
-      "monthLow": 1071.22,
+      "weekLow": 1048.02,
+      "monthLow": 1048.02,
       "quarterLow": 877.79,
       "yearLow": 824.34,
       "buyPointSelectionRationale": "开市客2016、2018、2020、2022–23年多次在30月线一带止跌；2008–09年更深，触及125月线附近。周线SMA125、季线SMA10、年线SMA5在同一批调整中也可辨认，因此采用与伯克希尔相同的分层，依据是该股自己的图。",
@@ -5705,11 +5723,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 923.94,
+          "value": 925.9,
           "rising": true,
-          "distancePct": 19.6005,
+          "distancePct": 13.2821,
           "enoughHistory": true,
-          "sample": 2109,
+          "sample": 2110,
           "required": 125,
           "historicalTouches": 39,
           "historicalSuccesses": 39,
@@ -5754,9 +5772,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 15.9401,
-          "periodLowDistPct": 15.9401,
-          "note": "收盘距该线 +19.60%，本周最低价距该线 +15.94%，未进入触发带",
+          "weekLowDistPct": 13.1892,
+          "periodLowDistPct": 13.1892,
+          "note": "收盘距该线 +13.28%，本周最低价距该线 +13.19%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5766,9 +5784,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 926.94,
+          "value": 925.07,
           "rising": true,
-          "distancePct": 19.2135,
+          "distancePct": 13.3838,
           "enoughHistory": true,
           "sample": 486,
           "required": 30,
@@ -5815,9 +5833,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 15.5649,
-          "periodLowDistPct": 15.5649,
-          "note": "收盘距该线 +19.21%，本周最低价距该线 +15.56%，未进入触发带",
+          "weekLowDistPct": 13.2908,
+          "periodLowDistPct": 13.2908,
+          "note": "收盘距该线 +13.38%，本周最低价距该线 +13.29%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5827,9 +5845,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 732.07,
+          "value": 731.13,
           "rising": true,
-          "distancePct": 50.9481,
+          "distancePct": 43.4601,
           "enoughHistory": true,
           "sample": 486,
           "required": 60,
@@ -5870,9 +5888,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 46.3283,
-          "periodLowDistPct": 46.3283,
-          "note": "收盘距该线 +50.95%，本周最低价距该线 +46.33%，未进入触发带",
+          "weekLowDistPct": 43.3425,
+          "periodLowDistPct": 43.3425,
+          "note": "收盘距该线 +43.46%，本周最低价距该线 +43.34%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5882,9 +5900,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 476.06,
+          "value": 475.61,
           "rising": true,
-          "distancePct": 132.1217,
+          "distancePct": 120.533,
           "enoughHistory": true,
           "sample": 486,
           "required": 125,
@@ -5913,9 +5931,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 125.0175,
-          "periodLowDistPct": 125.0175,
-          "note": "收盘距该线 +132.12%，本周最低价距该线 +125.02%，未进入触发带",
+          "weekLowDistPct": 120.3522,
+          "periodLowDistPct": 120.3522,
+          "note": "收盘距该线 +120.53%，本周最低价距该线 +120.35%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -5925,9 +5943,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 918.72,
+          "value": 913.11,
           "rising": true,
-          "distancePct": 20.2798,
+          "distancePct": 14.8691,
           "enoughHistory": true,
           "sample": 162,
           "required": 10,
@@ -5974,9 +5992,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 16.5986,
-          "periodLowDistPct": -4.4559,
-          "note": "本期（季线）最低价距该线 -4.46%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 14.7749,
+          "periodLowDistPct": -3.8683,
+          "note": "本期（季线）最低价距该线 -3.87%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         },
         {
@@ -5986,9 +6004,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 599.42,
+          "value": 597.55,
           "rising": true,
-          "distancePct": 84.3514,
+          "distancePct": 75.5305,
           "enoughHistory": true,
           "sample": 162,
           "required": 30,
@@ -6023,9 +6041,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 78.7093,
-          "periodLowDistPct": 46.4393,
-          "note": "收盘距该线 +84.35%，本周最低价距该线 +78.71%，未进入触发带",
+          "weekLowDistPct": 75.3866,
+          "periodLowDistPct": 46.8981,
+          "note": "收盘距该线 +75.53%，本周最低价距该线 +75.39%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6035,9 +6053,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 775.05,
+          "value": 763.82,
           "rising": true,
-          "distancePct": 42.5765,
+          "distancePct": 37.3206,
           "enoughHistory": true,
           "sample": 41,
           "required": 5,
@@ -6084,9 +6102,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 38.2129,
-          "periodLowDistPct": 6.36,
-          "note": "收盘距该线 +42.58%，本周最低价距该线 +38.21%，未进入触发带",
+          "weekLowDistPct": 37.208,
+          "periodLowDistPct": 7.924,
+          "note": "收盘距该线 +37.32%，本周最低价距该线 +37.21%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6096,9 +6114,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 534.28,
+          "value": 528.66,
           "rising": true,
-          "distancePct": 106.8287,
+          "distancePct": 98.4028,
           "enoughHistory": true,
           "sample": 41,
           "required": 10,
@@ -6127,28 +6145,28 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 100.4987,
-          "periodLowDistPct": 54.2912,
-          "note": "收盘距该线 +106.83%，本周最低价距该线 +100.50%，未进入触发带",
+          "weekLowDistPct": 98.2402,
+          "periodLowDistPct": 55.9302,
+          "note": "收盘距该线 +98.40%，本周最低价距该线 +98.24%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
       "thisWeekTriggers": [],
       "triggeredThisWeek": false,
       "nearestBuyPoint": {
-        "maName": "月线SMA30",
+        "maName": "周线SMA125",
         "depth": 1,
-        "depthLabel": "月线第一买点",
-        "distancePct": 19.2135,
+        "depthLabel": "周线买点",
+        "distancePct": 13.2821,
         "triggerType": null,
-        "note": "收盘距该线 +19.21%，本周最低价距该线 +15.56%，未进入触发带"
+        "note": "收盘距该线 +13.28%，本周最低价距该线 +13.19%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 19.2135,
+      "proximityScore": 13.2821,
       "maxTriggeredDepth": 0,
-      "rankScore": 1019.2135,
+      "rankScore": 1013.2821,
       "rank": 6,
-      "summary": "本周没有买点。收盘距最近的月线第一买点（月线SMA30）+19.21%。",
+      "summary": "本周没有买点。收盘距最近的周线买点（周线SMA125）+13.28%。",
       "charts": [
         "charts/COST_selected.png",
         "charts/COST_composite.png",
@@ -6157,8 +6175,8 @@
       ],
       "history": {
         "firstDateUsed": "1986-07-09",
-        "nDaily": 10181,
-        "nWeekly": 2109,
+        "nDaily": 10186,
+        "nWeekly": 2110,
         "nMonthly": 486,
         "nQuarterly": 162,
         "nYearly": 41
@@ -6169,10 +6187,10 @@
       "ticker": "V",
       "yahooSymbol": "V",
       "isPrivate": false,
-      "lastClose": 430.97,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 429.4,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 423.37,
+      "weekLow": 425.8,
       "monthLow": 423.37,
       "quarterLow": 356.09,
       "yearLow": 292.2,
@@ -6186,11 +6204,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 332.29,
+          "value": 333.64,
           "rising": true,
-          "distancePct": 29.696,
+          "distancePct": 28.7002,
           "enoughHistory": true,
-          "sample": 977,
+          "sample": 978,
           "required": 125,
           "historicalTouches": 16,
           "historicalSuccesses": 16,
@@ -6235,9 +6253,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 27.4089,
-          "periodLowDistPct": 27.4089,
-          "note": "收盘距该线 +29.70%，本周最低价距该线 +27.41%，未进入触发带",
+          "weekLowDistPct": 27.6212,
+          "periodLowDistPct": 27.6212,
+          "note": "收盘距该线 +28.70%，本周最低价距该线 +27.62%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6247,9 +6265,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 338.53,
+          "value": 338.48,
           "rising": true,
-          "distancePct": 27.3067,
+          "distancePct": 26.8625,
           "enoughHistory": true,
           "sample": 226,
           "required": 30,
@@ -6296,9 +6314,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 25.0617,
-          "periodLowDistPct": 25.0617,
-          "note": "收盘距该线 +27.31%，本周最低价距该线 +25.06%，未进入触发带",
+          "weekLowDistPct": 25.7989,
+          "periodLowDistPct": 25.081,
+          "note": "收盘距该线 +26.86%，本周最低价距该线 +25.80%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6308,9 +6326,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 282.39,
+          "value": 282.36,
           "rising": true,
-          "distancePct": 52.617,
+          "distancePct": 52.0751,
           "enoughHistory": true,
           "sample": 226,
           "required": 60,
@@ -6327,9 +6345,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 49.9256,
-          "periodLowDistPct": 49.9256,
-          "note": "收盘距该线 +52.62%，本周最低价距该线 +49.93%，未进入触发带",
+          "weekLowDistPct": 50.8001,
+          "periodLowDistPct": 49.9395,
+          "note": "收盘距该线 +52.08%，本周最低价距该线 +50.80%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6339,9 +6357,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 339.65,
+          "value": 339.49,
           "rising": true,
-          "distancePct": 26.8858,
+          "distancePct": 26.482,
           "enoughHistory": true,
           "sample": 76,
           "required": 10,
@@ -6382,9 +6400,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 24.6482,
-          "periodLowDistPct": 4.8399,
-          "note": "收盘距该线 +26.89%，本周最低价距该线 +24.65%，未进入触发带",
+          "weekLowDistPct": 25.4216,
+          "periodLowDistPct": 4.8884,
+          "note": "收盘距该线 +26.48%，本周最低价距该线 +25.42%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6394,9 +6412,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 309.28,
+          "value": 308.96,
           "rising": true,
-          "distancePct": 39.3475,
+          "distancePct": 38.981,
           "enoughHistory": true,
           "sample": 19,
           "required": 5,
@@ -6431,9 +6449,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 36.8901,
-          "periodLowDistPct": -5.5225,
-          "note": "本期（年线）最低价距该线 -5.52%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
+          "weekLowDistPct": 37.8158,
+          "periodLowDistPct": -5.4265,
+          "note": "本期（年线）最低价距该线 -5.43%，曾接近或触及，但本周收盘已离开±2%带，不记为本周触发",
           "priorTagInPeriod": true
         }
       ],
@@ -6443,16 +6461,16 @@
         "maName": "季线SMA10",
         "depth": 1,
         "depthLabel": "季线第一买点",
-        "distancePct": 26.8858,
+        "distancePct": 26.482,
         "triggerType": null,
-        "note": "收盘距该线 +26.89%，本周最低价距该线 +24.65%，未进入触发带"
+        "note": "收盘距该线 +26.48%，本周最低价距该线 +25.42%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 26.8858,
+      "proximityScore": 26.482,
       "maxTriggeredDepth": 0,
-      "rankScore": 1026.8858,
+      "rankScore": 1026.482,
       "rank": 7,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+26.89%。",
+      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+26.48%。",
       "charts": [
         "charts/V_selected.png",
         "charts/V_composite.png",
@@ -6461,8 +6479,8 @@
       ],
       "history": {
         "firstDateUsed": "2008-03-19",
-        "nDaily": 4709,
-        "nWeekly": 977,
+        "nDaily": 4714,
+        "nWeekly": 978,
         "nMonthly": 226,
         "nQuarterly": 76,
         "nYearly": 19
@@ -6473,11 +6491,11 @@
       "ticker": "JNJ",
       "yahooSymbol": "JNJ",
       "isPrivate": false,
-      "lastClose": 268.29,
-      "lastCloseDate": "2026-12-04",
+      "lastClose": 258.48,
+      "lastCloseDate": "2026-12-11",
       "currency": "USD",
-      "weekLow": 262.61,
-      "monthLow": 262.61,
+      "weekLow": 256.7,
+      "monthLow": 256.7,
       "quarterLow": 243.95,
       "yearLow": 196.75,
       "buyPointSelectionRationale": "强生在2016、2018、2020年和2023–25年的横盘中多次以30月线为支撑；2025年的更深回撤已经接近60月线，随后在2026年出现一波大涨。2008–09年则下探60–125月线一带。周线SMA125与年线SMA5也有多次可辨认回踩。",
@@ -6490,11 +6508,11 @@
           "maName": "周线SMA125",
           "depth": 1,
           "depthLabel": "周线买点",
-          "value": 193.08,
+          "value": 193.99,
           "rising": true,
-          "distancePct": 38.9531,
+          "distancePct": 33.2442,
           "enoughHistory": true,
-          "sample": 2971,
+          "sample": 2972,
           "required": 125,
           "historicalTouches": 64,
           "historicalSuccesses": 63,
@@ -6539,9 +6557,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 36.0113,
-          "periodLowDistPct": 36.0113,
-          "note": "收盘距该线 +38.95%，本周最低价距该线 +36.01%，未进入触发带",
+          "weekLowDistPct": 32.3266,
+          "periodLowDistPct": 32.3266,
+          "note": "收盘距该线 +33.24%，本周最低价距该线 +32.33%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6551,9 +6569,9 @@
           "maName": "月线SMA30",
           "depth": 1,
           "depthLabel": "月线第一买点",
-          "value": 196.78,
+          "value": 196.45,
           "rising": true,
-          "distancePct": 36.339,
+          "distancePct": 31.5724,
           "enoughHistory": true,
           "sample": 684,
           "required": 30,
@@ -6600,9 +6618,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 33.4525,
-          "periodLowDistPct": 33.4525,
-          "note": "收盘距该线 +36.34%，本周最低价距该线 +33.45%，未进入触发带",
+          "weekLowDistPct": 30.6663,
+          "periodLowDistPct": 30.6663,
+          "note": "收盘距该线 +31.57%，本周最低价距该线 +30.67%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6612,9 +6630,9 @@
           "maName": "月线SMA60",
           "depth": 2,
           "depthLabel": "月线第二买点",
-          "value": 171.96,
+          "value": 171.79,
           "rising": true,
-          "distancePct": 56.0203,
+          "distancePct": 50.4585,
           "enoughHistory": true,
           "sample": 684,
           "required": 60,
@@ -6661,9 +6679,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 52.7172,
-          "periodLowDistPct": 52.7172,
-          "note": "收盘距该线 +56.02%，本周最低价距该线 +52.72%，未进入触发带",
+          "weekLowDistPct": 49.4224,
+          "periodLowDistPct": 49.4224,
+          "note": "收盘距该线 +50.46%，本周最低价距该线 +49.42%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6673,9 +6691,9 @@
           "maName": "月线SMA125",
           "depth": 3,
           "depthLabel": "月线第三买点",
-          "value": 141.74,
+          "value": 141.66,
           "rising": true,
-          "distancePct": 89.289,
+          "distancePct": 82.4687,
           "enoughHistory": true,
           "sample": 684,
           "required": 125,
@@ -6704,9 +6722,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 85.2816,
-          "periodLowDistPct": 85.2816,
-          "note": "收盘距该线 +89.29%，本周最低价距该线 +85.28%，未进入触发带",
+          "weekLowDistPct": 81.2122,
+          "periodLowDistPct": 81.2122,
+          "note": "收盘距该线 +82.47%，本周最低价距该线 +81.21%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6716,9 +6734,9 @@
           "maName": "季线SMA10",
           "depth": 1,
           "depthLabel": "季线第一买点",
-          "value": 200.35,
+          "value": 199.37,
           "rising": true,
-          "distancePct": 33.9096,
+          "distancePct": 29.648,
           "enoughHistory": true,
           "sample": 228,
           "required": 10,
@@ -6765,9 +6783,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 31.0746,
-          "periodLowDistPct": 21.7627,
-          "note": "收盘距该线 +33.91%，本周最低价距该线 +31.07%，未进入触发带",
+          "weekLowDistPct": 28.7552,
+          "periodLowDistPct": 22.3618,
+          "note": "收盘距该线 +29.65%，本周最低价距该线 +28.76%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6777,9 +6795,9 @@
           "maName": "季线SMA30",
           "depth": 3,
           "depthLabel": "季线第三买点",
-          "value": 158.76,
+          "value": 158.43,
           "rising": true,
-          "distancePct": 68.9948,
+          "distancePct": 63.1516,
           "enoughHistory": true,
           "sample": 228,
           "required": 30,
@@ -6814,9 +6832,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 65.417,
-          "periodLowDistPct": 53.6653,
-          "note": "收盘距该线 +68.99%，本周最低价距该线 +65.42%，未进入触发带",
+          "weekLowDistPct": 62.0281,
+          "periodLowDistPct": 53.9825,
+          "note": "收盘距该线 +63.15%，本周最低价距该线 +62.03%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6826,9 +6844,9 @@
           "maName": "年线SMA5",
           "depth": 1,
           "depthLabel": "年线第一买点",
-          "value": 182.13,
+          "value": 180.17,
           "rising": true,
-          "distancePct": 47.3076,
+          "distancePct": 43.4668,
           "enoughHistory": true,
           "sample": 57,
           "required": 5,
@@ -6875,9 +6893,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 44.1889,
-          "periodLowDistPct": 8.0269,
-          "note": "收盘距该线 +47.31%，本周最低价距该线 +44.19%，未进入触发带",
+          "weekLowDistPct": 42.4789,
+          "periodLowDistPct": 9.2033,
+          "note": "收盘距该线 +43.47%，本周最低价距该线 +42.48%，未进入触发带",
           "priorTagInPeriod": false
         },
         {
@@ -6887,9 +6905,9 @@
           "maName": "年线SMA10",
           "depth": 2,
           "depthLabel": "年线第二买点",
-          "value": 152.73,
+          "value": 151.75,
           "rising": true,
-          "distancePct": 75.667,
+          "distancePct": 70.3379,
           "enoughHistory": true,
           "sample": 57,
           "required": 10,
@@ -6924,9 +6942,9 @@
           ],
           "triggeredThisWeek": false,
           "triggerType": null,
-          "weekLowDistPct": 71.9479,
-          "periodLowDistPct": 28.8241,
-          "note": "收盘距该线 +75.67%，本周最低价距该线 +71.95%，未进入触发带",
+          "weekLowDistPct": 69.1649,
+          "periodLowDistPct": 29.6569,
+          "note": "收盘距该线 +70.34%，本周最低价距该线 +69.16%，未进入触发带",
           "priorTagInPeriod": false
         }
       ],
@@ -6936,16 +6954,16 @@
         "maName": "季线SMA10",
         "depth": 1,
         "depthLabel": "季线第一买点",
-        "distancePct": 33.9096,
+        "distancePct": 29.648,
         "triggerType": null,
-        "note": "收盘距该线 +33.91%，本周最低价距该线 +31.07%，未进入触发带"
+        "note": "收盘距该线 +29.65%，本周最低价距该线 +28.76%，未进入触发带"
       },
       "rankTier": "none",
-      "proximityScore": 33.9096,
+      "proximityScore": 29.648,
       "maxTriggeredDepth": 0,
-      "rankScore": 1033.9096,
+      "rankScore": 1029.648,
       "rank": 8,
-      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+33.91%。",
+      "summary": "本周没有买点。收盘距最近的季线第一买点（季线SMA10）+29.65%。",
       "charts": [
         "charts/JNJ_selected.png",
         "charts/JNJ_composite.png",
@@ -6954,8 +6972,8 @@
       ],
       "history": {
         "firstDateUsed": "1970-01-02",
-        "nDaily": 14354,
-        "nWeekly": 2971,
+        "nDaily": 14359,
+        "nWeekly": 2972,
         "nMonthly": 684,
         "nQuarterly": 228,
         "nYearly": 57
@@ -6970,9 +6988,9 @@
       "maName": "周线SMA125",
       "depth": 1,
       "depthLabel": "周线第一买点",
-      "distancePct": 0.2073,
+      "distancePct": -0.2129,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +0.21%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 -0.21%，落在±2%以内，且均线向上"
     },
     {
       "list": "user",
@@ -6981,9 +6999,9 @@
       "maName": "周线SMA200",
       "depth": 2,
       "depthLabel": "周线第二买点",
-      "distancePct": 3.8129,
+      "distancePct": 3.4137,
       "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 -1.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.81%），且均线向上"
+      "note": "本周最低价距该线 +1.80%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.41%），且均线向上"
     },
     {
       "list": "user",
@@ -6992,9 +7010,9 @@
       "maName": "月线SMA30",
       "depth": 1,
       "depthLabel": "月线第一买点",
-      "distancePct": 0.291,
+      "distancePct": -0.002,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +0.29%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 -0.00%，落在±2%以内，且均线向上"
     },
     {
       "list": "user",
@@ -7003,9 +7021,9 @@
       "maName": "季线SMA10",
       "depth": 1,
       "depthLabel": "季线第一买点",
-      "distancePct": 0.8967,
+      "distancePct": 0.6225,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +0.90%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 +0.62%，落在±2%以内，且均线向上"
     },
     {
       "list": "user",
@@ -7014,20 +7032,53 @@
       "maName": "年线SMA5",
       "depth": 1,
       "depthLabel": "年线第一买点",
-      "distancePct": 3.6392,
+      "distancePct": 3.3908,
       "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 -1.39%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.64%），且均线向上"
+      "note": "本周最低价距该线 +1.78%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.39%），且均线向上"
+    },
+    {
+      "list": "user",
+      "name": "特斯拉",
+      "ticker": "TSLA",
+      "maName": "周线SMA125",
+      "depth": 1,
+      "depthLabel": "周线第一买点",
+      "distancePct": -1.4558,
+      "triggerType": "close_within_2pct",
+      "note": "收盘距该线 -1.46%，落在±2%以内，且均线向上"
+    },
+    {
+      "list": "user",
+      "name": "特斯拉",
+      "ticker": "TSLA",
+      "maName": "月线SMA30",
+      "depth": 1,
+      "depthLabel": "月线第一买点",
+      "distancePct": -1.8429,
+      "triggerType": "close_within_2pct",
+      "note": "收盘距该线 -1.84%，落在±2%以内，且均线向上"
     },
     {
       "list": "user",
       "name": "VOO（标普500 ETF）",
       "ticker": "VOO",
-      "maName": "周线SMA52",
+      "maName": "月线SMA20",
+      "depth": 1,
+      "depthLabel": "月线第一买点",
+      "distancePct": 2.0556,
+      "triggerType": "week_tag_and_hold",
+      "note": "本周最低价距该线 +1.53%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.06%），且均线向上"
+    },
+    {
+      "list": "recommended",
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "maName": "周线SMA100",
       "depth": 1,
       "depthLabel": "周线第一买点",
-      "distancePct": 1.0492,
+      "distancePct": -0.5429,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +1.05%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 -0.54%，落在±2%以内，且均线向上"
     },
     {
       "list": "recommended",
@@ -7036,9 +7087,9 @@
       "maName": "周线SMA125",
       "depth": 1,
       "depthLabel": "周线买点",
-      "distancePct": 1.2702,
+      "distancePct": -1.0204,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +1.27%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 -1.02%，落在±2%以内，且均线向上"
     },
     {
       "list": "recommended",
@@ -7047,9 +7098,9 @@
       "maName": "月线SMA30",
       "depth": 1,
       "depthLabel": "月线第一买点",
-      "distancePct": 1.1022,
+      "distancePct": -1.09,
       "triggerType": "close_within_2pct",
-      "note": "收盘距该线 +1.10%，落在±2%以内，且均线向上"
+      "note": "收盘距该线 -1.09%，落在±2%以内，且均线向上"
     },
     {
       "list": "recommended",
@@ -7058,9 +7109,9 @@
       "maName": "季线SMA10",
       "depth": 1,
       "depthLabel": "季线第一买点",
-      "distancePct": 2.4233,
-      "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 +1.56%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.42%），且均线向上"
+      "distancePct": 0.3572,
+      "triggerType": "close_within_2pct",
+      "note": "收盘距该线 +0.36%，落在±2%以内，且均线向上"
     },
     {
       "list": "recommended",
@@ -7069,9 +7120,9 @@
       "maName": "周线SMA125",
       "depth": 1,
       "depthLabel": "周线买点",
-      "distancePct": 3.269,
-      "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 +0.23%，进入或吞破±2%带后收盘站稳（收盘距该线 +3.27%），且均线向上"
+      "distancePct": 1.202,
+      "triggerType": "close_within_2pct",
+      "note": "收盘距该线 +1.20%，落在±2%以内，且均线向上"
     },
     {
       "list": "recommended",
@@ -7080,20 +7131,9 @@
       "maName": "月线SMA30",
       "depth": 1,
       "depthLabel": "月线第一买点",
-      "distancePct": 2.5306,
-      "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 -0.48%，进入或吞破±2%带后收盘站稳（收盘距该线 +2.53%），且均线向上"
-    },
-    {
-      "list": "recommended",
-      "name": "标普全球",
-      "ticker": "SPGI",
-      "maName": "季线SMA10",
-      "depth": 1,
-      "depthLabel": "季线第一买点",
-      "distancePct": 4.2278,
-      "triggerType": "week_tag_and_hold",
-      "note": "本周最低价距该线 +1.16%，进入或吞破±2%带后收盘站稳（收盘距该线 +4.23%），且均线向上"
+      "distancePct": 0.5726,
+      "triggerType": "close_within_2pct",
+      "note": "收盘距该线 +0.57%，落在±2%以内，且均线向上"
     }
   ],
   "noBuyPointThisWeek": {
